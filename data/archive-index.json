@@ -1,7 +1,14 @@
 {
-  "generatedAt": "2026-11-27T16:32:45.728Z",
-  "count": 72,
+  "generatedAt": "2026-11-30T18:58:32.862Z",
+  "count": 73,
   "issues": [
+    {
+      "date": "2026-11-30",
+      "title": "Anthropic bremst, Coding-Boom meldet Rekorde",
+      "desc": "Zwischen Safety-Pausen und Coding-Economy wird KI 2026 vorsichtiger und wirtschaftlicher zugleich.",
+      "href": "./issues/ai-builders-digest-2026-11-30.html",
+      "issue": "Nr. 73"
+    },
     {
       "date": "2026-11-27",
       "title": "PrismMLs Agenten-Release und die GTA-6-Frage",

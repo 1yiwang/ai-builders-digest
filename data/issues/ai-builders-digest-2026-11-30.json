@@ -1,0 +1,215 @@
+{
+  "title": "AI Builders Digest",
+  "subtitle": "Bilingual edition / Zweisprachige Ausgabe",
+  "publishDate": "2026-11-30",
+  "editionName": "DE+EN Ausgabe",
+  "intro": {
+    "kicker": "Einleitung / Editor's Note",
+    "text": "Anthropic pausiert Frontier-Releases und verlagert über 100 Mitarbeiter in Sicherheit. Gleichzeitig meldet Lovable 1 Million Projekte pro Woche bei 600 Millionen Dollar ARR. Dazu zeigt Latent Space, wie stark sich der Coding-Data-Markt professionalisiert. Die Branche sortiert sich zwischen Geschwindigkeit, Sicherheit und wirtschaftlichem Druck neu."
+  },
+  "archive": {
+    "title": "Anthropic bremst, Coding-Boom meldet Rekorde",
+    "desc": "Zwischen Safety-Pausen und Coding-Economy wird KI 2026 vorsichtiger und wirtschaftlicher zugleich."
+  },
+  "viewLabels": {
+    "rewrite": "Kurz",
+    "original": "Original"
+  },
+  "footerNote": "Source: AI Builders Digest. Generated on 2026-11-30.",
+  "sections": [
+    {
+      "title": "Safety, Policy & Forecasts: Pausen, Rücksetzer, Vorhersagen",
+      "desc": "Anthropic pausiert Releases, Google nimmt eine Trainingsrichtlinie zurück, und Christianos alte Warnung wird aktuell.",
+      "cards": [
+        {
+          "authorKey": "blog:The Decoder",
+          "sourceName": "The Decoder",
+          "sourceUrl": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+          "priority": 1,
+          "en": {
+            "rewrite": [
+              "Anthropic paused frontier model releases and moved over 100 staff to safety roles.",
+              "CEO Dario Amodei is pushing for AI legislation while the company prioritizes safety over rapid shipping."
+            ],
+            "original": [
+              "Paraphrase: Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation."
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Anthropic pausiert Frontier-Modell-Releases und versetzt über 100 Mitarbeiter in Safety-Rollen.",
+              "CEO Dario Amodei drängt auf KI-Gesetze, während das Unternehmen Sicherheit über schnelles Shipping stellt."
+            ],
+            "original": [
+              "Paraphrase: Anthropic pausiert Frontier-Releases und verlagert über 100 Mitarbeiter in den Sicherheitsbereich, während Amodei für KI-Gesetze wirbt."
+            ]
+          }
+        },
+        {
+          "authorKey": "blog:TechCrunch AI",
+          "sourceName": "TechCrunch AI",
+          "sourceUrl": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "Google reversed its controversial AI training policy after public pushback.",
+              "The reversal signals growing pressure on companies using web data for AI training without consent."
+            ],
+            "original": [
+              "Paraphrase: Google backtracks on controversial AI training policy."
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Google nimmt seine umstrittene KI-Trainingsrichtlinie nach öffentlichem Druck zurück.",
+              "Die Kehrtwende zeigt wachsenden Druck auf Firmen, die Webdaten ohne Zustimmung für KI-Training nutzen."
+            ],
+            "original": [
+              "Paraphrase: Google nimmt eine umstrittene KI-Trainingsrichtlinie zurück."
+            ]
+          }
+        },
+        {
+          "authorKey": "youtube:@DwarkeshPatel",
+          "sourceName": "Dwarkesh Patel",
+          "sourceUrl": "https://www.youtube.com/watch?v=BLYakfMJ-wE",
+          "priority": 3,
+          "en": {
+            "rewrite": [
+              "Dwarkesh Patel revisits Paul Christiano's 2018 prediction that matches a current AI failure.",
+              "The episode traces the failure's roots to alignment concerns Christiano identified years ago."
+            ],
+            "original": [
+              "Title: Paul Christiano Predicted This AI Failure in 2018"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Dwarkesh Patel greift Paul Christianos Prognose von 2018 auf, die ein heutiges KI-Versagen vorhersagte.",
+              "Die Folge zeigt, wie Christianos Alignment-Bedenken die aktuellen Probleme bereits früh benannten."
+            ],
+            "original": [
+              "Titel: Paul Christiano sagte dieses KI-Versagen bereits 2018 voraus."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Coding Economy: $600M ARR und der Coding-Data-Markt",
+      "desc": "Lovable skaliert die No-Code-Agentenökonomie, während der Coding-Data-Markt mit besseren Modellen nachzieht.",
+      "cards": [
+        {
+          "authorKey": "podcast:The Cognitive Revolution",
+          "sourceName": "The Cognitive Revolution",
+          "sourceUrl": "https://www.cognitiverevolution.ai/1m-projects-a-week-600m-arr-lovable-cto-fabian-hedin-on-empowering-everyone-to-shape-the-world/",
+          "priority": 1,
+          "en": {
+            "rewrite": [
+              "Fabian Hedin (Lovable CTO) reports 1M+ projects per week and $600M ARR.",
+              "Lovable's growth shows non-developers now ship software at scale without writing code."
+            ],
+            "original": [
+              "Title: 1M+ Projects a Week, $600M ARR: Lovable CTO Fabian Hedin on Empowering Everyone to Shape the World"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Fabian Hedin (CTO von Lovable) meldet über 1 Million Projekte pro Woche und 600 Millionen Dollar ARR.",
+              "Lovables Wachstum zeigt: Nicht-Entwickler bauen Software in großem Stil, ohne Code zu schreiben."
+            ],
+            "original": [
+              "Titel: Über 1 Million Projekte pro Woche, 600 Millionen Dollar ARR: Lovable-CTO Fabian Hedin darüber, allen Menschen zu ermöglichen, die Welt zu gestalten."
+            ]
+          }
+        },
+        {
+          "authorKey": "blog:Latent Space",
+          "sourceName": "Latent Space",
+          "sourceUrl": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "nokeepai released Inkling-2-Mini-Unbound v3 with a small RL LoRA to stop private-reasoning loops.",
+              "Debugging solve rate rose from 73.3% to 100% on 15 tasks; latency fell from 161.7s to 52.5s."
+            ],
+            "original": [
+              "nokeepai released Inkling-2-Mini-Unbound v3 and Inkling-2-Mini-Prime, applying a small RL-trained 'Prime' LoRA to reduce excessive private-reasoning loops in Inkling-2-Mini variants",
+              "Unbound v2.1 debugging solve rate reportedly improved from 73.3% to 100% on 15 tasks, median everyday thinking tokens dropped 344 → 184, and response latency dropped 161.7s → 52.5s under their eval settings."
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "nokeepai veröffentlichte Inkling-2-Mini-Unbound v3 mit kleiner RL-LoRA gegen übermäßige interne Reasoning-Schleifen.",
+              "Debugging-Lösungsrate stieg von 73,3 % auf 100 %, Latenz fiel von 161,7 s auf 52,5 s."
+            ],
+            "original": [
+              "nokeepai veröffentlichte Inkling-2-Mini-Unbound v3 und Inkling-2-Mini-Prime, um exzessive private Reasoning-Schleifen zu reduzieren.",
+              "Die Debugging-Lösungsrate verbesserte sich von 73,3 % auf 100 % bei 15 Aufgaben, die Latenz sank von 161,7 s auf 52,5 s."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "AI Prognosen: Videospiele bis Ende 2027",
+      "desc": "Eine konkrete Prognose mit Frist: Bis Ende 2027 sollen KI-Agenten jedes Videospiel schaffen.",
+      "cards": [
+        {
+          "authorKey": "youtube:@DwarkeshPatel",
+          "sourceName": "Dwarkesh Patel",
+          "sourceUrl": "https://www.youtube.com/watch?v=H2_0MOEYgWs",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "Dwarkesh Patel interviews Daniel Kokotajlo and Ege Erdil, who predict AI will finish any video game by end of 2027.",
+              "Forecasters tie the timeline to rapid progress in multimodal agents and reinforcement learning."
+            ],
+            "original": [
+              "Title: AI Will Finish Any Video Game by the End of 2027 – Daniel Kokotajlo & Ege Erdil"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Dwarkesh Patel spricht mit Daniel Kokotajlo und Ege Erdil: Bis Ende 2027 werde KI jedes Videospiel durchspielen.",
+              "Die Prognose stützt sich auf schnelle Fortschritte bei multimodalen Agenten und Reinforcement Learning."
+            ],
+            "original": [
+              "Titel: KI wird bis Ende 2027 jedes Videospiel durchspielen – Daniel Kokotajlo & Ege Erdil"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "runId": "issue-20261130185708-9481ec",
+    "generatedAt": "2026-11-30T18:58:32.621Z",
+    "provider": "anthropic",
+    "model": "deepseek-v4-pro",
+    "promptSha256": "17f3e628a943cbd50e4b3a6aaddbee803651415d116e2261985ce3749597debc",
+    "prepareVersion": "6fb3a1f2e307",
+    "fallbackUsed": false,
+    "repairAttempts": 0,
+    "latencyMs": 84142,
+    "tokensIn": 1364,
+    "tokensOut": 10227,
+    "estCostUsd": 0.003055,
+    "candidatesIn": 26,
+    "shortlistSize": 12,
+    "cardsPublished": 6,
+    "truncation": {
+      "rawChars": 156118,
+      "preparedChars": 4047,
+      "budgetTokens": 12000
+    },
+    "sourceUrls": [
+      "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+      "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "https://www.youtube.com/watch?v=BLYakfMJ-wE",
+      "https://www.cognitiverevolution.ai/1m-projects-a-week-600m-arr-lovable-cto-fabian-hedin-on-empowering-everyone-to-shape-the-world/",
+      "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+      "https://www.youtube.com/watch?v=H2_0MOEYgWs"
+    ]
+  }
+}
