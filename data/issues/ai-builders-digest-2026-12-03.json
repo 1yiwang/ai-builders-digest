@@ -1,0 +1,221 @@
+{
+  "title": "AI Builders Digest",
+  "subtitle": "Bilingual edition / Zweisprachige Ausgabe",
+  "publishDate": "2026-12-03",
+  "editionName": "DE+EN Ausgabe",
+  "intro": {
+    "kicker": "Einleitung / Editor's Note",
+    "text": "Amazon setzt mit Ergo 1.1T-A55B neue Massstäbe bei offenen Modellen. George Hotz räumt ein, dass KI ihn überholt hat. Google kontert mit Gemini 4 Live für Echtzeit-Audio. Zusammen zeigen diese Meldungen: Der Wettlauf zwischen offenen und proprietären Systemen verschärft sich."
+  },
+  "archive": {
+    "title": "Ergo überholt, Hotz kapituliert, Google kontert",
+    "desc": "Der Tag zeigt einen schärferen Wettlauf zwischen offenen und proprietären KI-Systemen."
+  },
+  "viewLabels": {
+    "rewrite": "Kurz",
+    "original": "Original"
+  },
+  "footerNote": "Source: AI Builders Digest. Generated on 2026-12-03.",
+  "sections": [
+    {
+      "title": "Sicherheitsalarm: Post-Quantum & RSI-Benchmarks",
+      "desc": "AINews bündelt dringende Kryptografie-Warnungen und neue Kosten-Leistungs-Daten.",
+      "cards": [
+        {
+          "authorKey": "blog:Latent Space",
+          "sourceName": "Latent Space",
+          "sourceUrl": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+          "priority": 1,
+          "en": {
+            "rewrite": [
+              "NSA, frontier labs, and hyperscalers issued their highest alert to move to post-quantum cryptography now.",
+              "GDPx RSI benchmark: GPT-6.2 Astra leads at 33.2% for $145.93/task; Gemini 4 Neon scores 20.4% at $21.20."
+            ],
+            "original": [
+              "NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+              "GDPx RSI : GPT-6.2 Astra leads at 33.2% at $145.93/task; Gemini 4 Neon scores 20.4% at $21.20 ( SemiAnalysis , cost )."
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "NSA, Frontier Labs und Hyperscaler haben die höchste Alarmstufe ausgerufen: sofort auf Post-Quanten-Kryptografie umstellen.",
+              "GDPx-RSI-Benchmark: GPT-6.2 Astra führt mit 33,2 % für 145,93 US-Dollar pro Aufgabe; Gemini 4 Neon erreicht 20,4 % für 21,20 US-Dollar."
+            ],
+            "original": [
+              "NSA, Frontier Labs und Hyperscaler rufen höchste Alarmstufe aus: jetzt auf Post-Quanten-Kryptografie umstellen.",
+              "GDPx RSI : GPT-6.2 Astra führt mit 33,2 % bei 145,93 US-Dollar pro Aufgabe; Gemini 4 Neon erreicht 20,4 % bei 21,20 US-Dollar (SemiAnalysis, Kosten)."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Offene Modelle & Agenten: Ergo und MolmoWeb 2",
+      "desc": "Offene Gewichte und visuelle Web-Agenten zeigen, wie zugänglich leistungsfähige KI wird.",
+      "cards": [
+        {
+          "authorKey": "blog:Latent Space",
+          "sourceName": "Latent Space",
+          "sourceUrl": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+          "priority": 1,
+          "en": {
+            "rewrite": [
+              "Amazon released Ergo 1.1T-A55B, a 1.1T-parameter open-weights model that now leads the US open leaderboard, beating Thinky.",
+              "AINews calls it the new US Open Weights Leader; no other American open model currently ranks higher."
+            ],
+            "original": [
+              "Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Amazon hat Ergo 1.1T-A55B veröffentlicht, ein offenes 1,1-Billionen-Parameter-Modell, das nun die US-Open-Weight-Rangliste anführt.",
+              "Laut AINews schlägt es Thinky und ist damit die neue Nummer eins unter offenen US-Modellen."
+            ],
+            "original": [
+              "Amazon Ergo 1.1T-A55B: neuer US-Open-Weights-Spitzenreiter... schlägt Thinky?"
+            ]
+          }
+        },
+        {
+          "authorKey": "blog:Hugging Face",
+          "sourceName": "Hugging Face",
+          "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "AllenAI introduced MolmoWeb 2, an open visual web agent trained with reinforcement learning.",
+              "Version 2 advances open visual web agents over previous MolmoWeb releases."
+            ],
+            "original": [
+              "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "AllenAI hat MolmoWeb 2 vorgestellt, einen offenen visuellen Web-Agenten, der mit Reinforcement Learning trainiert wurde.",
+              "Die Version verbessert offene visuelle Web-Agenten gegenüber früheren MolmoWeb-Releases."
+            ],
+            "original": [
+              "Vorstellung von MolmoWeb 2: Fortschrittliche offene visuelle Web-Agenten durch Reinforcement Learning"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Echtzeit-Audio: Googles Gemini 4 Live",
+      "desc": "Google bringt gesprochene KI-Interaktion in Echtzeit auf den Markt.",
+      "cards": [
+        {
+          "authorKey": "blog:The Decoder",
+          "sourceName": "The Decoder",
+          "sourceUrl": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+          "priority": 1,
+          "en": {
+            "rewrite": [
+              "Google launched Gemini 4 Live and Gemini 4 Live Translate, real-time audio models for speech and translation.",
+              "Gemini 4 Live Translate adds concurrent spoken translation to Google's AI lineup."
+            ],
+            "original": [
+              "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Google hat Gemini 4 Live und Gemini 4 Live Translate veröffentlicht, Echtzeit-Audiomodelle für Sprache und Übersetzung.",
+              "Gemini 4 Live Translate erweitert Googles KI-Portfolio um gesprochene Übersetzung in Echtzeit."
+            ],
+            "original": [
+              "Google startet Echtzeit-Audiomodelle Gemini 4 Live und Gemini 4 Live Translate"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Fähigkeiten-Wendepunkt: Hotz und Dwarkesh",
+      "desc": "Zwei Stimmen markieren den Moment, in dem KI menschliche Fähigkeiten einholt oder überholt.",
+      "cards": [
+        {
+          "authorKey": "blog:The Decoder",
+          "sourceName": "The Decoder",
+          "sourceUrl": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
+          "priority": 1,
+          "en": {
+            "rewrite": [
+              "George Hotz now admits AI is smarter than he is, six months after calling coding agents a costly mistake.",
+              "The famed hacker reversed his earlier stance that coding agents were too expensive to be useful."
+            ],
+            "original": [
+              "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "George Hotz gibt jetzt zu, dass KI intelligenter ist als er – sechs Monate nachdem er Coding-Agenten als teuren Fehler bezeichnete.",
+              "Der berühmte Hacker revidiert damit seine frühere Einschätzung, Coding-Agenten seien zu kostspielig."
+            ],
+            "original": [
+              "Star-Hacker George Hotz gibt zu, dass KI jetzt schlauer ist als er – sechs Monate nachdem er Coding-Agenten als kostspieligen Fehler bezeichnete"
+            ]
+          }
+        },
+        {
+          "authorKey": "youtube:@DwarkeshPatel",
+          "sourceName": "Dwarkesh Patel",
+          "sourceUrl": "https://www.youtube.com/watch?v=0IszY6UIRdE",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "Dwarkesh Patel interviews Daniel Kokotajlo and Ege Erdil on what happens if humans become 30 standard deviations smarter.",
+              "The discussion explores extreme intelligence amplification and its consequences for AI and society."
+            ],
+            "original": [
+              "What If We Made Humans 30 Standard Deviations Smarter? – Daniel Kokotajlo & Ege Erdil"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Dwarkesh Patel spricht mit Daniel Kokotajlo und Ege Erdil darüber, was passiert, wenn Menschen 30 Standardabweichungen intelligenter werden.",
+              "Das Gespräch beleuchtet extreme Intelligenzverstärkung und ihre Folgen für KI und Gesellschaft."
+            ],
+            "original": [
+              "Was wäre, wenn wir Menschen 30 Standardabweichungen intelligenter machen würden? – Daniel Kokotajlo & Ege Erdil"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "runId": "issue-20261203065510-13b3d3",
+    "generatedAt": "2026-12-03T06:57:41.656Z",
+    "provider": "anthropic",
+    "model": "deepseek-v4-pro",
+    "promptSha256": "17f3e628a943cbd50e4b3a6aaddbee803651415d116e2261985ce3749597debc",
+    "prepareVersion": "6fb3a1f2e307",
+    "fallbackUsed": false,
+    "repairAttempts": 0,
+    "latencyMs": 150368,
+    "tokensIn": 1475,
+    "tokensOut": 12378,
+    "estCostUsd": 0.003672,
+    "candidatesIn": 31,
+    "shortlistSize": 12,
+    "cardsPublished": 6,
+    "truncation": {
+      "rawChars": 308989,
+      "preparedChars": 4136,
+      "budgetTokens": 12000
+    },
+    "sourceUrls": [
+      "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+      "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      "https://huggingface.co/blog/allenai/molmoweb2",
+      "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+      "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
+      "https://www.youtube.com/watch?v=0IszY6UIRdE"
+    ]
+  }
+}

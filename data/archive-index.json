@@ -1,7 +1,14 @@
 {
-  "generatedAt": "2026-11-30T18:58:32.862Z",
-  "count": 73,
+  "generatedAt": "2026-12-03T06:57:41.796Z",
+  "count": 74,
   "issues": [
+    {
+      "date": "2026-12-03",
+      "title": "Ergo überholt, Hotz kapituliert, Google kontert",
+      "desc": "Der Tag zeigt einen schärferen Wettlauf zwischen offenen und proprietären KI-Systemen.",
+      "href": "./issues/ai-builders-digest-2026-12-03.html",
+      "issue": "Nr. 74"
+    },
     {
       "date": "2026-11-30",
       "title": "Anthropic bremst, Coding-Boom meldet Rekorde",
