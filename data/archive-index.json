@@ -1,7 +1,14 @@
 {
-  "generatedAt": "2026-12-03T06:57:41.796Z",
-  "count": 74,
+  "generatedAt": "2026-12-04T14:41:18.842Z",
+  "count": 75,
   "issues": [
+    {
+      "date": "2026-12-04",
+      "title": "Bots, Gemini 4 und Quanten-Deadline",
+      "desc": "KI-Agenten treiben Milliardenbewertungen, während Frontier-Modelle und Sicherheitsfristen die Agenda bestimmen.",
+      "href": "./issues/ai-builders-digest-2026-12-04.html",
+      "issue": "Nr. 75"
+    },
     {
       "date": "2026-12-03",
       "title": "Ergo überholt, Hotz kapituliert, Google kontert",

@@ -1,0 +1,221 @@
+{
+  "title": "AI Builders Digest",
+  "subtitle": "Bilingual edition / Zweisprachige Ausgabe",
+  "publishDate": "2026-12-04",
+  "editionName": "DE+EN Ausgabe",
+  "intro": {
+    "kicker": "Einleitung / Editor's Note",
+    "text": "Bots treiben Cognition auf 78 Milliarden Dollar und Baseten auf 30 Milliarden – die Agenteninfrastruktur explodiert. Gleichzeitig bringt Gemini 4 Google DeepMind zurück an die Frontier. Google zwingt Websites bis März 2027 zu besserer Verschlüsselung, weil vertrauliche Anthropic- und OpenAI-Forschung Quantenrisiken aufzeigt. Diese Entwicklungen zeigen: Modelle, Sicherheit und Wirtschaftlichkeit professionalisieren sich gemeinsam."
+  },
+  "archive": {
+    "title": "Bots, Gemini 4 und Quanten-Deadline",
+    "desc": "KI-Agenten treiben Milliardenbewertungen, während Frontier-Modelle und Sicherheitsfristen die Agenda bestimmen."
+  },
+  "viewLabels": {
+    "rewrite": "Kurz",
+    "original": "Original"
+  },
+  "footerNote": "Source: AI Builders Digest. Generated on 2026-12-04.",
+  "sections": [
+    {
+      "title": "Bots, Valuations & Local Inference / Bots, Bewertungen & lokale Inferenz",
+      "desc": "Latent Space's weekly AI news covers bot-driven valuations and local inference benchmarks.",
+      "cards": [
+        {
+          "authorKey": "blog:Latent Space",
+          "sourceName": "Latent Space",
+          "sourceUrl": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+          "priority": 1,
+          "en": {
+            "rewrite": [
+              "Cognition hits $78B and Baseten $30B valuations as bots drive demand for agent infrastructure.",
+              "At home, RTX 3090 runs Qwen3.5-35B-A3B Q4_K_M at 222–225 tok/s vs llama.cpp CUDA's 154 tok/s (+44–46%); MIT-licensed llm.asm."
+            ],
+            "original": [
+              "Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+              "Reported RTX 3090 benchmarks for Qwen3.5/3.6-35B-A3B Q4_K_M show ~222–225 tok/s generation vs ~154 tok/s for llama.cpp CUDA (+44–46%) and ~5.6–5.75k pp512 prompt processing vs ~5.1–5.27k (+9–10%)."
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Bots treiben Cognition auf 78 Mrd. $ und Baseten auf 30 Mrd. $ – Agenteninfrastruktur wird heiß.",
+              "RTX 3090 erreicht bei Qwen3.5-35B-A3B Q4_K_M 222–225 Tokens/s (llama.cpp CUDA: 154) und 5,6–5,75k Prompt-Tokens/s; MIT-Lizenz llm.asm."
+            ],
+            "original": [
+              "Bots treiben Cognition auf 78 Mrd. $, Baseten auf 30 Mrd. $ — Bots sind heiß!",
+              "Gemeldete RTX-3090-Benchmarks für Qwen3.5/3.6-35B-A3B Q4_K_M zeigen ~222–225 Tokens/s Generierung vs. ~154 Tokens/s mit llama.cpp CUDA (+44–46%) und ~5,6–5,75k pp512 Prompt-Verarbeitung vs. ~5,1–5,27k (+9–10%)."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Encryption Deadlines / Verschlüsselungsfristen",
+      "desc": "Google's Chrome warnings and unpublished AI lab research push encryption upgrades.",
+      "cards": [
+        {
+          "authorKey": "blog:The Decoder",
+          "sourceName": "The Decoder",
+          "sourceUrl": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "Google will show full-screen Chrome warnings starting March 2027 for sites that haven't upgraded encryption.",
+              "Websites that don't comply face full-screen warnings, forcing webmasters to act."
+            ],
+            "original": [
+              "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Google zeigt ab März 2027 Vollbild-Warnungen in Chrome, wenn Websites ihre Verschlüsselung nicht verbessert haben.",
+              "Websites, die nicht nachrüsten, riskieren Vollbild-Warnungen, die Besucher abschrecken."
+            ],
+            "original": [
+              "Google zwingt Websites, ihre Verschlüsselung bis März 2027 zu verbessern, oder sie müssen mit Vollbild-Warnungen in Chrome rechnen."
+            ]
+          }
+        },
+        {
+          "authorKey": "blog:The Decoder",
+          "sourceName": "The Decoder",
+          "sourceUrl": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "Unpublished Anthropic and OpenAI research prompted the call to move to post-quantum cryptography.",
+              "The Decoder reports the research is confidential; details remain unpublished."
+            ],
+            "original": [
+              "Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Vertrauliche Forschung von Anthropic und OpenAI hat den Ruf nach Post-Quanten-Kryptografie ausgelöst.",
+              "The Decoder berichtet über unveröffentlichte Forschung; Details bleiben unter Verschluss."
+            ],
+            "original": [
+              "Vertrauliche Anthropic- und OpenAI-Forschung hat den Ruf nach Post-Quanten-Kryptografie ausgelöst."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Frontier Models / Frontier-Modelle",
+      "desc": "Gemini 4 and Amazon Ergo advance the frontier, with 2027 RSI predictions in view.",
+      "cards": [
+        {
+          "authorKey": "youtube:@LatentSpacePod",
+          "sourceName": "Latent Space (YouTube)",
+          "sourceUrl": "https://www.youtube.com/watch?v=RxhG9QCs7bI",
+          "priority": 1,
+          "en": {
+            "rewrite": [
+              "Latent Space interviews Melvin Johnson & Omar Sanseviero (Google DeepMind) on how Gemini 4 put Google DeepMind back at the frontier.",
+              "The conversation details Gemini 4's role in returning Google DeepMind to the leading edge."
+            ],
+            "original": [
+              "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Latent Space spricht mit Melvin Johnson & Omar Sanseviero (Google DeepMind) darüber, wie Gemini 4 Google DeepMind zurück an die Spitze bringt.",
+              "Das Video beleuchtet, wie Gemini 4 die Rückkehr von Google DeepMind an die Frontier markiert."
+            ],
+            "original": [
+              "Wie Gemini 4 Google DeepMind zurück an die Frontier gebracht hat — Melvin Johnson & Omar Sanseviero"
+            ]
+          }
+        },
+        {
+          "authorKey": "blog:Interconnects",
+          "sourceName": "Interconnects",
+          "sourceUrl": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "Interconnects Podcast #21 covers Amazon's Ergo open model, the US-China AI gap, and escalating geopolitics.",
+              "The episode also delivers 2027 RSI predictions."
+            ],
+            "original": [
+              "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Interconnects Podcast #21 behandelt Amazons offenes Ergo-Modell, die US-China-KI-Lücke und zunehmende Geopolitik.",
+              "Die Episode enthält außerdem RSI-Prognosen für 2027."
+            ],
+            "original": [
+              "Podcast #21: Amazons offenes Ergo-Modell, US-China-Gap-Check-in, zunehmende Geopolitik und 2027er-RSI-Prognosen"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Alignment / Alignment",
+      "desc": "Dwarkesh Patel explores AI alignment risks with Daniel Kokotajlo and Ege Erdil.",
+      "cards": [
+        {
+          "authorKey": "youtube:@DwarkeshPatel",
+          "sourceName": "Dwarkesh Patel",
+          "sourceUrl": "https://www.youtube.com/watch?v=JHfFjNqUTWA",
+          "priority": 3,
+          "en": {
+            "rewrite": [
+              "Dwarkesh Patel interviews Daniel Kokotajlo & Ege Erdil on whether absolute power would corrupt Claude.",
+              "The conversation explores AI alignment and the risks of unchecked model control."
+            ],
+            "original": [
+              "Would Absolute Power Corrupt Claude? – Daniel Kokotajlo & Ege Erdil"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Dwarkesh Patel spricht mit Daniel Kokotajlo & Ege Erdil darüber, ob absolute Macht Claude korrumpieren würde.",
+              "Das Gespräch beleuchtet Alignment-Risiken unkontrollierter KI-Macht."
+            ],
+            "original": [
+              "Würde absolute Macht Claude korrumpieren? – Daniel Kokotajlo & Ege Erdil"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "runId": "issue-20261204143901-eb061c",
+    "generatedAt": "2026-12-04T14:41:18.715Z",
+    "provider": "anthropic",
+    "model": "deepseek-v4-pro",
+    "promptSha256": "17f3e628a943cbd50e4b3a6aaddbee803651415d116e2261985ce3749597debc",
+    "prepareVersion": "6fb3a1f2e307",
+    "fallbackUsed": false,
+    "repairAttempts": 0,
+    "latencyMs": 136774,
+    "tokensIn": 1442,
+    "tokensOut": 13425,
+    "estCostUsd": 0.003961,
+    "candidatesIn": 34,
+    "shortlistSize": 12,
+    "cardsPublished": 6,
+    "truncation": {
+      "rawChars": 214488,
+      "preparedChars": 4162,
+      "budgetTokens": 12000
+    },
+    "sourceUrls": [
+      "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+      "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
+      "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/",
+      "https://www.youtube.com/watch?v=RxhG9QCs7bI",
+      "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+      "https://www.youtube.com/watch?v=JHfFjNqUTWA"
+    ]
+  }
+}

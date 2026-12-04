@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-03T06:55:03.765Z",
+  "generatedAt": "2026-12-04T14:38:54.234Z",
   "lookbackHours": 72,
   "videos": [
     {
       "source": "youtube",
-      "name": "Y Combinator",
-      "handle": "@ycombinator",
-      "title": "Domu is AI that Negotiates",
-      "url": "https://www.youtube.com/watch?v=UkFAmZdftcw",
-      "publishedAt": "2026-11-30T15:30:38.000Z",
-      "description": "Domu Technology Inc. (YC S24) is building the AI workforce for conversations that move money, starting with debt collection. The company recently announced a $15 million Series A and works with four of the five largest buy now, pay later companies in the US, including Affirm. The founders say their agents collect $186 for every $100 collected by human teams in buy now, pay later lending, while achieving higher customer satisfaction.\n\nIn this episode of Founder Firesides, co-founders Nick Diaz and Camila Zancanella join Kulveer Taggar to explain how call monitoring and human feedback help their agents handle difficult financial conversations with empathy. They discuss why compliance is a bigger challenge than latency, especially when customers face financial hardship, and how they’re expanding beyond collections into sales and customer retention across banking, insurance, and healthcare.\n\nhttps://www.domu.ai\n\nChapters:\n00:00 — The AI Workforce for Debt Collection\n03:50 — Building Empathetic, Compliant AI Agents\n06:50 — Expanding Beyond Collections\n\nApply to Y Combinator: https://www.ycombinator.com/apply\nWork at a startup: https://www.ycombinator.com/jobs"
+      "name": "Two Minute Papers",
+      "handle": "@TwoMinutePapers",
+      "title": "Claude’s New Discovery Is Not What You Think",
+      "url": "https://www.youtube.com/watch?v=rQktQuQajV0",
+      "publishedAt": "2026-12-03T09:52:34.000Z",
+      "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf\nhttps://github.com/anthropics/formal-math/tree/main/lattices\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi"
     },
     {
       "source": "youtube",
@@ -24,9 +24,9 @@
       "source": "youtube",
       "name": "Dwarkesh Patel",
       "handle": "@DwarkeshPatel",
-      "title": "What If We Made Humans 30 Standard Deviations Smarter? – Daniel Kokotajlo &amp; Ege Erdil",
-      "url": "https://www.youtube.com/watch?v=0IszY6UIRdE",
-      "publishedAt": "2026-12-02T19:39:13.000Z",
+      "title": "People Are in Denial About How Good AI Already Is – Daniel Kokotajlo &amp; Ege Erdil",
+      "url": "https://www.youtube.com/watch?v=2wK41jgRc5s",
+      "publishedAt": "2026-12-03T20:42:16.000Z",
       "description": "Full episode: https://www.youtube.com/watch?v=TbKkN1cesTo\nMe on twitter: https://x.com/dwarkesh_sp"
     },
     {
@@ -37,6 +37,15 @@
       "url": "https://www.youtube.com/watch?v=JHfFjNqUTWA",
       "publishedAt": "2026-12-01T16:00:39.000Z",
       "description": "Full episode: https://www.youtube.com/watch?v=TbKkN1cesTo\nMe on twitter: https://x.com/dwarkesh_sp"
+    },
+    {
+      "source": "youtube",
+      "name": "Latent Space",
+      "handle": "@LatentSpacePod",
+      "title": "Why Bots are Hot",
+      "url": "https://www.youtube.com/watch?v=wyM8cSv85hk",
+      "publishedAt": "2026-12-04T04:28:32.000Z",
+      "description": "Lauren Tan and Matt Palmer join Latent Space from AI Engineer CODE to explain how Grok Bot went from an always-on agent with its own computer to a teammate that can work across Slack, apps, and meetings.\n\n• What 11,000 pull requests in a month actually shipped\n• How a bot joins a meeting and follows up on the work\n• Why a skill should restate what you asked for before it runs\n• How Lauren grades skills with blind comparisons and different model families\n• What the harness still owns as models improve\n• What happens when two bots share the job of opening a PR\n• How Matt turns real workflows into changelog videos\n\nThanks to Jira from Atlassian for supporting this episode: https://jira.dev\n\n00:00 Cold open\n00:20 Host intro and Grok Bot’s road to 1.0\n04:32 Meet Lauren Tan and Matt Palmer\n07:22 Team Bots in Slack\n11:34 The Grok Bot changelogs\n13:59 A bot joins the call\n15:29 11,000 pull requests and the revert rate\n17:24 Making a skill restate the task\n24:22 Optimizing skills with SkillOpt\n26:58 Blind comparisons and skill evals\n31:34 What the harness owns\n34:27 Two bots and one pull request\n44:02 A bot with its own computer\n58:10 Rebuilding Cursor on Dune\n1:01:12 How feedback reaches the team\n\nGrok Bot 1.0: https://grok.com/news/grok-bot-1-0\nLauren’s CODE talk: https://www.youtube.com/watch?v=O_zcc6Xl12g\nMatt and Sarah on developer videos: https://dx.tips/video\nCursor’s Third Era: https://latent.space/p/cursor-third-era/\nDevin Bots: https://devin.ai/blog/introducing-devin-bots\nCognition and Poke: https://cognition.com/blog/interaction\n\nLauren Tan: https://x.com/poteto\nMatt Palmer: https://x.com/mattyp\nLatent Space: https://latent.space"
     },
     {
       "source": "youtube",
@@ -55,15 +64,6 @@
       "url": "https://www.youtube.com/watch?v=RxhG9QCs7bI",
       "publishedAt": "2026-12-01T20:17:41.000Z",
       "description": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work.\n\nGemini 4 Neon launched after this conversation was recorded. The host intro includes a look at its Blender demo.\n\n- Carbon, Hydrogen, and which model to use for which job\n- Why a correct patch can still fail the mergeability test\n- What changes when agents take on multi-day engineering tasks\n- How 100,000+ internal Antigravity users shape post-training\n- TPU co-design and Gemma 3n’s per-layer embeddings\n\nSponsored by Jira by Atlassian. Learn more at https://jira.dev.\n\nMelvin’s AI Engineer CODE talk\nhttps://www.youtube.com/watch?v=fTHByDwTxGM\n\n00:00 Cold open\n00:18 Host intro\n02:21 Jira by Atlassian\n02:40 Gemini’s launch week\n04:09 What post-training owns\n06:16 Capability, behavior, and usability\n09:38 Grading like an engineering reviewer\n13:09 Kaggle and benchmark design\n18:27 Antigravity and model training\n21:05 Internal testing at Google\n22:27 TPUs and Gemma\n25:22 FelonyBench and model behavior\n26:06 The Decisions API"
-    },
-    {
-      "source": "youtube",
-      "name": "Latent Space",
-      "handle": "@LatentSpacePod",
-      "title": "Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
-      "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0",
-      "publishedAt": "2026-11-30T20:42:14.000Z",
-      "description": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky and Brandon Anderson ask Google Research scientist Viren Jain how his team maps neurons and synapses, then puts those maps to work.\n\nIn this episode\n• From eight-nanometer layers of fly brain to a searchable wiring diagram\n• Why reconstructing a brain takes machine learning and human proofreading\n• How flies turn head direction into a flight path\n• What wiring diagrams can reveal about synapses and neurotransmitters\n• Expanding tissue to see molecular details with light microscopy\n• Browsing petabytes of brain imagery with Neuroglancer\n• What zebrafish activity recordings can tell us about the limits of a connectome\n• What a mouse brain map could reveal about how drugs act on neural circuits\n• What it would take to test a brain simulation\n\nFurther reading\nGoogle Research’s male fruit fly connectome — https://research.google/blog/a-connectomics-milestone-mapping-the-complete-male-fruit-fly-brain/\nGoogle Research’s neural mapping work and the H01 human tissue dataset — https://sites.research.google/gr/neural-mapping/impact/\n\nSponsorship and business inquiries: business@latent.space"
     }
   ],
   "stats": {
