@@ -1,7 +1,14 @@
 {
-  "generatedAt": "2026-12-04T14:41:18.842Z",
-  "count": 75,
+  "generatedAt": "2026-12-07T19:01:31.964Z",
+  "count": 76,
   "issues": [
+    {
+      "date": "2026-12-07",
+      "title": "Pretraining-Kurven, System-1-Ökonomie, Mafia-Drohungen",
+      "desc": "Anthropic liefert Transparenz, Regulierung und Effizienz bestimmen die Agenda.",
+      "href": "./issues/ai-builders-digest-2026-12-07.html",
+      "issue": "Nr. 76"
+    },
     {
       "date": "2026-12-04",
       "title": "Bots, Gemini 4 und Quanten-Deadline",

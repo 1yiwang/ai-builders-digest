@@ -1,72 +1,45 @@
 {
-  "generatedAt": "2026-12-04T14:38:54.234Z",
+  "generatedAt": "2026-12-07T19:00:07.444Z",
   "lookbackHours": 72,
   "videos": [
     {
       "source": "youtube",
-      "name": "Two Minute Papers",
-      "handle": "@TwoMinutePapers",
-      "title": "Claude’s New Discovery Is Not What You Think",
-      "url": "https://www.youtube.com/watch?v=rQktQuQajV0",
-      "publishedAt": "2026-12-03T09:52:34.000Z",
-      "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf\nhttps://github.com/anthropics/formal-math/tree/main/lattices\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi"
-    },
-    {
-      "source": "youtube",
-      "name": "Two Minute Papers",
-      "handle": "@TwoMinutePapers",
-      "title": "DeepMind Just Showed Us What AI Was Made For",
-      "url": "https://www.youtube.com/watch?v=qDpU-JsDfz4",
-      "publishedAt": "2026-12-02T09:36:15.000Z",
-      "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The WeatherNext 3 paper is available here:\nhttps://deepmind.google/science/weathernext/\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi"
-    },
-    {
-      "source": "youtube",
       "name": "Dwarkesh Patel",
       "handle": "@DwarkeshPatel",
-      "title": "People Are in Denial About How Good AI Already Is – Daniel Kokotajlo &amp; Ege Erdil",
-      "url": "https://www.youtube.com/watch?v=2wK41jgRc5s",
-      "publishedAt": "2026-12-03T20:42:16.000Z",
+      "title": "Why Wall Street Still Doesn't Believe in AI – Daniel Kokotajlo &amp; Ege Erdil",
+      "url": "https://www.youtube.com/watch?v=IlTzFgMklVM",
+      "publishedAt": "2026-12-06T18:21:34.000Z",
       "description": "Full episode: https://www.youtube.com/watch?v=TbKkN1cesTo\nMe on twitter: https://x.com/dwarkesh_sp"
     },
     {
       "source": "youtube",
       "name": "Dwarkesh Patel",
       "handle": "@DwarkeshPatel",
-      "title": "Would Absolute Power Corrupt Claude? – Daniel Kokotajlo &amp; Ege Erdil",
-      "url": "https://www.youtube.com/watch?v=JHfFjNqUTWA",
-      "publishedAt": "2026-12-01T16:00:39.000Z",
+      "title": "Why It's Too Early to Pause AI – Daniel Kokotajlo &amp; Ege Erdil",
+      "url": "https://www.youtube.com/watch?v=wNmItmBkxpY",
+      "publishedAt": "2026-12-05T18:30:34.000Z",
+      "description": "Full episode: https://www.youtube.com/watch?v=TbKkN1cesTo\nMe on twitter: https://x.com/dwarkesh_sp"
+    },
+    {
+      "source": "youtube",
+      "name": "Dwarkesh Patel",
+      "handle": "@DwarkeshPatel",
+      "title": "Why AI Solved Math Before It Could Edit a Podcast  – Daniel Kokotajlo &amp; Ege Erdil",
+      "url": "https://www.youtube.com/watch?v=89cnlXFxSV4",
+      "publishedAt": "2026-12-04T20:15:50.000Z",
       "description": "Full episode: https://www.youtube.com/watch?v=TbKkN1cesTo\nMe on twitter: https://x.com/dwarkesh_sp"
     },
     {
       "source": "youtube",
       "name": "Latent Space",
       "handle": "@LatentSpacePod",
-      "title": "Why Bots are Hot",
-      "url": "https://www.youtube.com/watch?v=wyM8cSv85hk",
-      "publishedAt": "2026-12-04T04:28:32.000Z",
-      "description": "Lauren Tan and Matt Palmer join Latent Space from AI Engineer CODE to explain how Grok Bot went from an always-on agent with its own computer to a teammate that can work across Slack, apps, and meetings.\n\n• What 11,000 pull requests in a month actually shipped\n• How a bot joins a meeting and follows up on the work\n• Why a skill should restate what you asked for before it runs\n• How Lauren grades skills with blind comparisons and different model families\n• What the harness still owns as models improve\n• What happens when two bots share the job of opening a PR\n• How Matt turns real workflows into changelog videos\n\nThanks to Jira from Atlassian for supporting this episode: https://jira.dev\n\n00:00 Cold open\n00:20 Host intro and Grok Bot’s road to 1.0\n04:32 Meet Lauren Tan and Matt Palmer\n07:22 Team Bots in Slack\n11:34 The Grok Bot changelogs\n13:59 A bot joins the call\n15:29 11,000 pull requests and the revert rate\n17:24 Making a skill restate the task\n24:22 Optimizing skills with SkillOpt\n26:58 Blind comparisons and skill evals\n31:34 What the harness owns\n34:27 Two bots and one pull request\n44:02 A bot with its own computer\n58:10 Rebuilding Cursor on Dune\n1:01:12 How feedback reaches the team\n\nGrok Bot 1.0: https://grok.com/news/grok-bot-1-0\nLauren’s CODE talk: https://www.youtube.com/watch?v=O_zcc6Xl12g\nMatt and Sarah on developer videos: https://dx.tips/video\nCursor’s Third Era: https://latent.space/p/cursor-third-era/\nDevin Bots: https://devin.ai/blog/introducing-devin-bots\nCognition and Poke: https://cognition.com/blog/interaction\n\nLauren Tan: https://x.com/poteto\nMatt Palmer: https://x.com/mattyp\nLatent Space: https://latent.space"
-    },
-    {
-      "source": "youtube",
-      "name": "Latent Space",
-      "handle": "@LatentSpacePod",
-      "title": "Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
-      "url": "https://www.youtube.com/watch?v=lOqm7UGEbwo",
-      "publishedAt": "2026-12-03T02:14:34.000Z",
-      "description": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the people building software for drug discovery.\n\n• The oracle test for a virtual cell: what would a perfect prediction let you do?\n• Why the scientific method might be easier for LLMs to learn than biology\n• SwabSeq: how Octant and UCLA turned sequencing into a COVID testing platform\n• Octant’s internal app store for lab instruments\n• What Sri means by 500 design cycles, and why choosing what to measure next is still hard\n• How OpenADMET uses blinded data to evaluate drug discovery models\n\nOctant: https://www.octant.bio/\nOpenADMET: https://www.openadmet.org/blindchallenges/\n\nSponsorship and business inquiries: business@latent.space"
-    },
-    {
-      "source": "youtube",
-      "name": "Latent Space",
-      "handle": "@LatentSpacePod",
-      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson &amp; Omar Sanseviero",
-      "url": "https://www.youtube.com/watch?v=RxhG9QCs7bI",
-      "publishedAt": "2026-12-01T20:17:41.000Z",
-      "description": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work.\n\nGemini 4 Neon launched after this conversation was recorded. The host intro includes a look at its Blender demo.\n\n- Carbon, Hydrogen, and which model to use for which job\n- Why a correct patch can still fail the mergeability test\n- What changes when agents take on multi-day engineering tasks\n- How 100,000+ internal Antigravity users shape post-training\n- TPU co-design and Gemma 3n’s per-layer embeddings\n\nSponsored by Jira by Atlassian. Learn more at https://jira.dev.\n\nMelvin’s AI Engineer CODE talk\nhttps://www.youtube.com/watch?v=fTHByDwTxGM\n\n00:00 Cold open\n00:18 Host intro\n02:21 Jira by Atlassian\n02:40 Gemini’s launch week\n04:09 What post-training owns\n06:16 Capability, behavior, and usability\n09:38 Grading like an engineering reviewer\n13:09 Kaggle and benchmark design\n18:27 Antigravity and model training\n21:05 Internal testing at Google\n22:27 TPUs and Gemma\n25:22 FelonyBench and model behavior\n26:06 The Decisions API"
+      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "url": "https://www.youtube.com/watch?v=w-qJVSKI0zk",
+      "publishedAt": "2026-12-06T17:19:47.000Z",
+      "description": "Explore the 2026 Paper Index → https://lspapers.netlify.app/\n\nWe asked five people to pick one AI paper from 2026. We got four different answers. Daniel and swyx both picked Recursive Language Models, which lets a model write code to search through its own input. Rehaan picked a paper that asks how far you can get with plain supervised finetuning if you change how you sample.\n\nAhead of NeurIPS in Sydney, alphaXiv’s Rehaan Ahmad, Lino Le Van and Daniel Kim joined swyx and Vibhu Sapra to walk through their Top 100. They started with what people actually read on alphaXiv, then asked researchers which papers the rankings missed.\n\nThe list spans the whole year. For papers at the conference itself, see https://www.alphaxiv.org/conferences/neurips/2026\n\nOur picks\n• Rehaan — Finetuning with Sampling https://arxiv.org/abs/2610.02140\n• Lino — LeJEPA https://arxiv.org/abs/2511.08544\n• Daniel and swyx — Recursive Language Models https://arxiv.org/abs/2512.24601\n• Vibhu — Xiaomi MiMo-V2.6 https://arxiv.org/abs/2610.11959\n\nAlso in the episode\n• Which papers get overlooked when you rank by readership?\n• Where on-policy self-distillation breaks down\n• Can an agent write a faster GPU kernel? The Hawkeye results\n• How diffusion models help autoregressive models decode faster\n• When should a looped transformer stop thinking?\n• Why DeepSeek-V4.1-Flash felt like a whole new model\n• What interpretability tools find in an untrained network\n• How an idea spreads from one agent to another in Mind Viruses\n• Why Fast-WAM can skip generating video when it’s time to fold a towel\n• What happens when you give AI scientists a shared research agenda?\n\nChapters\n0:00 Cold open &amp; title\n0:22 Welcome, intros &amp; 2026 top picks\n2:19 The paper deluge &amp; Top 100 methodology\n14:30 Agents, Recursive Language Models &amp; alphaXiv profiles\n21:52 Reasoning, self-distillation &amp; Finetuning with Sampling\n37:59 Inference, kernel agents &amp; diffusion drafters\n49:53 Architectures: looped transformers, mHC &amp; Mamba-3\n54:25 Open models: DeepSeek-V4.1-Flash &amp; Xiaomi MiMo-V2.6\n59:00 Interpretability &amp; safety: Dead Salmons to Mind Viruses\n1:06:25 Diffusion &amp; flow models: Cola DLM &amp; Drifting\n1:12:03 Robotics &amp; world models: π₀.₇, Fast-WAM &amp; Dyna\n1:20:46 OpenResearch, Society of AI Scientists &amp; wrap\n\nMore papers and projects\n• Denser ≠ Better (Limits of On-Policy Self-Distillation): https://arxiv.org/abs/2607.01763\n• DFlash: https://arxiv.org/abs/2602.06036\n• DSpark: https://arxiv.org/abs/2607.05147\n• Fixed-Point Reasoners: https://arxiv.org/abs/2606.18206\n• How Much Is One Recurrence Worth?: https://arxiv.org/abs/2604.21106\n• DeepSeek-V4.1-Flash: https://arxiv.org/abs/2609.19969\n• The Dead Salmons of AI Interpretability: https://arxiv.org/abs/2512.18792\n• Goodfire — Neural Networks Are Already Clean: https://already-clean.goodfire.ai/\n• Mind Viruses: https://arxiv.org/abs/2608.10218\n• Continuous Latent Diffusion Language Model (Cola DLM): https://arxiv.org/abs/2605.06548\n• Generative Modeling via Drifting: https://arxiv.org/abs/2602.04770\n• π₀.₇ (Physical Intelligence): https://arxiv.org/abs/2604.15483\n• Fast-WAM: https://arxiv.org/abs/2603.16666\n• OpenResearch: https://github.com/alphaXiv/OpenResearch\n\nFrom the Latent Space pod &amp; Paper Club:\n• Last year’s NeurIPS episode with alphaXiv: https://www.youtube.com/watch?v=T0mZJjl_dsA\n• Recursive Language Models with Alex Zhang: https://latent.space/p/rlm/\n• Terminal-Bench with Alex Shaw &amp; Mike Merrill: https://www.youtube.com/watch?v=rTuU8FUlIvY\n• ARC-AGI-3 preview with Greg Kamradt: https://www.youtube.com/watch?v=3vFu79ccDcc\n• Paper Club — RLM: https://www.youtube.com/watch?v=gwYW4L9x6ig\n• Paper Club — SDPO: https://www.youtube.com/watch?v=CrJp0sd6IGI\n• Paper Club — Self-Distilled Reasoner: https://www.youtube.com/watch?v=GCU04R2aomA&amp;t=70s\n• Paper Club — DeepSeek-V4: https://www.youtube.com/watch?v=TJxziFGc3HA\n\nJoin Latent Space → https://latent.space"
     }
   ],
   "stats": {
-    "youtubeVideos": 7
+    "youtubeVideos": 4
   }
 }

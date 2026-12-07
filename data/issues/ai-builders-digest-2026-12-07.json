@@ -1,0 +1,246 @@
+{
+  "title": "AI Builders Digest",
+  "subtitle": "Bilingual edition / Zweisprachige Ausgabe",
+  "publishDate": "2026-12-07",
+  "editionName": "DE+EN Ausgabe",
+  "intro": {
+    "kicker": "Einleitung / Editor's Note",
+    "text": "Anthropic zeigt nun seine Pretraining-Kurven und schließt sich OpenAI und MAI an. Gleichzeitig wirft Dario Amodei einem Investor Mafia-Methoden gegen staatliche Sicherheitsregeln vor. Währenddessen optimiert TypeSafe AI mit Jev Intelligenz pro Dollar. Diese Entwicklungen verbinden Transparenz, Regulierung und Kostendruck im KI-Bau."
+  },
+  "archive": {
+    "title": "Pretraining-Kurven, System-1-Ökonomie, Mafia-Drohungen",
+    "desc": "Anthropic liefert Transparenz, Regulierung und Effizienz bestimmen die Agenda."
+  },
+  "viewLabels": {
+    "rewrite": "Kurz",
+    "original": "Original"
+  },
+  "footerNote": "Source: AI Builders Digest. Generated on 2026-12-07.",
+  "sections": [
+    {
+      "title": "Frontier Model Efficiency: Pretraining Curves and System-1 Cost Economics / Frontier-Effizienz: Pretraining-Kurven und System-1-Kostenökonomie",
+      "desc": "Both stories focus on getting more model capability per compute dollar and making frontier progress more transparent.",
+      "cards": [
+        {
+          "authorKey": "podcast:The Cognitive Revolution",
+          "sourceName": "The Cognitive Revolution",
+          "sourceUrl": "https://www.cognitiverevolution.ai/jev-the-system-1-model-typesafe-ai-s-diogo-almeida-on-maximizing-intelligence-from-latent-space/",
+          "priority": 1,
+          "en": {
+            "rewrite": [
+              "Diogo Almeida (TypeSafe AI) presents Jev, a System 1 model built to maximize intelligence per dollar.",
+              "The Latent.Space cross-posted conversation centers on latency and cost tradeoffs rather than raw capability."
+            ],
+            "original": [
+              "Episode titled: Jev, the System 1 Model: TypeSafe AI's Diogo Almeida on Maximizing Intelligence/$, from Latent.Space."
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Diogo Almeida (TypeSafe AI) stellt Jev vor, ein System-1-Modell, das Intelligenz pro Dollar maximieren soll.",
+              "Das von Latent.Space übernommene Gespräch dreht sich um Latenz- und Kostenkompromisse statt um reine Leistungsfähigkeit."
+            ],
+            "original": [
+              "Episodentitel: Jev, das System-1-Modell: TypeSafe AIs Diogo Almeida über Maximierung von Intelligenz pro Dollar, von Latent.Space."
+            ]
+          }
+        },
+        {
+          "authorKey": "blog:Latent Space",
+          "sourceName": "Latent Space",
+          "sourceUrl": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+          "priority": 1,
+          "en": {
+            "rewrite": [
+              "Latent Space AINews reports Anthropic has joined OpenAI and MAI in publishing pretraining curves.",
+              "A community run: Qwen4-35B-A3B with 56.4B params hits 42 tok/s decode and 625 tok/s prefill on an 8GB RTX 4070 laptop."
+            ],
+            "original": [
+              "Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+              "at 42 tok/s decode and 625 tok/s prefill on an 8GB RTX 4070 LAPTOP with only 16GB RAM"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Laut Latent Space AINews veröffentlicht nun auch Anthropic Pretraining-Kurven, nach OpenAI und MAI.",
+              "Community-Lauf: Qwen4-35B-A3B mit 56,4 Mrd. Parametern erreicht 42 Tokens/s Decode und 625 Tokens/s Prefill auf einer 8-GB-RTX-4070-Laptop-GPU."
+            ],
+            "original": [
+              "Anthropic schließt sich OpenAI und MAI an und veröffentlicht seine Pretraining-Kurve.",
+              "42 Tokens/s Decode und 625 Tokens/s Prefill auf einem 8-GB-RTX-4070-Laptop mit nur 16 GB RAM"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "AI Policy, Safety, and Financial Skepticism / KI-Politik, Sicherheit und finanzielle Skepsis",
+      "desc": "Regulators, investors, and markets are pushing back on AI's trajectory in very different ways.",
+      "cards": [
+        {
+          "authorKey": "blog:The Decoder",
+          "sourceName": "The Decoder",
+          "sourceUrl": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "Dario Amodei claims an investor used mafia-style threats to oppose state AI safety rules.",
+              "The allegation intensifies the fight over California-style AI regulation versus industry lobbying."
+            ],
+            "original": [
+              "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules."
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Dario Amodei behauptet, ein Investor habe mit Mafia-Methoden gegen staatliche KI-Sicherheitsregeln gekämpft.",
+              "Der Vorwurf verschärft den Streit um kalifornische KI-Regulierung gegen Industrie-Lobbyismus."
+            ],
+            "original": [
+              "Anthropic-CEO Amodei sagt, ein Investor habe mit \"Mafia-Methoden\" gegen staatliche Sicherheitsregeln gekämpft."
+            ]
+          }
+        },
+        {
+          "authorKey": "youtube:@DwarkeshPatel",
+          "sourceName": "Dwarkesh Patel",
+          "sourceUrl": "https://www.youtube.com/watch?v=IlTzFgMklVM",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "Dwarkesh Patel interviews Daniel Kokotajlo and Ege Erdil on why Wall Street remains skeptical of AI's economic payoff.",
+              "The conversation contrasts financial-market caution with AI lab expectations for transformative growth."
+            ],
+            "original": [
+              "Why Wall Street Still Doesn't Believe in AI – Daniel Kokotajlo & Ege Erdil"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Dwarkesh Patel spricht mit Daniel Kokotajlo und Ege Erdil darüber, warum die Wall Street weiterhin am wirtschaftlichen Nutzen von KI zweifelt.",
+              "Das Gespräch stellt die Vorsicht der Finanzmärkte den Wachstumserwartungen der KI-Labore gegenüber."
+            ],
+            "original": [
+              "Warum die Wall Street immer noch nicht an KI glaubt – Daniel Kokotajlo & Ege Erdil"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Open-Weight Speech Recognition / Open-Weight-Spracherkennung",
+      "desc": "A new open model claims benchmark leadership in speech recognition.",
+      "cards": [
+        {
+          "authorKey": "blog:The Decoder",
+          "sourceName": "The Decoder",
+          "sourceUrl": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "Cohere releases Transcribe 2, an open-weight speech recognition model that tops benchmark leaderboards.",
+              "The open-weight release sharpens competition in the ASR space."
+            ],
+            "original": [
+              "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks."
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Cohere veröffentlicht Transcribe 2, ein Open-Weight-Spracherkennungsmodell, das Benchmark-Ranglisten anführt.",
+              "Die Open-Weight-Veröffentlichung verschärft den Wettbewerb im ASR-Bereich."
+            ],
+            "original": [
+              "Coheres Transcribe 2 führt Open-Weight-Spracherkennungs-Benchmarks an."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "LLM Developer Experience: SQLite Agents and UI Smells / LLM-Entwicklererfahrung: SQLite-Agenten und UI-Smells",
+      "desc": "Simon Willison ships two practical resources for building LLM-powered tools with better UX.",
+      "cards": [
+        {
+          "authorKey": "blog:Simon Willison",
+          "sourceName": "Simon Willison",
+          "sourceUrl": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "Simon Willison launches Datasette Agent, an AI assistant for analyzing data in SQLite, as Datasette Advent Day 5.",
+              "The tool applies LLM queries directly to SQLite databases, making conversational data analysis local and inspectable."
+            ],
+            "original": [
+              "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Simon Willison veröffentlicht Datasette Agent, einen KI-Assistenten für die Datenanalyse in SQLite, als Datasette Advent Tag 5.",
+              "Das Tool wendet LLM-Abfragen direkt auf SQLite-Datenbanken an und macht konversationelle Datenanalyse lokal und nachvollziehbar."
+            ],
+            "original": [
+              "Datasette Agent – ein KI-Assistent für die Datenanalyse in SQLite (Datasette Advent Tag 5)"
+            ]
+          }
+        },
+        {
+          "authorKey": "blog:Simon Willison",
+          "sourceName": "Simon Willison",
+          "sourceUrl": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+          "priority": 3,
+          "en": {
+            "rewrite": [
+              "Simon Willison catalogs common LLM UI 'smells' and patterns to avoid them.",
+              "The post targets developers building chat and agent interfaces with practical design guidance."
+            ],
+            "original": [
+              "LLM UI Smells & How to Avoid Them"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Simon Willison katalogisiert häufige LLM-UI-„Smells\" und Muster, um sie zu vermeiden.",
+              "Der Beitrag richtet sich an Entwickler, die Chat- und Agenten-Interfaces mit praktischer Designanleitung bauen."
+            ],
+            "original": [
+              "LLM-UI-Smells und wie man sie vermeidet"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "runId": "issue-20261207190017-903b70",
+    "generatedAt": "2026-12-07T19:01:31.779Z",
+    "provider": "anthropic",
+    "model": "deepseek-v4-pro",
+    "promptSha256": "17f3e628a943cbd50e4b3a6aaddbee803651415d116e2261985ce3749597debc",
+    "prepareVersion": "6fb3a1f2e307",
+    "fallbackUsed": false,
+    "repairAttempts": 0,
+    "latencyMs": 73822,
+    "tokensIn": 1451,
+    "tokensOut": 10138,
+    "estCostUsd": 0.003042,
+    "candidatesIn": 21,
+    "shortlistSize": 12,
+    "cardsPublished": 7,
+    "truncation": {
+      "rawChars": 129632,
+      "preparedChars": 4117,
+      "budgetTokens": 12000
+    },
+    "sourceUrls": [
+      "https://www.cognitiverevolution.ai/jev-the-system-1-model-typesafe-ai-s-diogo-almeida-on-maximizing-intelligence-from-latent-space/",
+      "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+      "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+      "https://www.youtube.com/watch?v=IlTzFgMklVM",
+      "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
+      "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
+    ]
+  }
+}
