@@ -1,0 +1,246 @@
+{
+  "title": "AI Builders Digest",
+  "subtitle": "Bilingual edition / Zweisprachige Ausgabe",
+  "publishDate": "2026-12-09",
+  "editionName": "DE+EN Ausgabe",
+  "intro": {
+    "kicker": "Einleitung / Editor's Note",
+    "text": "OpenAI meldet einen rechengetriebenen Sprung bei internen Modellen und spricht von neuen Frontier-Fähigkeiten. Währenddessen zeigen Latent Space und Hugging Face, dass auch kleinere Modelle auf Workstations echte Fortschritte liefern. Agenten-Infrastruktur wird mit Apify, Formal und Perplexity zum Sicherheits- und Handelsthema. Diese Entwicklungen verbindet die Frage, wo KI-Leistung tatsächlich ankommt."
+  },
+  "archive": {
+    "title": "Agenten-Checks und Rechen-Sprünge",
+    "desc": "OpenAI meldet einen Rechen-Sprung, Nano Banana 3 führt Bild-Editier-Benchmarks an, und Agenten brauchen Sicherheits- sowie Commerce-Layer."
+  },
+  "viewLabels": {
+    "rewrite": "Kurz",
+    "original": "Original"
+  },
+  "footerNote": "Source: AI Builders Digest. Generated on 2026-12-09.",
+  "sections": [
+    {
+      "title": "Frontier Scaling & Local Compute / Frontier-Skalierung & lokale Rechenleistung",
+      "desc": "OpenAI says more compute unlocks new capabilities; Hugging Face shows small language models on a Lenovo workstation.",
+      "cards": [
+        {
+          "authorKey": "blog:The Decoder",
+          "sourceName": "The Decoder",
+          "sourceUrl": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
+          "priority": 1,
+          "en": {
+            "rewrite": [
+              "OpenAI says an internal model's compute-driven jump unlocks 'exciting frontier capabilities.'",
+              "The report highlights that raw compute scaling, not just architecture tweaks, is driving the next capability jump."
+            ],
+            "original": [
+              "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\""
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "OpenAI meldet einen rechengetriebenen Sprung bei einem internen Modell und spricht von 'aufregenden Frontier-Fähigkeiten'.",
+              "Laut The Decoder deutet dies darauf hin, dass reines Compute-Scaling weiterhin neue Fähigkeitsschwellen öffnet."
+            ],
+            "original": [
+              "OpenAI sagt, sein internes Modell hat durch Rechenleistung einen Sprung gemacht und \"aufregende Frontier-Fähigkeiten\" freigeschaltet."
+            ]
+          }
+        },
+        {
+          "authorKey": "blog:Hugging Face",
+          "sourceName": "Hugging Face",
+          "sourceUrl": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "Hugging Face recaps a 24-hour hackathon using small language models on a Lenovo ThinkStation PGX with NVIDIA GB10.",
+              "The post shows builders shipping SLM-based apps locally on workstation-class hardware."
+            ],
+            "original": [
+              "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Hugging Face fasst einen 24-Stunden-Hackathon mit kleinen Sprachmodellen auf einer Lenovo ThinkStation PGX mit NVIDIA GB10 zusammen.",
+              "Der Beitrag zeigt, was Entwickler lokal auf Workstation-Hardware mit SLMs bauen können."
+            ],
+            "original": [
+              "Was man in 24 Stunden mit kleinen Sprachmodellen auf einer Lenovo ThinkStation PGX (NVIDIA GB10) bauen kann"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Agent Infrastructure: Commerce & Security / Agenten-Infrastruktur: Handel & Sicherheit",
+      "desc": "From Jan Čurn's agentic commerce map to Formal's security layer and Perplexity's Codex use, these stories show production agent scaffolding.",
+      "cards": [
+        {
+          "authorKey": "youtube:@LatentSpacePod",
+          "sourceName": "Latent Space Podcast",
+          "sourceUrl": "https://www.youtube.com/watch?v=RgKcyG61-3Y",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "Latent Space interviews Jan Čurn, CEO of Apify, about the state of agentic commerce.",
+              "The discussion maps what works today when agents buy, sell, and interact with e-commerce platforms."
+            ],
+            "original": [
+              "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Latent Space spricht mit Jan Čurn, CEO von Apify, über den Stand des agentischen Handels.",
+              "Die Episode beleuchtet, wie KI-Agenten zunehmend mit Shop-Systemen interagieren und Handelsabläufe übernehmen."
+            ],
+            "original": [
+              "⚡️ The State of Agentic Commerce — Jan Čurn, CEO von Apify"
+            ]
+          }
+        },
+        {
+          "authorKey": "youtube:@ycombinator",
+          "sourceName": "Y Combinator",
+          "sourceUrl": "https://www.youtube.com/watch?v=wdxQsiol1Os",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "Y Combinator interviews Formal about building the security layer for AI agents.",
+              "Formal's focus is on controlling what agents can access, do, and audit as they take action."
+            ],
+            "original": [
+              "Formal: Building The Security Layer For AI Agents"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Y Combinator spricht mit Formal über den Aufbau einer Sicherheitsschicht für KI-Agenten.",
+              "Formal arbeitet an Kontrolle, Berechtigungen und Auditierbarkeit für Agentenaktionen."
+            ],
+            "original": [
+              "Formal: Building The Security Layer For AI Agents"
+            ]
+          }
+        },
+        {
+          "authorKey": "blog:OpenAI",
+          "sourceName": "OpenAI",
+          "sourceUrl": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "Perplexity used OpenAI Codex and Daybreak to build and secure its AI search product.",
+              "The customer story shows Codex handling code generation while Daybreak adds security tooling to an AI-native search stack."
+            ],
+            "original": [
+              "Perplexity builds and secures AI search with Codex and Daybreak"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Perplexity hat seine KI-Suche mit OpenAI Codex und Daybreak gebaut und abgesichert.",
+              "Die Customer Story zeigt, wie Codex für Codegenerierung und Daybreak für Sicherheit in einem KI-nativen Such-Stack sorgt."
+            ],
+            "original": [
+              "Perplexity baut und sichert KI-Suche mit Codex und Daybreak"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Image Generation: Editability Is All You Need / Bildgenerierung: Editierbarkeit ist alles",
+      "desc": "Nano Banana 3's leaderboard results show multi-image editing and 3D imaging are now more decisive than raw text-to-image.",
+      "cards": [
+        {
+          "authorKey": "blog:Latent Space",
+          "sourceName": "Latent Space",
+          "sourceUrl": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+          "priority": 1,
+          "en": {
+            "rewrite": [
+              "Nano Banana 3 leads multi-image editing and 3D imaging on leaderboards, beating GPT Image 2.5 Sunburst in 3D by 1564 to 1545.",
+              "Pricing runs $0.034 per 1K tokens to $0.34 at 8K; editability improves sharply, but text-to-image gains are weaker."
+            ],
+            "original": [
+              "Pricing: $0.034 at 1K up to $0.34 at 8K",
+              "Results are strongest on editing and weaker on pure text-to-image"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Nano Banana 3 führt bei Multi-Image-Editing und 3D-Bildgebung; schlägt GPT Image 2.5 Sunburst mit 1564 zu 1545.",
+              "Preis: 0,034 $/1K bis 0,34 $/8K Token; Bearbeitung stark verbessert, reine Text-zu-Bild-Gewinne schwächer."
+            ],
+            "original": [
+              "Preis: 0,034 $ bei 1K bis 0,34 $ bei 8K",
+              "Ergebnisse sind am stärksten beim Editieren und schwächer bei reiner Text-zu-Bild-Erzeugung"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Protocol-Based Publishing / Protokollbasiertes Publizieren",
+      "desc": "Simon Willison highlights a service that publishes SQLite databases over the AT Protocol, connecting Bluesky to open data.",
+      "cards": [
+        {
+          "authorKey": "blog:Simon Willison",
+          "sourceName": "Simon Willison",
+          "sourceUrl": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "dbshare.town lets anyone publish SQLite databases via AT Protocol and Bluesky.",
+              "Simon Willison explains how it turns Bluesky's social protocol into an open data-sharing backend."
+            ],
+            "original": [
+              "dbshare.town publishes SQLite databases via AT Protocol and Bluesky"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "dbshare.town veröffentlicht SQLite-Datenbanken über das AT Protocol und Bluesky.",
+              "Simon Willison erklärt, wie Blueskys Protokoll dadurch zu einem offenen Daten-Backend wird."
+            ],
+            "original": [
+              "dbshare.town veröffentlicht SQLite-Datenbanken über AT Protocol und Bluesky"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "runId": "issue-20261209203256-3c62fb",
+    "generatedAt": "2026-12-09T20:34:14.408Z",
+    "provider": "anthropic",
+    "model": "deepseek-v4-pro",
+    "promptSha256": "17f3e628a943cbd50e4b3a6aaddbee803651415d116e2261985ce3749597debc",
+    "prepareVersion": "6fb3a1f2e307",
+    "fallbackUsed": false,
+    "repairAttempts": 0,
+    "latencyMs": 77600,
+    "tokensIn": 1364,
+    "tokensOut": 11077,
+    "estCostUsd": 0.003293,
+    "candidatesIn": 31,
+    "shortlistSize": 12,
+    "cardsPublished": 7,
+    "truncation": {
+      "rawChars": 189834,
+      "preparedChars": 3818,
+      "budgetTokens": 12000
+    },
+    "sourceUrls": [
+      "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
+      "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "https://www.youtube.com/watch?v=RgKcyG61-3Y",
+      "https://www.youtube.com/watch?v=wdxQsiol1Os",
+      "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+      "https://simonwillison.net/2026/Dec/9/dbshare-town/"
+    ]
+  }
+}

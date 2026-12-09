@@ -1,7 +1,14 @@
 {
-  "generatedAt": "2026-12-07T19:01:31.964Z",
-  "count": 76,
+  "generatedAt": "2026-12-09T20:34:14.595Z",
+  "count": 77,
   "issues": [
+    {
+      "date": "2026-12-09",
+      "title": "Agenten-Checks und Rechen-Sprünge",
+      "desc": "OpenAI meldet einen Rechen-Sprung, Nano Banana 3 führt Bild-Editier-Benchmarks an, und Agenten brauchen Sicherheits- sowie Commerce-Layer.",
+      "href": "./issues/ai-builders-digest-2026-12-09.html",
+      "issue": "Nr. 77"
+    },
     {
       "date": "2026-12-07",
       "title": "Pretraining-Kurven, System-1-Ökonomie, Mafia-Drohungen",
