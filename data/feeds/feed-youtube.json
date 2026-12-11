@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-09T20:32:51.490Z",
+  "generatedAt": "2026-12-11T23:12:45.569Z",
   "lookbackHours": 72,
   "videos": [
     {
       "source": "youtube",
-      "name": "Y Combinator",
-      "handle": "@ycombinator",
-      "title": "Formal: Building The Security Layer For AI Agents",
-      "url": "https://www.youtube.com/watch?v=wdxQsiol1Os",
-      "publishedAt": "2026-12-09T15:00:33.000Z",
-      "description": "In this episode of Founder Firesides, Garry sits down with Mokhtar Bacha, the solo founder of Formal (S20), about securing AI agents for business use. They discuss Formal's $35 million funding round led by Andreessen Horowitz, its customers that include Cursor and Notion, and Bacha's focus on agents running in the cloud.\n\nhttps://www.formal.ai/\n\nChapters:\n\n00:00 — Securing AI Agents With Formal\n03:47 — Network-Level Guardrails and a $35M Series A\n06:49 — From Crypto to Cybersecurity\n10:14 — AI-Written Policies and Cloud Agents\n14:03 — Earning Customer Trust as a Solo Founder\n17:33 — Why Cursor Chose to Buy, Not Build\n21:20 — The Blind Spots in Enterprise AI\n24:51 — Why Agents Belong in the Cloud\n28:01 — Building for the Next Wave of AI\n\nApply to Y Combinator: https://www.ycombinator.com/apply\nWork at a startup: https://www.ycombinator.com/jobs"
-    },
-    {
-      "source": "youtube",
-      "name": "Y Combinator",
-      "handle": "@ycombinator",
-      "title": "The AI Helping America’s Biggest Homebuilders Build Faster",
-      "url": "https://www.youtube.com/watch?v=GIVoUb5nvVI",
-      "publishedAt": "2026-12-08T15:30:13.000Z",
-      "description": "PermitFlow (YC W22) is using AI to make construction permitting faster and more predictable, helping builders research local requirements, prepare applications, and secure permits. The company has raised more than $90 million and works with five of the top 10 homebuilders in America.\n\nIn this Fireside, co-founders Samuel Lam and Francis Thumpasery join YC President &amp; CEO Garry Tan to share how delivering outcomes instead of just software helped them grow from $500-a-month subscriptions to multimillion-dollar contracts. They discuss how customer referrals drove that growth, why better AI models matter in a market with more than 20,000 jurisdictions, and their vision for helping builders decide what to build—not just how to get it approved.\n\nhttps://www.permitflow.com\n\nChapters:\n00:00 — What PermitFlow Does\n03:13 — From $500 a Month to Multimillion-Dollar Deals\n06:57 — The Vision Beyond Permitting\n10:43 — Grit, Growth, and Lessons From YC\n15:20 — Navigating 20,000+ Jurisdictions With AI\n\nApply to Y Combinator: https://www.ycombinator.com/apply\nWork at a startup: https://www.ycombinator.com/jobs"
-    },
-    {
-      "source": "youtube",
       "name": "Two Minute Papers",
       "handle": "@TwoMinutePapers",
-      "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
-      "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
-      "publishedAt": "2026-12-08T14:23:44.000Z",
-      "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 Qwen 4 35B is available here:\nhttps://huggingface.co/Qwen/Qwen4-35B-A3B\n\nSources:\nhttps://x.com/jurlycat/status/2129401253717533047\nhttps://x.com/witcheer/status/2128798970592030934\nhttps://x.com/analogalok/status/2128823743585902893\nhttps://x.com/loktar00/status/2128699741164777781\nhttps://x.com/loktar00/status/2128695052377756142\nhttps://x.com/talkaboutdesign/status/2129245762525528462\nhttps://x.com/leo114119/status/2130197818841419983/video/1\nhttps://x.com/bing_xxxx/status/2128896549715665198\nhttps://x.com/unbug/status/2129194870418153745/video/1\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi"
+      "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+      "url": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
+      "publishedAt": "2026-12-10T09:22:15.000Z",
+      "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://zhoujingyu.com/nedo/\nTry it out: https://zhoujingyu.com/nedo/?fullscreen\n\nWebGPU: https://x.com/scottstts/status/2130085353239261390\nhttps://github.com/scottstts/NeDO-Web-Sim\nhttps://x.com/serozdarturk/status/2129972630707225015\nhttps://three-drape.pages.dev/\n\nBlender Addon: \nhttps://github.com/Ni-zav/nedo-blender\nhttps://x.com/hyungjin_luke/status/2129949712304468219\n\nSources:\nhttps://x.com/serozdarturk/status/2129972630707225015\nhttps://x.com/hyungjin_luke/status/2129949712304468219\nhttps://x.com/mhamilton3141/status/2130087407538098490\nhttps://x.com/boona11/status/2130010432286912970\nhttps://x.com/scottstts/status/2130085353239261390\nhttps://x.com/0xnglif/status/2129962111535313288\nhttps://x.com/0fir0z/status/2129662764889276529\nhttps://x.com/boona11/status/2130108262414524654\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi"
+    },
+    {
+      "source": "youtube",
+      "name": "Dwarkesh Patel",
+      "handle": "@DwarkeshPatel",
+      "title": "What Happens When You Give an AI Money and Freedom? – Daniel Kokotajlo &amp; Ege Erdil",
+      "url": "https://www.youtube.com/watch?v=JGa-NbwbxI8",
+      "publishedAt": "2026-12-11T17:21:32.000Z",
+      "description": "Full episode: https://www.youtube.com/watch?v=TbKkN1cesTo\nMe on twitter: https://x.com/dwarkesh_sp"
+    },
+    {
+      "source": "youtube",
+      "name": "Dwarkesh Patel",
+      "handle": "@DwarkeshPatel",
+      "title": "Why AI Still Can't Be Trusted to Do AI Research – Daniel Kokotajlo &amp; Ege Erdil",
+      "url": "https://www.youtube.com/watch?v=u1dcX788O_Q",
+      "publishedAt": "2026-12-10T20:55:14.000Z",
+      "description": "Full episode: https://www.youtube.com/watch?v=TbKkN1cesTo\nMe on twitter: https://x.com/dwarkesh_sp"
     },
     {
       "source": "youtube",
@@ -40,33 +40,15 @@
     },
     {
       "source": "youtube",
-      "name": "Dwarkesh Patel",
-      "handle": "@DwarkeshPatel",
-      "title": "Why Superintelligence Could Be Just 3 Years Away – Daniel Kokotajlo &amp; Ege Erdil",
-      "url": "https://www.youtube.com/watch?v=IhQSZ9LQurg",
-      "publishedAt": "2026-12-07T19:49:30.000Z",
-      "description": "Full episode: https://www.youtube.com/watch?v=TbKkN1cesTo\nMe on twitter: https://x.com/dwarkesh_sp"
-    },
-    {
-      "source": "youtube",
       "name": "Latent Space",
       "handle": "@LatentSpacePod",
-      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
-      "url": "https://www.youtube.com/watch?v=RgKcyG61-3Y",
-      "publishedAt": "2026-12-08T16:00:27.000Z",
-      "description": "Apify paid developers over $2 million in October, four times what it paid a year earlier. What are people buying? Often it’s a small piece of software that does one job, like pulling event listings from Luma.\n\nAt AI Engineer CODE, Apify cofounder and CEO Jan Čurn joins swyx to talk about who builds those tools, how they get paid, and what changes when the customer is an AI agent.\n\n• How Jan got into the AI Engineer MCP track using MCP\n• What makes a scraper worth maintaining for just 20 customers\n• Why an agent might need a wallet when it already has an API key\n• How to quote a price before you know how many results a job will return\n• The three-digit invoice number that capped Apify at 1,000 invoices a day\n• Is Apify the OpenRouter for tools?\n\nThanks to Jira by Atlassian for sponsoring this episode. Learn more at https://jira.dev\n\nChapters\n00:00 $2 million a month to creators\n00:21 Are agents actually buying anything?\n01:28 Jira by Atlassian\n01:44 Jan Čurn and the MCP application\n02:28 What’s an Apify Actor?\n04:12 Getting a two-sided marketplace started\n04:32 What Apify pays creators\n05:30 Why web scraping sells\n06:49 Lead generation and automated workflows\n08:37 How agents pay for tools\n09:21 x402 and the Machine Payments Protocol\n10:06 One API key in Claude\n11:21 Watch an agent pay for a Luma scraper\n12:20 Pricing a job with an unknown cost\n13:10 Building a billing system\n14:44 Running out of invoice numbers\n15:25 The OpenRouter analogy\n17:46 Rethinking security\n20:22 Designing for agents with MCP and plain text\n21:59 The case for smaller engineering events\n\nLinks\nJan Čurn — https://x.com/jancurn\nApify Store — https://apify.com/store\nApify’s creator payouts and agent demo — https://blog.apify.com/run-by-apify-2026-keynote/\nJan’s AI Engineer talk — https://youtu.be/blW-lSd5CYQ\nLatent Space — https://latent.space"
-    },
-    {
-      "source": "youtube",
-      "name": "Latent Space",
-      "handle": "@LatentSpacePod",
-      "title": "How to Build a Factory for One Patient — Fred Parietti, Multiply Labs",
-      "url": "https://www.youtube.com/watch?v=Ra9R_egIXLQ",
-      "publishedAt": "2026-12-07T22:57:31.000Z",
-      "description": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti, 1:19:44\n\nA single batch can contain five million identical tablets. For a personalized cell therapy, the entire batch is for one patient. How do you get the economics of mass production when the batch size stays at one?\n\nWe visited Fred Parietti, MIT robotics PhD and cofounder and CEO of Multiply Labs, to see his answer. Multiply builds robots that can work with equipment drugmakers already use. As Fred puts it, “Our motto is never mess with biology.”\n\nWhere does physical AI earn its keep? Fred says his team can hand-code most of the work. It’s the last 5–10% of oddball tasks that make learning from demonstrations worth the trouble. Even collecting those demonstrations poses a problem. Give an expert a joystick and you change the very behavior you’re trying to capture.\n\nListen and read the show notes at https://latent.space/p/multiply/\nMeet Fred and the team at https://www.multiplylabs.com/team\n\nChapters\n00:00 How many demonstrations does a robot need?\n01:29 Inside Multiply Labs’ robotic factory\n09:00 Why charge for usage in manufacturing?\n12:30 Moving risk from biology to engineering\n16:20 Why Fred wants humanoids on wheels\n19:45 Where hand-coded automation gives way to physical AI\n39:55 The economics of a batch of one\n44:22 How teleoperation changes an expert’s behavior\n47:10 When 5–10 demonstrations can be enough, according to Fred\n58:30 What Formula One engineers bring to robotics\n1:00:02 Can US manufacturing come back without the jobs?\n1:10:02 Who gets the savings when manufacturing gets cheaper?\n1:12:20 Fred’s $50K aspiration for a $500K treatment\n1:19:44 Ferraris, cell therapy and factory capacity\n1:27:30 How incentives slow down automation\n\nSponsorship and business inquiries: business@latent.space"
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine",
+      "url": "https://www.youtube.com/watch?v=BSh9_j5MtOA",
+      "publishedAt": "2026-12-10T21:50:44.000Z",
+      "description": "If 100 coding agents try to build the same app, how do you pick a winner? A compiler can tell you which versions build. Which one gets a paying customer?\n\nLovable cofounder and CTO Fabian Hedin joins Latent Space and Scott Tolinski of Syntax at AI Engineer CODE. Fabian walks us through why Lovable’s first attempt at multiple agents made the product worse, what changed, and why one engineer decided to rewrite Vite in Rust.\n\nIn this episode\n• Forking the computer along with the agent\n• What Lovable can verify after the build goes green\n• Why so many generated apps look alike\n• How Lovable decides which model gets a task\n• Orange Juice and the cost of a few hundred megabytes across a million previews\n\nThanks to Deepgram for sponsoring this episode. Claim the offer at https://deepgram.com/contextiseverything\n\nChapters\n00:00 The last piece of software\n00:15 Introducing Lovable\n02:16 Our first Syntax crossover\n03:13 Deepgram\n04:02 Fabian Hedin and Scott Tolinski at AI Engineer CODE\n04:45 Why the first agents made things worse\n07:18 From a prototype to a full-stack app\n09:09 Running agents in parallel\n11:32 How do you pick a winner?\n13:24 Life after the CMS\n16:18 Design systems\n18:56 Why AI apps look alike\n21:06 The economics of model choice\n25:50 Tools for running a business\n26:36 Routing work between models\n29:48 Orange Juice and rewriting Vite in Rust\n33:09 Beyond code\n34:45 Who Lovable hires\n\nLinks\nFabian’s talk https://youtu.be/pZWPq_ZAmM4\nScott’s talk https://youtu.be/6zJIyE-Wy_8?t=590\nSyntax https://syntax.fm/about\nGPT Engineer https://github.com/AntonOsika/gpt-engineer\nLovable Drafts https://lovable.dev/blog/introducing-drafts\nOrange Juice https://lovable.dev/blog/faster-previews-oj"
     }
   ],
   "stats": {
-    "youtubeVideos": 7
+    "youtubeVideos": 5
   }
 }

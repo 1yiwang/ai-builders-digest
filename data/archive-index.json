@@ -1,7 +1,14 @@
 {
-  "generatedAt": "2026-12-09T20:34:14.595Z",
-  "count": 77,
+  "generatedAt": "2026-12-11T23:13:54.822Z",
+  "count": 78,
   "issues": [
+    {
+      "date": "2026-12-11",
+      "title": "Astra, Devin und der Agentenmarkt",
+      "desc": "OpenAI und Cognition zeigen, wie multimodale und agentische Systeme den Markt dominieren.",
+      "href": "./issues/ai-builders-digest-2026-12-11.html",
+      "issue": "Nr. 78"
+    },
     {
       "date": "2026-12-09",
       "title": "Agenten-Checks und Rechen-Sprünge",
