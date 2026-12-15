@@ -1,51 +1,51 @@
 {
-  "generatedAt": "2026-12-11T23:12:45.569Z",
+  "generatedAt": "2026-12-15T01:19:28.734Z",
   "lookbackHours": 72,
   "videos": [
     {
       "source": "youtube",
       "name": "Two Minute Papers",
       "handle": "@TwoMinutePapers",
-      "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
-      "url": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
-      "publishedAt": "2026-12-10T09:22:15.000Z",
-      "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper is available here:\nhttps://zhoujingyu.com/nedo/\nTry it out: https://zhoujingyu.com/nedo/?fullscreen\n\nWebGPU: https://x.com/scottstts/status/2130085353239261390\nhttps://github.com/scottstts/NeDO-Web-Sim\nhttps://x.com/serozdarturk/status/2129972630707225015\nhttps://three-drape.pages.dev/\n\nBlender Addon: \nhttps://github.com/Ni-zav/nedo-blender\nhttps://x.com/hyungjin_luke/status/2129949712304468219\n\nSources:\nhttps://x.com/serozdarturk/status/2129972630707225015\nhttps://x.com/hyungjin_luke/status/2129949712304468219\nhttps://x.com/mhamilton3141/status/2130087407538098490\nhttps://x.com/boona11/status/2130010432286912970\nhttps://x.com/scottstts/status/2130085353239261390\nhttps://x.com/0xnglif/status/2129962111535313288\nhttps://x.com/0fir0z/status/2129662764889276529\nhttps://x.com/boona11/status/2130108262414524654\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi"
+      "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+      "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
+      "publishedAt": "2026-12-14T08:23:10.000Z",
+      "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\nMy earlier interviews with the creators:\nDemis Hassabis: https://www.youtube.com/watch?v=huAwz_BR8WM\nJohn Jumper: https://www.youtube.com/watch?v=Vhcwjzeukts\nPushmeet Kohli: https://www.youtube.com/watch?v=Wkaw03p3BrM\n\n📝 The AlphaFold Kinome paper is available here:\nhttps://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/\nhttps://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi"
     },
     {
       "source": "youtube",
       "name": "Dwarkesh Patel",
       "handle": "@DwarkeshPatel",
-      "title": "What Happens When You Give an AI Money and Freedom? – Daniel Kokotajlo &amp; Ege Erdil",
-      "url": "https://www.youtube.com/watch?v=JGa-NbwbxI8",
-      "publishedAt": "2026-12-11T17:21:32.000Z",
-      "description": "Full episode: https://www.youtube.com/watch?v=TbKkN1cesTo\nMe on twitter: https://x.com/dwarkesh_sp"
+      "title": "How Much Is AI Already Speeding Up AI Research?",
+      "url": "https://www.youtube.com/watch?v=hKb32JAqZwc",
+      "publishedAt": "2026-12-14T17:00:15.000Z",
+      "description": "Full episode: https://www.youtube.com/watch?v=Em6tbhj9o6A\nMe on twitter: https://x.com/dwarkesh_sp"
     },
     {
       "source": "youtube",
       "name": "Dwarkesh Patel",
       "handle": "@DwarkeshPatel",
-      "title": "Why AI Still Can't Be Trusted to Do AI Research – Daniel Kokotajlo &amp; Ege Erdil",
-      "url": "https://www.youtube.com/watch?v=u1dcX788O_Q",
-      "publishedAt": "2026-12-10T20:55:14.000Z",
-      "description": "Full episode: https://www.youtube.com/watch?v=TbKkN1cesTo\nMe on twitter: https://x.com/dwarkesh_sp"
+      "title": "Are My AI Predictions Just Sloppy Analogies?",
+      "url": "https://www.youtube.com/watch?v=Tl8VkyiZqpM",
+      "publishedAt": "2026-12-13T17:30:00.000Z",
+      "description": "Full episode: https://www.youtube.com/watch?v=Em6tbhj9o6A\nMe on twitter: https://x.com/dwarkesh_sp"
     },
     {
       "source": "youtube",
       "name": "Dwarkesh Patel",
       "handle": "@DwarkeshPatel",
-      "title": "Why Beating China to Superintelligence Isn't Enough – Daniel Kokotajlo &amp; Ege Erdil",
-      "url": "https://www.youtube.com/watch?v=GuJU3jHAy6I",
-      "publishedAt": "2026-12-09T16:00:36.000Z",
-      "description": "Full episode: https://www.youtube.com/watch?v=TbKkN1cesTo\nMe on twitter: https://x.com/dwarkesh_sp"
+      "title": "What AI Will Be Able to Do by the End of 2027",
+      "url": "https://www.youtube.com/watch?v=aJ6pj3ogzSo",
+      "publishedAt": "2026-12-12T19:27:56.000Z",
+      "description": "Full episode: https://www.youtube.com/watch?v=Em6tbhj9o6A\nMe on twitter: https://x.com/dwarkesh_sp"
     },
     {
       "source": "youtube",
       "name": "Latent Space",
       "handle": "@LatentSpacePod",
-      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine",
-      "url": "https://www.youtube.com/watch?v=BSh9_j5MtOA",
-      "publishedAt": "2026-12-10T21:50:44.000Z",
-      "description": "If 100 coding agents try to build the same app, how do you pick a winner? A compiler can tell you which versions build. Which one gets a paying customer?\n\nLovable cofounder and CTO Fabian Hedin joins Latent Space and Scott Tolinski of Syntax at AI Engineer CODE. Fabian walks us through why Lovable’s first attempt at multiple agents made the product worse, what changed, and why one engineer decided to rewrite Vite in Rust.\n\nIn this episode\n• Forking the computer along with the agent\n• What Lovable can verify after the build goes green\n• Why so many generated apps look alike\n• How Lovable decides which model gets a task\n• Orange Juice and the cost of a few hundred megabytes across a million previews\n\nThanks to Deepgram for sponsoring this episode. Claim the offer at https://deepgram.com/contextiseverything\n\nChapters\n00:00 The last piece of software\n00:15 Introducing Lovable\n02:16 Our first Syntax crossover\n03:13 Deepgram\n04:02 Fabian Hedin and Scott Tolinski at AI Engineer CODE\n04:45 Why the first agents made things worse\n07:18 From a prototype to a full-stack app\n09:09 Running agents in parallel\n11:32 How do you pick a winner?\n13:24 Life after the CMS\n16:18 Design systems\n18:56 Why AI apps look alike\n21:06 The economics of model choice\n25:50 Tools for running a business\n26:36 Routing work between models\n29:48 Orange Juice and rewriting Vite in Rust\n33:09 Beyond code\n34:45 Who Lovable hires\n\nLinks\nFabian’s talk https://youtu.be/pZWPq_ZAmM4\nScott’s talk https://youtu.be/6zJIyE-Wy_8?t=590\nSyntax https://syntax.fm/about\nGPT Engineer https://github.com/AntonOsika/gpt-engineer\nLovable Drafts https://lovable.dev/blog/introducing-drafts\nOrange Juice https://lovable.dev/blog/faster-previews-oj"
+      "title": "⚡ How Silicon Valley Fakes Its Numbers — Jessy Huang",
+      "url": "https://www.youtube.com/watch?v=c6005rsvdAg",
+      "publishedAt": "2026-12-13T22:14:15.000Z",
+      "description": "A startup lands a $3M order from an AI lab in two weeks. Multiply by 26 and you get $78M. What would convince you the lab will come back 25 more times?\n\nJessy Huang (@goodhartproof) has a theory about Silicon Valley. Founders are the policy, VCs are the reward model, and ARR is the reward. So what happens when founders get really good at optimizing for it?\n\nIn this Latent Space Lightning Pod, swyx and Jessy compare notes on the games people play when raising money and the questions engineers should ask before taking a job. The opening example is hypothetical. Annualizing a single order doesn’t make it recurring revenue.\n\nJessy’s original post → https://x.com/goodhartproof/status/2113388631734075621\nJessy Huang → https://x.com/goodhartproof\n\nIn this episode\n• A $3M order, a carefully timed sales month and six-cent GitHub stars\n• Why Jessy asks about the worst month and how much cash hit the bank\n• How an investor can lose a deal by doing diligence\n• What a billion-dollar letter of intent tells you\n• Finding a startup with room to grow into a bigger role\n• How one fundraise can look like two valuation jumps\n\nChapters\n00:00 The games startups play\n01:39 Goodhart’s Law in Silicon Valley\n03:50 Questions to ask before joining a startup\n06:24 AI margins and the cost of another user\n07:30 The $3M order and the best month trick\n09:06 Why investors might skip the hard questions\n11:18 Letters of intent and GitHub stars\n12:10 What Jessy calls a power vacancy\n16:55 How hiring changes who has power\n21:41 Twelve shots in life\n26:41 Jessy’s three curves of AI\n31:48 The double fundraise\n\nSponsorship and business inquiries: business@latent.space"
     }
   ],
   "stats": {

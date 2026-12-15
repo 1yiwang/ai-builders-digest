@@ -1,7 +1,14 @@
 {
-  "generatedAt": "2026-12-11T23:13:54.822Z",
-  "count": 78,
+  "generatedAt": "2026-12-15T01:21:42.929Z",
+  "count": 79,
   "issues": [
+    {
+      "date": "2026-12-15",
+      "title": "GPT-6.3 Astra und das 35-Milliarden-Signal",
+      "desc": "Neue Frontier-Modelle von OpenAI und Google treffen auf Milliardenfinanzierungen und offene Modelle unter Regulierungsdruck.",
+      "href": "./issues/ai-builders-digest-2026-12-15.html",
+      "issue": "Nr. 79"
+    },
     {
       "date": "2026-12-11",
       "title": "Astra, Devin und der Agentenmarkt",

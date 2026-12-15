@@ -1,0 +1,196 @@
+{
+  "title": "AI Builders Digest",
+  "subtitle": "Bilingual edition / Zweisprachige Ausgabe",
+  "publishDate": "2026-12-15",
+  "editionName": "DE+EN Ausgabe",
+  "intro": {
+    "kicker": "Einleitung / Editor's Note",
+    "text": "OpenAI hat mit GPT-6.3 Astra zum elften Geburtstag ein neues Frontier-Modell veröffentlicht, das die Code Arena WebDev anführt. Parallel meldete Perplexity eine Finanzierungsrunde mit 35 Milliarden Dollar Bewertung und Nvidia-Beteiligung. Google kontert mit Gemini 4 Live und einem neuen Gemini-Agenten, der KI zum autonomen Assistenten machen soll. Diese Welle zeigt: Modelle, Kapital und Agentenfähigkeiten entwickeln sich im Gleichschritt weiter."
+  },
+  "archive": {
+    "title": "GPT-6.3 Astra und das 35-Milliarden-Signal",
+    "desc": "Neue Frontier-Modelle von OpenAI und Google treffen auf Milliardenfinanzierungen und offene Modelle unter Regulierungsdruck."
+  },
+  "viewLabels": {
+    "rewrite": "Kurz",
+    "original": "Original"
+  },
+  "footerNote": "Source: AI Builders Digest. Generated on 2026-12-15.",
+  "sections": [
+    {
+      "title": "Frontier Releases: GPT-6.3 Astra and Gemini 4 Live / Frontier-Modelle: GPT-6.3 Astra und Gemini 4 Live",
+      "desc": "New frontier models from OpenAI and Google show multimodal and agentic capabilities becoming standard.",
+      "cards": [
+        {
+          "authorKey": "blog:Latent Space",
+          "sourceName": "Latent Space",
+          "sourceUrl": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+          "priority": 1,
+          "en": {
+            "rewrite": [
+              "OpenAI's GPT-6.3 Astra is 3x cheaper per task, adds native audio/video and 3D rendering; it tops Code Arena WebDev #1 at 1829 (+57 over 6.2, +64 over GPT-6 Astra).",
+              "Qwen4-35B-A3B at 3 bpw runs on a single RTX 4070 Ti Super 16 GB; Strata hits 174 tok/s at 256K context vs llama.cpp 92 tok/s."
+            ],
+            "original": [
+              "LMArena Code Arena WebDev: #1 at 1829, +57 over 6.2 (1772) and +64 over GPT-6 Astra (1765).",
+              "Strata achieved about 180/172/174 tok/s at 64K/128K/256K, while llama.cpp reached 117/111/92 tok/s; disabling Strata’s draft layer dropped 256K generation to 125 tok/s, implying speculative/draft decoding accounts for much of the gap."
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "OpenAI's GPT-6.3 Astra ist 3x billiger pro Aufgabe, bietet natives Audio/Video und 3D-Rendering; es führt Code Arena WebDev mit 1829 Punkten an (+57 vor 6.2, +64 vor GPT-6 Astra).",
+              "Qwen4-35B-A3B läuft mit 3 bpw auf einer RTX 4070 Ti Super 16 GB; Strata erreicht bei 256K Kontext 174 Tokens/s, llama.cpp nur 92."
+            ],
+            "original": [
+              "LMArena Code Arena WebDev: #1 bei 1829, +57 gegenüber 6.2 (1772) und +64 gegenüber GPT-6 Astra (1765).",
+              "Strata erreichte etwa 180/172/174 Tokens/s bei 64K/128K/256K, während llama.cpp 117/111/92 Tokens/s schaffte; das Deaktivieren der Draft-Schicht senkte die 256K-Generierung auf 125 Tokens/s."
+            ]
+          }
+        },
+        {
+          "authorKey": "blog:The Decoder",
+          "sourceName": "The Decoder",
+          "sourceUrl": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "Google launched a new Gemini agent and Gemini 4 Live, turning AI into an autonomous assistant.",
+              "The launch strengthens Google's push into autonomous task execution rather than simple chat responses."
+            ],
+            "original": [
+              "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Google hat einen neuen Gemini-Agenten und Gemini 4 Live vorgestellt, die KI zum autonomen Assistenten machen.",
+              "Der Launch stärkt Googles Vorstoß in autonome Aufgabenausführung statt einfacher Chat-Antworten."
+            ],
+            "original": [
+              "Googles neuer Gemini-Agent und Gemini 4 Live machen KI zu einem autonomen Assistenten."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "AI Capital and Compute / KI-Kapital und Rechenleistung",
+      "desc": "Funding and infrastructure commitments show the capital intensity behind AI's next phase.",
+      "cards": [
+        {
+          "authorKey": "blog:TechCrunch AI",
+          "sourceName": "TechCrunch AI",
+          "sourceUrl": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+          "priority": 1,
+          "en": {
+            "rewrite": [
+              "Perplexity raised new funding at a $35 billion valuation, TechCrunch reports.",
+              "Nvidia joined the round, adding a major strategic investor."
+            ],
+            "original": [
+              "Perplexity raises at $35B valuation with participation from Nvidia"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Perplexity hat eine neue Runde mit 35 Milliarden Dollar Bewertung abgeschlossen, berichtet TechCrunch.",
+              "Nvidia beteiligte sich an der Runde und wird strategischer Investor."
+            ],
+            "original": [
+              "Perplexity sammelt Kapital bei einer Bewertung von 35 Milliarden Dollar, mit Beteiligung von Nvidia."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Open Models Move Fast / Offene Modelle unter Druck",
+      "desc": "Open-weight model releases accelerate even as regulatory questions hang over them.",
+      "cards": [
+        {
+          "authorKey": "blog:Interconnects",
+          "sourceName": "Interconnects",
+          "sourceUrl": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "Interconnects reports a new DeepSeek release today, with Thinking Machines on top of open-model leaderboards.",
+              "Qwen 4 is finally arriving amid regulatory uncertainty for open models."
+            ],
+            "original": [
+              "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Interconnects meldet heute ein neues DeepSeek-Release; Thinking Machines führt die Open-Model-Bestenlisten an.",
+              "Qwen 4 kommt endlich – mitten in der regulatorischen Unsicherheit für offene Modelle."
+            ],
+            "original": [
+              "Neueste offene Artefakte (#26): Neues DeepSeek heute!, Thinking Machines an der Spitze und endlich Qwen 4 inmitten regulatorischer Unsicherheit."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Developer Tools / Entwicklerwerkzeuge",
+      "desc": "Developer tooling quietly keeps pace with AI's data demands.",
+      "cards": [
+        {
+          "authorKey": "blog:Simon Willison",
+          "sourceName": "Simon Willison",
+          "sourceUrl": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+          "priority": 3,
+          "en": {
+            "rewrite": [
+              "Simon Willison released sqlite-utils 4.4, his Python utility for SQLite databases.",
+              "The update continues sqlite-utils' role in developer workflows for data manipulation."
+            ],
+            "original": [
+              "sqlite-utils 4.4"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Simon Willison hat sqlite-utils 4.4 veröffentlicht, sein Python-Werkzeug für SQLite-Datenbanken.",
+              "Die Aktualisierung festigt sqlite-utils als praktisches Tool für Datenmanipulation in Entwickler-Workflows."
+            ],
+            "original": [
+              "sqlite-utils 4.4"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "runId": "issue-20261215011935-1e329f",
+    "generatedAt": "2026-12-15T01:21:42.816Z",
+    "provider": "anthropic",
+    "model": "deepseek-v4-pro",
+    "promptSha256": "17f3e628a943cbd50e4b3a6aaddbee803651415d116e2261985ce3749597debc",
+    "prepareVersion": "6fb3a1f2e307",
+    "fallbackUsed": false,
+    "repairAttempts": 1,
+    "latencyMs": 126682,
+    "tokensIn": 3580,
+    "tokensOut": 15456,
+    "estCostUsd": 0.004829,
+    "candidatesIn": 24,
+    "shortlistSize": 12,
+    "cardsPublished": 5,
+    "truncation": {
+      "rawChars": 277488,
+      "preparedChars": 4024,
+      "budgetTokens": 12000
+    },
+    "sourceUrls": [
+      "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+      "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+      "https://simonwillison.net/2026/Dec/14/sqlite-utils/"
+    ]
+  }
+}
