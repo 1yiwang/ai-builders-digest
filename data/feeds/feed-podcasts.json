@@ -1,16 +1,7 @@
 {
-  "generatedAt": "2026-12-15T01:19:24.894Z",
+  "generatedAt": "2026-12-16T16:59:42.105Z",
   "lookbackHours": 72,
   "podcasts": [
-    {
-      "source": "podcast",
-      "name": "Latent Space",
-      "title": "&#x26a1; Silicon Valley Is Reward Hacking &#x2014; Jessy Huang",
-      "guid": "youtube:c6005rsvdAg",
-      "url": "https://www.youtube.com/watch?v=c6005rsvdAg",
-      "publishedAt": "2026-12-13T22:14:15.000Z",
-      "description": "<p>Watch the full show on YouTube: https://www.youtube.com/watch?v=c6005rsvdAg</p>"
-    },
     {
       "source": "podcast",
       "name": "Unsupervised Learning",
@@ -30,14 +21,15 @@
     },
     {
       "source": "podcast",
-      "name": "Last Week in AI",
-      "title": "#265 - Huang Testifies, MiniMax M4, Cryptography",
-      "guid": "gid://art19-episode-locator/V0/CKXCQajLatl1hWQEQqMmnBAGUWHzJF12Pl5LPp1LPLg",
-      "publishedAt": "2026-12-13T09:00:00.000Z",
-      "description": "Our 265th episode with a summary and discussion of last week's big AI news! Recorded on 12/13/2026 Hosted by Andrey Kurenkov and Jeremie Harris Feel free to email us your questions and feedback at andreyvkurenkov@gmail.com and/or hello@gladstone.ai Read out our text newsletter and comment on the podcast at https://lastweekin.ai/ In this episode: Google released Nano Banana 3 for advanced image generation/editing, while NVIDIA, Microsoft, and OpenAI backed an interoperability pledge to let AI agents share context, skills, plugins, and instructions across platforms. Jensen Huang faced aggressive bipartisan congressional grilling over alleged China chip-export circumvention tied to Megaspeed; DOJ revelations and a reported MSS operation to illicitly import advanced chips intensified export-control pressure as Nvidia delayed a 10‑Q citing internal control weaknesses. Business and funding: SpaceX and Tesla ended merger talks amid valuation/growth disagreements; OpenAI’s annualized revenue projection reportedly flat at $50B with a billing-limit “mistake” fix; Cognition (Devin) jumped to a $78B valuation on ~$1.4B annualized revenue. Research/policy: OpenAI and Anthropic warned of non-immediate cryptography math weaknesses and urged post-quantum migration as Anthropic blocked crypto-vulnerability research; new releases included China’s MiMax M4 (2.7T MoE, 1M context) and Nvidia Nemotron announcements, plus ARC AGI2 grand-prize solutions and OpenAI alignment posts on update-aware reasoning and measurement. A thank you to our current sponsors: Box - visit box.com/LWIAI to learn more Notion - visit notion.com/lwai to try Notion’s Developer Platform today. Factor - visit factormeals.com/lwai50off and use code lwai50off to get 50 percent off and free breakfast for a year Scribe - visit scribe.how/lwai and mention lwai for a 30-day Timestamps (these may a few minutes off due to sponsor inserts): (00:00:10) Intro / Banter (00:00:40) News Preview Tools & Apps (00:01:51) Introducing Nano Banana 3 and a fresh new image experience in Gemini | Google + Nano Banana 3 - Model Card (00:04:19) Nvidia, Microsoft, and OpenAI team up to connect AI agents | The Verge Applications & Business (00:06:39) Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony Nvidia CEO Jensen Huang Senate testimony recap + Jensen Huang’s testimony has made Nvidia’s mess a lot bigger (00:17:46) Nvidia delays 10-Q report, investigates ex-sales chief relationship (00:22:41) SpaceX and Tesla terminate merger talks after valuation clash | CNBC + Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC (00:27:02) OpenAI's annualized revenue reportedly hovers at $50B | TechCrunch (00:30:59) Cognition reaches $78B valuation just 3 months after hitting $48B | TechCrunch + Cognition at $78B: Building and Securing the World’s Software Projects & Open Source (00:33:56) MiniMax M4 is here: a new frontier model optimized for non-Nvidia chips with open weights to come | VentureBeat (00:38:39) Nvidia debuts new AI models at GTC Washington, including Nemotron 4 Super and Jev-like decision model — ‘own your own intelligence,’ company says in the wake of heightened export controls | Tom's Hardware Policy & Safety (00:43:45) OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’ | TechCrunch (00:53:40) Anthropic bans use of Claude to research vulnerabilities in widely used encryption | TechCrunch (00:56:10) OpenAI is restricting its independent evaluators, Apollo Research exec says | TechCrunch (00:59:43) Update-aware reasoning in an internal OpenAI model (01:04:38) How we measure alignment Research & Advancements (01:10:42) OpenAI claims another maths breakthrough as Poincare conjecture falls to AI | Nature + google-deepmind/formal-papers: ~25,000 AI-generated Lean 4 formalizations of research papers (01:17:52) ARC Prize 2026 Results: ARC-AGI-2 Grand Prize awarded for the first time (01:21:58) AI Agents Can Self-Govern Synthetic Media & Art (01:27:08) YouTube is demonetizing AI music | The Verge (01:30:21) Instagram cracks down on undisclosed realistic AI-generated content | TechCrunch See Privacy Policy at https://art19.com/privacy and California Privacy Notice at https://art19.com/privacy#do-not-sell-my-info . ]]>"
+      "name": "The Cognitive Revolution",
+      "title": "The Zero-Day Close: Rillet's Stephen Hedlund on Agentic ERP, Real-Time Books &amp; Outcome Pricing",
+      "guid": "12d39272-f4a0-11f1-adf9-1f2b66ebb4b0",
+      "url": "https://www.cognitiverevolution.ai/the-zero-day-close-rillet-s-stephen-hedlund-on-agentic-erp-real-time-books-outcome-pricing/",
+      "publishedAt": "2026-12-15T16:00:42.000Z",
+      "description": "Stephen Hedlund, Head of Finance & Growth at Rillet, joins the show to discuss how agentic ERP architecture is modernizing corporate accounting and replacing legacy giants like SAP and NetSuite. He explains how AI agents automate transactional plumbing and cash reconciliation to achieve a zero-day month-end close and provide real-time books. As lean finance teams scale multi-billion-dollar companies, software business models are shifting away from seat-based licensing toward outcome-based pricing. With executive incentives flipped from fearing botched migrations to fearing AI inaction, Hedlund warns that businesses equipped with real-time financial insight will rapidly outpace competitors relying on legacy workflows. For full show notes, links, and references, read the episode page:https://www.cognitiverevolution.ai/the-zero-day-close-rillet-s-stephen-hedlund-on-agentic-erp-real-time-books-outcome-pricing/ Sponsor: Tasklet: Tasklet empowers your business with AI agents that connect to your tools and automate recurring workflows with no code required. Visit https://tasklet.ai and use code cog rev for $50 in free credits CHAPTERS: (00:00) About the Episode (02:46) Legacy ERP systems (13:43) Automating finance workflows (Part 1) (18:50) Sponsor: Tasklet (20:28) Automating finance workflows (Part 2) (21:25) The zero-day close (32:57) Auditability and risk controls (37:47) Replacing legacy implementations (47:44) Agent-to-agent protocols (56:57) Outcome-based pricing models (01:04:42) Future of finance work (01:14:03) Episode Outro (01:15:48) Outro PRODUCED BY: https://aipodcast.ing SOCIAL LINKS: Website: https://www.cognitiverevolution.ai Twitter (Podcast): https://x.com/cogrev_podcast Twitter (Nathan): https://x.com/labenz LinkedIn: https://linkedin.com/in/nathanlabenz/ Youtube: https://youtube.com/@CognitiveRevolutionPodcast Apple: https://podcasts.apple.com/de/podcast/the-cognitive-revolution-ai-builders-researchers-and/id1669813431 Spotify: https://open.spotify.com/show/6yHyok3M3BjqzR0VB5MSyk"
     }
   ],
   "stats": {
-    "podcastEpisodes": 4
+    "podcastEpisodes": 3
   }
 }

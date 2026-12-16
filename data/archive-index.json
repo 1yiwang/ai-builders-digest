@@ -1,7 +1,14 @@
 {
-  "generatedAt": "2026-12-15T01:21:42.929Z",
-  "count": 79,
+  "generatedAt": "2026-12-16T17:02:11.262Z",
+  "count": 80,
   "issues": [
+    {
+      "date": "2026-12-16",
+      "title": "Vom 23.000-Dollar-Tag zum Handy-Modell",
+      "desc": "Die KI-Wirtschaft spannt sich von extrem teuren Forscherbudgets bis zu Offline-Modellen auf Alt-Smartphones.",
+      "href": "./issues/ai-builders-digest-2026-12-16.html",
+      "issue": "Nr. 80"
+    },
     {
       "date": "2026-12-15",
       "title": "GPT-6.3 Astra und das 35-Milliarden-Signal",

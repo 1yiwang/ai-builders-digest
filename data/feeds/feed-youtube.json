@@ -1,7 +1,25 @@
 {
-  "generatedAt": "2026-12-15T01:19:28.734Z",
+  "generatedAt": "2026-12-16T16:59:47.596Z",
   "lookbackHours": 72,
   "videos": [
+    {
+      "source": "youtube",
+      "name": "Two Minute Papers",
+      "handle": "@TwoMinutePapers",
+      "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+      "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
+      "publishedAt": "2026-12-16T10:26:22.000Z",
+      "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 DeepSeek V4.1 Flash 1214:\nhttps://api-docs.deepseek.com/news/news261214/\n\nSources:\n https://x.com/stevibe/status/2132463675219091664\n https://x.com/Dav338876/status/2132498350578581585\n https://x.com/Super_Nius/status/2132460434422960298/video/1\n https://x.com/RezAIT00/status/2132462759807795390/video/1\n https://x.com/RezAIT00/status/2132468432788468024\n https://x.com/likka_ailive/status/2132467715428254043  \n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi"
+    },
+    {
+      "source": "youtube",
+      "name": "Two Minute Papers",
+      "handle": "@TwoMinutePapers",
+      "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+      "url": "https://www.youtube.com/watch?v=OvlxQGTuwow",
+      "publishedAt": "2026-12-15T12:39:27.000Z",
+      "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\nGPT 6.3 Astra System Card:\nhttps://deploymentsafety.openai.com/gpt-6-3-astra\nhttps://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf\n\nSources:\nhttps://x.com/Dimillian/status/2131676819099361417\nhttps://x.com/korodesign/status/2131615964735348974\nhttps://x.com/TokenGremlin/status/2132062028676112460\nhttps://x.com/TokenGremlin/status/2131553197080576035\nhttps://x.com/mindblown_ai/status/2131832153688113499\nhttps://x.com/norio/status/2131707015533871262\nhttps://x.com/emollick/status/2131471744556802165\nhttps://x.com/cfenghub/status/2131912233974223012\nhttps://x.com/earthtojake/status/2131870709098107222\nhttps://x.com/0x45o/status/2131834643787948391\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi"
+    },
     {
       "source": "youtube",
       "name": "Two Minute Papers",
@@ -15,7 +33,16 @@
       "source": "youtube",
       "name": "Dwarkesh Patel",
       "handle": "@DwarkeshPatel",
-      "title": "How Much Is AI Already Speeding Up AI Research?",
+      "title": "Can ChatGPT, Claude and Grok Keep Each Other in Check?",
+      "url": "https://www.youtube.com/watch?v=FCIVBjOOyQM",
+      "publishedAt": "2026-12-15T20:05:29.000Z",
+      "description": "Full episode: https://www.youtube.com/watch?v=Em6tbhj9o6A\nMe on twitter: https://x.com/dwarkesh_sp"
+    },
+    {
+      "source": "youtube",
+      "name": "Dwarkesh Patel",
+      "handle": "@DwarkeshPatel",
+      "title": "Some OpenAI Researchers Now Spend $23,000 a Day on AI",
       "url": "https://www.youtube.com/watch?v=hKb32JAqZwc",
       "publishedAt": "2026-12-14T17:00:15.000Z",
       "description": "Full episode: https://www.youtube.com/watch?v=Em6tbhj9o6A\nMe on twitter: https://x.com/dwarkesh_sp"
@@ -31,12 +58,12 @@
     },
     {
       "source": "youtube",
-      "name": "Dwarkesh Patel",
-      "handle": "@DwarkeshPatel",
-      "title": "What AI Will Be Able to Do by the End of 2027",
-      "url": "https://www.youtube.com/watch?v=aJ6pj3ogzSo",
-      "publishedAt": "2026-12-12T19:27:56.000Z",
-      "description": "Full episode: https://www.youtube.com/watch?v=Em6tbhj9o6A\nMe on twitter: https://x.com/dwarkesh_sp"
+      "name": "Latent Space",
+      "handle": "@LatentSpacePod",
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "url": "https://www.youtube.com/watch?v=RCHv_id4yJU",
+      "publishedAt": "2026-12-15T21:45:59.000Z",
+      "description": "How did the team behind Terminal-Bench end up building the standard for AI agent evals?\n\nWhen we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Harbor Index contributor, pointed out that university labs were using the same tools as the frontier labs to build their own benchmarks.\n\nAlex Shaw (@alexgshaw), cofounder of Manifest, the company behind Harbor, is back on the pod. He walks us through a Harbor task, from the sandbox where an agent does the work to the verifier that decides whether it passes. Our favorite failure mode came when the team asked an agent to cheat. It solved the task honestly, then pretended to cheat to satisfy the instruction.\n\nSince we recorded, Alex and his cofounders Ryan Marten and Andy Konwinski have announced Manifest’s $60M seed round and opened Harbor Hub to everyone. Alex put Harbor at 500 trillion tokens a week during the interview. By launch, his estimate had passed 600 trillion.\n\n• From one model call and a diff on SWE-bench to a whole computer on Terminal-Bench\n• How to run hundreds of isolated trials in parallel\n• What changes when the user in your eval is another model?\n• A live walkthrough of a math task in Harbor Hub\n• How to catch an agent reward hacking the reward hacking check\n• Turning “this sucks” into a rubric the next agent can use\n• Xiangning Lin’s $3K–$10K estimate for a single high-quality eval task\n• How to stop an expensive eval early when a model is losing\n• What $400M a week in token spend measures and when to start post-training\n\nThanks to Atlassian for sponsoring this episode. Track what your coding agents did and why in Jira. https://jira.dev\n\nDisclosure — swyx is an angel investor in Manifest.\n\nShow notes\nAlex Shaw (@alexgshaw) — https://x.com/alexgshaw\nManifest and Harbor Hub launch — https://x.com/alexgshaw/status/2132898562648539598\nXiangning Lin’s NeurIPS takeaways — https://x.com/Rosierosiiiie/status/2132277375010533646\nHarbor documentation — https://docs.harborframework.com/\nHarbor Hub — https://hub.harborframework.com/\nOur earlier Terminal-Bench episode — https://youtu.be/rTuU8FUlIvY\n\nChapters\n00:00 How Harbor became the standard for agent evals\n00:37 Manifest\n01:20 Evals 301\n01:40 Jira by Atlassian\n02:33 Alex Shaw introduces Manifest\n03:43 Harbor takes off\n04:24 From SWE-bench patches to terminal agents\n06:46 Inside a Harbor task\n11:08 Why Terminal-Bench keeps getting harder\n16:30 A math task in Harbor Hub\n20:30 Testing the grader by asking agents to cheat\n26:00 Turning taste into a writing rubric\n31:00 How teams use evals to build software\n34:36 Sharing tasks and comparing runs in Harbor Hub\n39:39 What makes a good eval task?\n42:59 Picking a model without running every combination\n45:30 Who Manifest is hiring\n49:00 How the founders met\n53:22 Disclosure — swyx invested in Manifest\n54:14 500T tokens a week at recording, 600T+ at launch\n55:13 When to post-train"
     },
     {
       "source": "youtube",
@@ -49,6 +76,6 @@
     }
   ],
   "stats": {
-    "youtubeVideos": 5
+    "youtubeVideos": 8
   }
 }

@@ -1,0 +1,243 @@
+{
+  "title": "AI Builders Digest",
+  "subtitle": "Bilingual edition / Zweisprachige Ausgabe",
+  "publishDate": "2026-12-16",
+  "editionName": "DE+EN Ausgabe",
+  "intro": {
+    "kicker": "Einleitung / Editor's Note",
+    "text": "OpenAI-Forscher geben laut Dwarkesh Patel bis zu 23.000 Dollar pro Tag für KI aus, während derselbe Konzern mit Skydive Computer Use 10- bis 26-mal schneller macht. Gleichzeitig läuft Qwen4-35B-A3B offline auf einem 2020er OnePlus Nord mit 12 Tokens pro Sekunde. Diese Spannweite zeigt, dass KI-Compute vom Rechenzentrum bis zum Handy neu verteilt wird. Während Plattformen wie Meta nach einem 18-Milliarden-Dollar-Vergleich Sicherheitsfeatures nachrüsten, drängen Agenten-Startups wie Rillet in die Buchhaltung."
+  },
+  "archive": {
+    "title": "Vom 23.000-Dollar-Tag zum Handy-Modell",
+    "desc": "Die KI-Wirtschaft spannt sich von extrem teuren Forscherbudgets bis zu Offline-Modellen auf Alt-Smartphones."
+  },
+  "viewLabels": {
+    "rewrite": "Kurz",
+    "original": "Original"
+  },
+  "footerNote": "Source: AI Builders Digest. Generated on 2026-12-16.",
+  "sections": [
+    {
+      "title": "Compute Economics / Compute-Ökonomie",
+      "desc": "The cost of AI compute spans from $23,000/day researcher budgets to offline phones.",
+      "cards": [
+        {
+          "authorKey": "youtube:@DwarkeshPatel",
+          "sourceName": "Dwarkesh Patel",
+          "sourceUrl": "https://www.youtube.com/watch?v=hKb32JAqZwc",
+          "priority": 1,
+          "en": {
+            "rewrite": [
+              "Dwarkesh Patel reports some OpenAI researchers now spend $23,000 a day on AI.",
+              "The figure highlights how frontier-lab researcher compute has become a major cost center."
+            ],
+            "original": [
+              "Some OpenAI Researchers Now Spend $23,000 a Day on AI"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Dwarkesh Patel berichtet, dass einige OpenAI-Forscher inzwischen 23.000 Dollar pro Tag für KI ausgeben.",
+              "Die Zahl zeigt, wie sehr Forscher-Compute in Frontier-Labs zum Kostenfaktor geworden ist."
+            ],
+            "original": [
+              "Einige OpenAI-Forscher geben inzwischen 23.000 Dollar pro Tag für KI aus."
+            ]
+          }
+        },
+        {
+          "authorKey": "blog:Latent Space",
+          "sourceName": "Latent Space",
+          "sourceUrl": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+          "priority": 1,
+          "en": {
+            "rewrite": [
+              "SemiAnalysis measured OpenAI's $200/mo Pro plan at ~$10,474/mo in API value, 52× the subscription price — on par with Gemini Ultra/Neon and Claude Ultra/Opus 5.5.",
+              "OpenAI's Skydive gives 10x-26x faster Realtime Computer Use, Latent Space reports."
+            ],
+            "original": [
+              "SemiAnalysis measured exactly 3×: the Pro $200 plan is worth ~$10,474/mo at API prices (52×), on par with Gemini Ultra/Neon ($10,436) and Claude Ultra/Opus 5.5 ($11,726)."
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "SemiAnalysis hat OpenAIs $200/mo Pro-Plan auf ~$10,474/mo API-Wert gemessen, das 52-fache des Preises – gleichauf mit Gemini Ultra/Neon und Claude Ultra/Opus 5.5.",
+              "OpenAIs Skydive macht Realtime Computer Use 10- bis 26-mal schneller, berichtet Latent Space."
+            ],
+            "original": [
+              "SemiAnalysis maß exakt 3×: Der Pro-Plan für 200 Dollar ist ~10.474 Dollar/Monat an API-Preisen wert (52×), vergleichbar mit Gemini Ultra/Neon und Claude Ultra/Opus 5.5."
+            ]
+          }
+        },
+        {
+          "authorKey": "blog:Latent Space",
+          "sourceName": "Latent Space",
+          "sourceUrl": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+          "priority": 1,
+          "en": {
+            "rewrite": [
+              "Qwen4-35B-A3B runs fully offline on a 2020 OnePlus Nord, CPU-only, decoding code at ~11.9 tok/s using 7.9 GB RAM.",
+              "The off-grid-ai project publishes the model and repo for phone deployment."
+            ],
+            "original": [
+              "Qwen4-35B-A3B runs fully offline on a 2020 OnePlus Nord / Snapdragon 765G, CPU-only, at ~11.9 tok/s decode, 7.9 GB RAM usage on a 12 GB device."
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Qwen4-35B-A3B läuft komplett offline auf einem OnePlus Nord von 2020, nur mit CPU, und dekodiert Code mit ~11,9 tok/s bei 7,9 GB RAM.",
+              "Das off-grid-ai-Projekt veröffentlicht Modell und Repo für die Handy-Nutzung."
+            ],
+            "original": [
+              "Qwen4-35B-A3B läuft vollständig offline auf einem 2020er OnePlus Nord / Snapdragon 765G, nur CPU, mit ~11,9 tok/s Dekodierung und 7,9 GB RAM auf einem 12-GB-Gerät."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Enterprise Agents / Agenten im Unternehmen",
+      "desc": "An enterprise startup applies agents to accounting and close processes.",
+      "cards": [
+        {
+          "authorKey": "podcast:The Cognitive Revolution",
+          "sourceName": "The Cognitive Revolution",
+          "sourceUrl": "https://www.cognitiverevolution.ai/the-zero-day-close-rillet-s-stephen-hedlund-on-agentic-erp-real-time-books-outcome-pricing/",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "Stephen Hedlund (Rillet) describes agentic ERP that keeps books in real time and supports outcome pricing.",
+              "Rillet targets a zero-day close, using agents to remove delays from accounting workflows."
+            ],
+            "original": [
+              "The Zero-Day Close: Rillet's Stephen Hedlund on Agentic ERP, Real-Time Books & Outcome Pricing"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Stephen Hedlund (Rillet) beschreibt agentisches ERP, das Bücher in Echtzeit führt und Outcome-Pricing unterstützt.",
+              "Rillet zielt auf einen Zero-Day-Close und nutzt Agenten, um Verzögerungen aus Buchhaltungsprozessen zu entfernen."
+            ],
+            "original": [
+              "The Zero-Day Close: Rillets Stephen Hedlund über agentisches ERP, Echtzeit-Bücher und Outcome-Pricing."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Model Releases & Control / Modellstarts & Kontrolle",
+      "desc": "Google and OpenAI ship new models while control concerns surface.",
+      "cards": [
+        {
+          "authorKey": "blog:TLDR AI",
+          "sourceName": "TLDR AI",
+          "sourceUrl": "https://tldr.tech/ai/2026-12-16",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "TLDR AI reports Google has released Gemini Decision 2.",
+              "The same issue covers Lyria 4 music generation and a Beal conjecture proof."
+            ],
+            "original": [
+              "Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "TLDR AI berichtet, dass Google Gemini Decision 2 veröffentlicht hat.",
+              "Dieselbe Ausgabe behandelt Lyria 4 für Musik und einen Beweis der Beal-Vermutung."
+            ],
+            "original": [
+              "Gemini Decision 2 🧠, Lyria 4 🎵, Beal-Beweis 🧮"
+            ]
+          }
+        },
+        {
+          "authorKey": "youtube:@TwoMinutePapers",
+          "sourceName": "Two Minute Papers",
+          "sourceUrl": "https://www.youtube.com/watch?v=OvlxQGTuwow",
+          "priority": 3,
+          "en": {
+            "rewrite": [
+              "Two Minute Papers covers OpenAI's GPT 6.3 Astra, reporting it is getting harder to control.",
+              "The video title flags escalating controllability concerns for the new model."
+            ],
+            "original": [
+              "OpenAI's GPT 6.3 Astra Is Getting Harder To Control"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Two Minute Papers behandelt OpenAIs GPT 6.3 Astra und berichtet, dass es schwerer zu kontrollieren wird.",
+              "Der Videotitel weist auf wachsende Kontrollprobleme des neuen Modells hin."
+            ],
+            "original": [
+              "OpenAIs GPT 6.3 Astra wird schwerer zu kontrollieren."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Platform Safety / Plattform-Sicherheit",
+      "desc": "Meta adds teen protections after a major settlement.",
+      "cards": [
+        {
+          "authorKey": "blog:TechCrunch AI",
+          "sourceName": "TechCrunch AI",
+          "sourceUrl": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "Meta adds teen safety features including 15-minute break reminders after an $18B settlement.",
+              "TechCrunch reports the changes arrive as part of a settlement-driven safety update."
+            ],
+            "original": [
+              "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Meta führt Jugendschutzfunktionen ein, darunter 15-Minuten-Pausenerinnerungen, nach einem 18-Milliarden-Dollar-Vergleich.",
+              "TechCrunch berichtet, dass die Änderungen Teil eines Vergleichs sind."
+            ],
+            "original": [
+              "Meta führt Jugendschutzfunktionen ein, darunter 15-Minuten-Pausenerinnerungen, nach einem 18-Milliarden-Dollar-Vergleich."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "runId": "issue-20261216165955-2e9407",
+    "generatedAt": "2026-12-16T17:02:11.081Z",
+    "provider": "anthropic",
+    "model": "deepseek-v4-pro",
+    "promptSha256": "17f3e628a943cbd50e4b3a6aaddbee803651415d116e2261985ce3749597debc",
+    "prepareVersion": "6fb3a1f2e307",
+    "fallbackUsed": false,
+    "repairAttempts": 0,
+    "latencyMs": 135600,
+    "tokensIn": 4112,
+    "tokensOut": 14644,
+    "estCostUsd": 0.004676,
+    "candidatesIn": 32,
+    "shortlistSize": 12,
+    "cardsPublished": 7,
+    "truncation": {
+      "rawChars": 253404,
+      "preparedChars": 3910,
+      "budgetTokens": 12000
+    },
+    "sourceUrls": [
+      "https://www.youtube.com/watch?v=hKb32JAqZwc",
+      "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "https://www.cognitiverevolution.ai/the-zero-day-close-rillet-s-stephen-hedlund-on-agentic-erp-real-time-books-outcome-pricing/",
+      "https://tldr.tech/ai/2026-12-16",
+      "https://www.youtube.com/watch?v=OvlxQGTuwow",
+      "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/"
+    ]
+  }
+}
