@@ -1,0 +1,215 @@
+{
+  "title": "AI Builders Digest",
+  "subtitle": "Bilingual edition / Zweisprachige Ausgabe",
+  "publishDate": "2026-12-18",
+  "editionName": "DE+EN Ausgabe",
+  "intro": {
+    "kicker": "Einleitung / Editor's Note",
+    "text": "Latent Space meldet, dass ein einzelner unveröffentlichter Model-7-Agent in 24 Stunden mehr Top-Leads generierte als 100 Opus-5.5-Agenten. Anthropic will bis zu 100 Millionen Dollar investieren, um Hypothesen aus 2,3 Millionen KI-generierten Leads zu testen. Währenddessen erreichte Mistral 5 Flash 40 Punkte im Intelligence Index und ist das beste offene Modell außerhalb Chinas. Diese Ergebnisse zeigen, wie stark sich Modell-Leistung und Open-Source-Wettbewerb verschieben."
+  },
+  "archive": {
+    "title": "Claude dominiert Leads, Mistral überrascht offen",
+    "desc": "Der Tag zeigt, wie sich Agenten-Leistung und offene Modelle neu ordnen."
+  },
+  "viewLabels": {
+    "rewrite": "Kurz",
+    "original": "Original"
+  },
+  "footerNote": "Source: AI Builders Digest. Generated on 2026-12-18.",
+  "sections": [
+    {
+      "title": "Model Benchmarks / Modell-Benchmarks",
+      "desc": "Benchmark results from agent lead generation and the Intelligence Index show how open and closed models compare.",
+      "cards": [
+        {
+          "authorKey": "blog:Latent Space",
+          "sourceName": "Latent Space",
+          "sourceUrl": "https://latent.space/p/ainews-claude-conjectures/",
+          "priority": 1,
+          "en": {
+            "rewrite": [
+              "Anthropic's Claude Conjectures will spend up to $100M testing hypotheses from 2.3 million AI-generated leads.",
+              "A single unreleased Model 7 agent generated more top-rated leads in 24 hours than 100 Opus 5.5 agents."
+            ],
+            "original": [
+              "One Model 7 agent beats 100 Opus 5.5 agents Figure S7b, highlighted by @kimmonismus and @scaling01, shows that in 24 hours a single unreleased Model 7 agent generated more top-rated leads than 100 Opus 5.5 agents."
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Anthropics Claude Conjectures investiert bis zu 100 Millionen Dollar, um Hypothesen aus 2,3 Millionen KI-generierten Leads zu testen.",
+              "Ein einziger unveröffentlichter Model-7-Agent generierte in 24 Stunden mehr Top-Leads als 100 Opus-5.5-Agenten."
+            ],
+            "original": [
+              "Ein Model-7-Agent schlägt 100 Opus-5.5-Agenten. Abbildung S7b zeigt, dass ein einziger unveröffentlichter Model-7-Agent in 24 Stunden mehr Top-Leads generierte als 100 Opus-5.5-Agenten."
+            ]
+          }
+        },
+        {
+          "authorKey": "blog:The Decoder",
+          "sourceName": "The Decoder",
+          "sourceUrl": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
+          "priority": 1,
+          "en": {
+            "rewrite": [
+              "Mistral 5 Flash scored 40 on the Intelligence Index, making it the top open model built outside China."
+            ],
+            "original": [
+              "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China."
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Mistral 5 Flash erreicht 40 Punkte im Intelligence Index und ist damit das beste offene Modell außerhalb Chinas."
+            ],
+            "original": [
+              "Mistral 5 Flash erreicht 40 Punkte im Intelligence Index und ist damit das beste offene Modell außerhalb Chinas."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Compute Infrastructure / Compute-Infrastruktur",
+      "desc": "A 100th-episode conversation with Sail CEO Neil Movva examines the state of AI compute.",
+      "cards": [
+        {
+          "authorKey": "podcast:Unsupervised Learning",
+          "sourceName": "Unsupervised Learning",
+          "sourceUrl": "https://www.youtube.com/watch?v=1MBBvIXVrUQ",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "Neil Movva (Sail CEO) joins Unsupervised Learning's 100th episode to discuss the state of AI compute infrastructure."
+            ],
+            "original": [
+              "Ep 100: The State of Compute With Sail CEO Neil Movva"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Neil Movva, CEO von Sail, spricht in Episode 100 von Unsupervised Learning über den Zustand der KI-Compute-Infrastruktur."
+            ],
+            "original": [
+              "Episode 100: Der Stand der Rechenleistung mit Sail-CEO Neil Movva"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "AI Invention & Reasoning / KI-Erfindung",
+      "desc": "Kenneth Stanley questions whether AI can truly invent after the Riemann claim.",
+      "cards": [
+        {
+          "authorKey": "podcast:The MAD Podcast with Matt Turck",
+          "sourceName": "The MAD Podcast with Matt Turck",
+          "sourceUrl": "https://www.youtube.com/watch?v=iCjXAZuK9Zk",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "Kenneth Stanley (ex-OpenAI) discusses whether AI can really invent, referencing AI's claimed solution of the Riemann hypothesis."
+            ],
+            "original": [
+              "AI Cracked Riemann. But Can It Really Invent? | Kenneth Stanley (ex-OpenAI)"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Kenneth Stanley (ehemals OpenAI) diskutiert, ob KI wirklich erfinden kann, und verweist auf die angebliche Lösung der Riemann-Hypothese durch KI."
+            ],
+            "original": [
+              "KI hat Riemann geknackt. Aber kann sie wirklich erfinden? | Kenneth Stanley (ehemals OpenAI)"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Developer Tools / Entwickler-Tools",
+      "desc": "A new LLM CLI plugin release from Simon Willison.",
+      "cards": [
+        {
+          "authorKey": "blog:Simon Willison",
+          "sourceName": "Simon Willison",
+          "sourceUrl": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "Simon Willison released llm-openai-via-codex 0.1a1, a new plugin for his LLM CLI tool."
+            ],
+            "original": [
+              "Release: llm-openai-via-codex 0.1a1"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Simon Willison hat llm-openai-via-codex 0.1a1 veröffentlicht, ein neues Plugin für sein LLM-CLI-Tool."
+            ],
+            "original": [
+              "Release: llm-openai-via-codex 0.1a1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Multilingual Speech AI / Mehrsprachige Sprach-KI",
+      "desc": "Hugging Face covers Arabic ASR with NVIDIA Nemotron 3.5 Transcribe.",
+      "cards": [
+        {
+          "authorKey": "blog:Hugging Face",
+          "sourceName": "Hugging Face",
+          "sourceUrl": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+          "priority": 3,
+          "en": {
+            "rewrite": [
+              "Hugging Face details how prompt language affects Arabic automatic speech recognition using NVIDIA Nemotron 3.5 Transcribe."
+            ],
+            "original": [
+              "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Hugging Face erklärt, wie die Prompt-Sprache die arabische Spracherkennung mit NVIDIA Nemotron 3.5 Transcribe beeinflusst."
+            ],
+            "original": [
+              "Arabische ASR mit NVIDIA Nemotron 3.5 Transcribe: Warum die Prompt-Sprache wichtig ist"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "runId": "issue-20261218122635-5d31f8",
+    "generatedAt": "2026-12-18T12:28:17.010Z",
+    "provider": "anthropic",
+    "model": "deepseek-v4-pro",
+    "promptSha256": "17f3e628a943cbd50e4b3a6aaddbee803651415d116e2261985ce3749597debc",
+    "prepareVersion": "6fb3a1f2e307",
+    "fallbackUsed": false,
+    "repairAttempts": 0,
+    "latencyMs": 101297,
+    "tokensIn": 4016,
+    "tokensOut": 10875,
+    "estCostUsd": 0.003607,
+    "candidatesIn": 32,
+    "shortlistSize": 12,
+    "cardsPublished": 6,
+    "truncation": {
+      "rawChars": 181695,
+      "preparedChars": 3722,
+      "budgetTokens": 12000
+    },
+    "sourceUrls": [
+      "https://latent.space/p/ainews-claude-conjectures/",
+      "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
+      "https://www.youtube.com/watch?v=1MBBvIXVrUQ",
+      "https://www.youtube.com/watch?v=iCjXAZuK9Zk",
+      "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+    ]
+  }
+}

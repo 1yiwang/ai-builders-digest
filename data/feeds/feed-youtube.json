@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:59:47.596Z",
+  "generatedAt": "2026-12-18T12:26:29.054Z",
   "lookbackHours": 72,
   "videos": [
     {
@@ -13,21 +13,21 @@
     },
     {
       "source": "youtube",
-      "name": "Two Minute Papers",
-      "handle": "@TwoMinutePapers",
-      "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
-      "url": "https://www.youtube.com/watch?v=OvlxQGTuwow",
-      "publishedAt": "2026-12-15T12:39:27.000Z",
-      "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\nGPT 6.3 Astra System Card:\nhttps://deploymentsafety.openai.com/gpt-6-3-astra\nhttps://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf\n\nSources:\nhttps://x.com/Dimillian/status/2131676819099361417\nhttps://x.com/korodesign/status/2131615964735348974\nhttps://x.com/TokenGremlin/status/2132062028676112460\nhttps://x.com/TokenGremlin/status/2131553197080576035\nhttps://x.com/mindblown_ai/status/2131832153688113499\nhttps://x.com/norio/status/2131707015533871262\nhttps://x.com/emollick/status/2131471744556802165\nhttps://x.com/cfenghub/status/2131912233974223012\nhttps://x.com/earthtojake/status/2131870709098107222\nhttps://x.com/0x45o/status/2131834643787948391\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi"
+      "name": "Dwarkesh Patel",
+      "handle": "@DwarkeshPatel",
+      "title": "What If You Only Worked One Hour a Week?",
+      "url": "https://www.youtube.com/watch?v=iMBr9iQiRDI",
+      "publishedAt": "2026-12-17T21:30:25.000Z",
+      "description": "Full episode: https://www.youtube.com/watch?v=Em6tbhj9o6A\nMe on twitter: https://x.com/dwarkesh_sp"
     },
     {
       "source": "youtube",
-      "name": "Two Minute Papers",
-      "handle": "@TwoMinutePapers",
-      "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
-      "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
-      "publishedAt": "2026-12-14T08:23:10.000Z",
-      "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\nMy earlier interviews with the creators:\nDemis Hassabis: https://www.youtube.com/watch?v=huAwz_BR8WM\nJohn Jumper: https://www.youtube.com/watch?v=Vhcwjzeukts\nPushmeet Kohli: https://www.youtube.com/watch?v=Wkaw03p3BrM\n\n📝 The AlphaFold Kinome paper is available here:\nhttps://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/\nhttps://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi"
+      "name": "Dwarkesh Patel",
+      "handle": "@DwarkeshPatel",
+      "title": "What Happens When AI Does 99% of Your Job",
+      "url": "https://www.youtube.com/watch?v=iQrmU_iZ2yo",
+      "publishedAt": "2026-12-16T19:10:05.000Z",
+      "description": "Full episode: https://www.youtube.com/watch?v=Em6tbhj9o6A\nMe on twitter: https://x.com/dwarkesh_sp"
     },
     {
       "source": "youtube",
@@ -40,21 +40,21 @@
     },
     {
       "source": "youtube",
-      "name": "Dwarkesh Patel",
-      "handle": "@DwarkeshPatel",
-      "title": "Some OpenAI Researchers Now Spend $23,000 a Day on AI",
-      "url": "https://www.youtube.com/watch?v=hKb32JAqZwc",
-      "publishedAt": "2026-12-14T17:00:15.000Z",
-      "description": "Full episode: https://www.youtube.com/watch?v=Em6tbhj9o6A\nMe on twitter: https://x.com/dwarkesh_sp"
+      "name": "Latent Space",
+      "handle": "@LatentSpacePod",
+      "title": "The State of Agent Engineering — Harrison Chase &amp; Julia Schottenstein, LangChain",
+      "url": "https://www.youtube.com/watch?v=SX1e13JPYvA",
+      "publishedAt": "2026-12-17T14:00:20.000Z",
+      "description": "LangChain built a coding agent and a sales agent. Now the team is debating whether to merge them. How many agents does one company actually need?\n\nHarrison Chase and Julia Schottenstein join swyx and Vibhu to walk through the agents they use at LangChain. We get into how Open SWE became Robin, what a sales rep can teach an agent after a call, and why the best evidence that a writing agent did its job might come long after the trace ends. Did anyone use the draft?\n\nThanks to Deepgram for sponsoring this episode. Hear the offer at 03:52. https://deepgram.com/?utm_source=latent-space&amp;utm_medium=sponsored-podcast&amp;utm_campaign=fy26_q4_brand_campaign&amp;utm_term=latent-space&amp;utm_content=host-read-youtube\n\nIn this episode\n• The agent that could eliminate every bug by deleting the repo\n• Who sets the spending limit on an agent?\n• How sales reps teach an agent between calls\n• When a proactive agent becomes the most annoying person in Slack\n• How Open SWE grew into Robin, LangChain’s internal generalist\n• One agent while you’re there, three specialists while you’re away?\n• Which corrections belong in memory and which belong in a skill?\n• How LangSmith Engine finds requests that keep going unanswered\n• What happens when your wearable remembers a conversation I never agreed to record?\n\nChapters\n00:00 Cold open\n00:51 LangChain’s $3B valuation and Raven-1\n03:52 Deepgram\n04:34 LangChain today\n07:01 Agent governance\n08:50 The Series C\n11:35 From tasks to goals\n15:20 Learning from feedback\n18:59 Zero bugs, zero code\n21:07 Agents in meetings\n22:24 The sales agent\n24:42 Company context\n29:07 Open SWE → Robin\n31:26 Writing with AI\n34:41 One generalist or three specialists?\n38:16 Memory and skills\n44:01 Where agents fail\n46:54 How LangSmith Engine spots recurring failures\n49:05 Goals and evals\n54:04 Unmet requests\n55:50 Workday and enterprise\n58:43 Managed agents\n1:03:41 Harness infrastructure\n1:07:48 Tools they use\n1:09:45 Wearable memory\n1:12:26 Recording and consent\n1:14:56 Personal agents\n1:17:17 What comes next?\n1:18:29 Closing thoughts\n\nFurther reading\nOur first conversation with Harrison  https://latent.space/p/langchain/\nLangChain’s Series C  https://www.langchain.com/blog/series-c\nHow LangChain built Raven-1  https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories\nOpen SWE  https://www.langchain.com/blog/open-swe-an-open-source-framework-for-internal-coding-agents\nLangSmith Engine  https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine"
     },
     {
       "source": "youtube",
-      "name": "Dwarkesh Patel",
-      "handle": "@DwarkeshPatel",
-      "title": "Are My AI Predictions Just Sloppy Analogies?",
-      "url": "https://www.youtube.com/watch?v=Tl8VkyiZqpM",
-      "publishedAt": "2026-12-13T17:30:00.000Z",
-      "description": "Full episode: https://www.youtube.com/watch?v=Em6tbhj9o6A\nMe on twitter: https://x.com/dwarkesh_sp"
+      "name": "Latent Space",
+      "handle": "@LatentSpacePod",
+      "title": "🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics",
+      "url": "https://www.youtube.com/watch?v=2AP6Cdi0Csk",
+      "publishedAt": "2026-12-17T02:10:23.000Z",
+      "description": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment.\n\nSam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a deceptively simple question. If you know which cells need a genetic medicine, how do you get it to them?\n\nAdrian compares their lab to a GPU. The interesting part of running so many experiments in parallel is what you learn from all the misses. Sam sees an alignment problem. You can get very good at predicting what happens in the lab and still be wrong about what happens in a patient.\n\nBrandon Anderson and RJ Honicky host this episode of Latent Space’s AI for Science series.\n\nIn this episode\n• Why a failed experiment can be worth more than another hit\n• The difference between a faster prediction and a shorter research cycle\n• Why Sam thinks about human relevance as an alignment problem\n• Could Dyno solve delivery so well it puts itself out of business?\n• What scientists still have to do after an agent finishes its work\n• The Anthropic collaboration and what a biology benchmark misses\n• What “genetic agency” would mean for patients and their families\n\nShow notes\nAdrian Veres (@adrianveres), cofounder and Chief Scientific Officer — https://x.com/adrianveres\nSam Sinai (@samsinai), cofounder and Head of Machine Learning — https://x.com/samsinai\nDyno Therapeutics — https://www.dynotx.com/\n\nChapters\n00:00 One protein, 700 letters\n01:27 Meet Adrian Veres and Sam Sinai\n02:01 Can a model save you an experiment?\n05:30 What a hit looks like in a sea of misses\n08:21 What counts as genetic medicine?\n12:06 A computer scientist’s view of gene therapy\n14:50 What animal studies can tell us about humans\n16:25 Sam’s alignment problem\n20:47 Adrian’s GPU analogy\n26:50 What would it take for Dyno to put itself out of business?\n29:02 What genetic medicine can learn from surgery\n40:08 Why the brain is a special case\n46:37 What clinical trials can teach a model\n51:23 Where foundation models fit\n58:39 Working with patient families\n1:01:52 Where AI agents save scientists time\n1:10:04 The bitter lesson meets the lab\n1:11:51 From roommates to cofounders\n1:30:16 What makes a measurement trustworthy?\n1:36:04 Benchmarking with Anthropic\n1:45:41 What the field gets wrong about genetic medicine\n1:50:53 What Sam means by genetic agency"
     },
     {
       "source": "youtube",
@@ -64,18 +64,9 @@
       "url": "https://www.youtube.com/watch?v=RCHv_id4yJU",
       "publishedAt": "2026-12-15T21:45:59.000Z",
       "description": "How did the team behind Terminal-Bench end up building the standard for AI agent evals?\n\nWhen we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Harbor Index contributor, pointed out that university labs were using the same tools as the frontier labs to build their own benchmarks.\n\nAlex Shaw (@alexgshaw), cofounder of Manifest, the company behind Harbor, is back on the pod. He walks us through a Harbor task, from the sandbox where an agent does the work to the verifier that decides whether it passes. Our favorite failure mode came when the team asked an agent to cheat. It solved the task honestly, then pretended to cheat to satisfy the instruction.\n\nSince we recorded, Alex and his cofounders Ryan Marten and Andy Konwinski have announced Manifest’s $60M seed round and opened Harbor Hub to everyone. Alex put Harbor at 500 trillion tokens a week during the interview. By launch, his estimate had passed 600 trillion.\n\n• From one model call and a diff on SWE-bench to a whole computer on Terminal-Bench\n• How to run hundreds of isolated trials in parallel\n• What changes when the user in your eval is another model?\n• A live walkthrough of a math task in Harbor Hub\n• How to catch an agent reward hacking the reward hacking check\n• Turning “this sucks” into a rubric the next agent can use\n• Xiangning Lin’s $3K–$10K estimate for a single high-quality eval task\n• How to stop an expensive eval early when a model is losing\n• What $400M a week in token spend measures and when to start post-training\n\nThanks to Atlassian for sponsoring this episode. Track what your coding agents did and why in Jira. https://jira.dev\n\nDisclosure — swyx is an angel investor in Manifest.\n\nShow notes\nAlex Shaw (@alexgshaw) — https://x.com/alexgshaw\nManifest and Harbor Hub launch — https://x.com/alexgshaw/status/2132898562648539598\nXiangning Lin’s NeurIPS takeaways — https://x.com/Rosierosiiiie/status/2132277375010533646\nHarbor documentation — https://docs.harborframework.com/\nHarbor Hub — https://hub.harborframework.com/\nOur earlier Terminal-Bench episode — https://youtu.be/rTuU8FUlIvY\n\nChapters\n00:00 How Harbor became the standard for agent evals\n00:37 Manifest\n01:20 Evals 301\n01:40 Jira by Atlassian\n02:33 Alex Shaw introduces Manifest\n03:43 Harbor takes off\n04:24 From SWE-bench patches to terminal agents\n06:46 Inside a Harbor task\n11:08 Why Terminal-Bench keeps getting harder\n16:30 A math task in Harbor Hub\n20:30 Testing the grader by asking agents to cheat\n26:00 Turning taste into a writing rubric\n31:00 How teams use evals to build software\n34:36 Sharing tasks and comparing runs in Harbor Hub\n39:39 What makes a good eval task?\n42:59 Picking a model without running every combination\n45:30 Who Manifest is hiring\n49:00 How the founders met\n53:22 Disclosure — swyx invested in Manifest\n54:14 500T tokens a week at recording, 600T+ at launch\n55:13 When to post-train"
-    },
-    {
-      "source": "youtube",
-      "name": "Latent Space",
-      "handle": "@LatentSpacePod",
-      "title": "⚡ How Silicon Valley Fakes Its Numbers — Jessy Huang",
-      "url": "https://www.youtube.com/watch?v=c6005rsvdAg",
-      "publishedAt": "2026-12-13T22:14:15.000Z",
-      "description": "A startup lands a $3M order from an AI lab in two weeks. Multiply by 26 and you get $78M. What would convince you the lab will come back 25 more times?\n\nJessy Huang (@goodhartproof) has a theory about Silicon Valley. Founders are the policy, VCs are the reward model, and ARR is the reward. So what happens when founders get really good at optimizing for it?\n\nIn this Latent Space Lightning Pod, swyx and Jessy compare notes on the games people play when raising money and the questions engineers should ask before taking a job. The opening example is hypothetical. Annualizing a single order doesn’t make it recurring revenue.\n\nJessy’s original post → https://x.com/goodhartproof/status/2113388631734075621\nJessy Huang → https://x.com/goodhartproof\n\nIn this episode\n• A $3M order, a carefully timed sales month and six-cent GitHub stars\n• Why Jessy asks about the worst month and how much cash hit the bank\n• How an investor can lose a deal by doing diligence\n• What a billion-dollar letter of intent tells you\n• Finding a startup with room to grow into a bigger role\n• How one fundraise can look like two valuation jumps\n\nChapters\n00:00 The games startups play\n01:39 Goodhart’s Law in Silicon Valley\n03:50 Questions to ask before joining a startup\n06:24 AI margins and the cost of another user\n07:30 The $3M order and the best month trick\n09:06 Why investors might skip the hard questions\n11:18 Letters of intent and GitHub stars\n12:10 What Jessy calls a power vacancy\n16:55 How hiring changes who has power\n21:41 Twelve shots in life\n26:41 Jessy’s three curves of AI\n31:48 The double fundraise\n\nSponsorship and business inquiries: business@latent.space"
     }
   ],
   "stats": {
-    "youtubeVideos": 8
+    "youtubeVideos": 7
   }
 }

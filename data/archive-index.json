@@ -1,7 +1,14 @@
 {
-  "generatedAt": "2026-12-16T17:02:11.262Z",
-  "count": 80,
+  "generatedAt": "2026-12-18T12:28:17.136Z",
+  "count": 81,
   "issues": [
+    {
+      "date": "2026-12-18",
+      "title": "Claude dominiert Leads, Mistral überrascht offen",
+      "desc": "Der Tag zeigt, wie sich Agenten-Leistung und offene Modelle neu ordnen.",
+      "href": "./issues/ai-builders-digest-2026-12-18.html",
+      "issue": "Nr. 81"
+    },
     {
       "date": "2026-12-16",
       "title": "Vom 23.000-Dollar-Tag zum Handy-Modell",
