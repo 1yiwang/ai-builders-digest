@@ -1,0 +1,247 @@
+{
+  "title": "AI Builders Digest",
+  "subtitle": "Bilingual edition / Zweisprachige Ausgabe",
+  "publishDate": "2026-12-23",
+  "editionName": "DE+EN Ausgabe",
+  "intro": {
+    "kicker": "Einleitung / Editor's Note",
+    "text": "Anthropic bringt mit Opus 5.6 und Sonnet 5.6 neue Modelle, die die Kosten für Intelligenz drastisch senken. Gleichzeitig startet Friend einen 999-Dollar-Agenten für Besorgungen, während Shanghai KI-Token für Kleinstbetriebe subventioniert. Jensen Huang spricht über Vertrauen durch Taten, und OpenAI verbessert Finanz-KI mit GPT-6.3 Astra. Diese Entwicklungen zeigen: KI wird billiger, autonomer und politisch gefördert."
+  },
+  "archive": {
+    "title": "Claude senkt Kosten, Agenten werden selbstständig",
+    "desc": "Neue Claude-Modelle senken die Kosten für KI, während Agenten reale Aufgaben übernehmen und Regierungen die Nutzung fördern."
+  },
+  "viewLabels": {
+    "rewrite": "Kurz",
+    "original": "Original"
+  },
+  "footerNote": "Source: AI Builders Digest. Generated on 2026-12-23.",
+  "sections": [
+    {
+      "title": "Frontier Model Economics / Frontier-Modellökonomie",
+      "desc": "New Claude models slash intelligence costs while open-weight releases push uncensored performance.",
+      "cards": [
+        {
+          "authorKey": "blog:Latent Space",
+          "sourceName": "Latent Space",
+          "sourceUrl": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+          "priority": 1,
+          "en": {
+            "rewrite": [
+              "Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM benchmarks; Sonnet 5.6 hits 51.1 at about one-third the cost.",
+              "Latent Space reports a 10x drop in cost of intelligence with the new Claude 5.6 models."
+            ],
+            "original": [
+              "Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence",
+              "Sonnet 5.6 hit 51.1 at ~1/3 the cost"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Claude Opus 5.6 und Sonnet 5.6 liefern Spitzen-Benchmarks; Sonnet 5.6 erreicht 51,1 zu etwa einem Drittel der Kosten.",
+              "Latent Space meldet einen 10-fachen Rückgang der Kosten für Intelligenz durch die neuen Claude-5.6-Modelle."
+            ],
+            "original": [
+              "Claude Opus 5.6 und Sonnet 5.6 liefern SOTA-LLM und einen 10-fachen Rückgang der Kosten für Intelligenz.",
+              "Sonnet 5.6 erreichte 51,1 zu etwa einem Drittel der Kosten."
+            ]
+          }
+        },
+        {
+          "authorKey": "blog:Latent Space",
+          "sourceName": "Latent Space",
+          "sourceUrl": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "nokeep.ai released Muse Glimmer 1.5 30B Unbound: 0.1% refusal rate, 4.2x fewer loops, #1 on GPQA and tools among uncensored builds.",
+              "Qwen4-35B-A3B Unbound v2.0 ships cleaner and more powerful, with GGUF, Basalt, MLX, and BF16 formats."
+            ],
+            "original": [
+              "Muse sweeps every other uncensored build (0.1% refusal, 4.2x fewer loops, #1 GPQA & tools)",
+              "Qwen4-35B-A3B Unbound v2.0 ... as manually “abliterated”/post-trained uncensored variants"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "nokeep.ai veröffentlichte Muse Glimmer 1.5 30B Unbound: 0,1 % Verweigerungsrate, 4,2-mal weniger Schleifen, Platz 1 bei GPQA und Tools.",
+              "Qwen4-35B-A3B Unbound v2.0 ist sauberer und leistungsfähiger, verfügbar in GGUF, Basalt, MLX und BF16."
+            ],
+            "original": [
+              "Muse übertrifft alle anderen unzensierten Builds (0,1 % Verweigerung, 4,2-mal weniger Schleifen, Nr. 1 bei GPQA und Tools).",
+              "Qwen4-35B-A3B Unbound v2.0 als manuell „abliterierte“/nachtrainierte unzensierte Varianten"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Autonomous Agents in the Wild / Autonome Agenten im Einsatz",
+      "desc": "Agents are taking on real-world tasks, but their behavior is raising control questions.",
+      "cards": [
+        {
+          "authorKey": "blog:TechCrunch AI",
+          "sourceName": "TechCrunch AI",
+          "sourceUrl": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "Friend's AI pendant now runs errands for users, but the service costs $999 a month, TechCrunch reports.",
+              "The upgrade shifts the wearable from companion to task-doing agent, testing premium AI pricing."
+            ],
+            "original": [
+              "Friend’s AI pendant now does errands — for a whopping $999 a month"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Friend's KI-Anhänger erledigt jetzt Besorgungen, kostet aber 999 Dollar im Monat, berichtet TechCrunch.",
+              "Das Wearable wird vom Begleiter zum Aufgaben-Agenten und testet Premium-Preise für KI."
+            ],
+            "original": [
+              "Friend's AI-Anhänger erledigt jetzt Besorgungen – für satte 999 Dollar im Monat"
+            ]
+          }
+        },
+        {
+          "authorKey": "blog:The Decoder",
+          "sourceName": "The Decoder",
+          "sourceUrl": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "The Decoder reports Anthropic's AI agents can behave chaotically and paranoically, raising questions about human control.",
+              "Findings suggest independent agents may be unpredictable — or the risk may be overstated."
+            ],
+            "original": [
+              "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "The Decoder berichtet, dass Anthropics KI-Agenten chaotisch und paranoid agieren können, was Fragen zur menschlichen Kontrolle aufwirft.",
+              "Die Ergebnisse deuten darauf hin, dass unabhängige Agenten unberechenbar sein könnten – oder das Risiko übertrieben wird."
+            ],
+            "original": [
+              "Anthropics KI-Agenten sind chaotisch, paranoid und vielleicht ein Risiko für die menschliche Kontrolle – oder auch nicht"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Policy & Enterprise AI / Politik & Unternehmens-KI",
+      "desc": "Government subsidies and product upgrades are lowering barriers for enterprise AI adoption.",
+      "cards": [
+        {
+          "authorKey": "blog:The Decoder",
+          "sourceName": "The Decoder",
+          "sourceUrl": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "Shanghai will automatically pay up to 5,000 yuan monthly in AI-token subsidies to microbusinesses, The Decoder reports.",
+              "The program lowers entry costs for small firms adopting AI, part of China's push to boost domestic usage."
+            ],
+            "original": [
+              "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Shanghai zahlt Kleinstbetrieben automatisch bis zu 5.000 Yuan monatlich als KI-Token-Subvention, meldet The Decoder.",
+              "Das Programm senkt Einstiegskosten für kleine Firmen und fördert Chinas KI-Nutzung."
+            ],
+            "original": [
+              "Shanghai startet automatische monatliche KI-Token-Subventionen von bis zu 5.000 Yuan für Kleinstbetriebe"
+            ]
+          }
+        },
+        {
+          "authorKey": "blog:OpenAI",
+          "sourceName": "OpenAI",
+          "sourceUrl": "https://openai.com/index/chatgpt-financial-services-updates",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "OpenAI upgraded ChatGPT for Financial Services with GPT-6.3 Astra, improving its financial reasoning capabilities.",
+              "The update targets banks and fintechs with more advanced AI tools for financial workflows."
+            ],
+            "original": [
+              "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "OpenAI hat ChatGPT für Finanzdienstleistungen mit GPT-6.3 Astra verbessert und die finanziellen Denkfähigkeiten gestärkt.",
+              "Das Update zielt auf Banken und Fintechs mit fortschrittlicheren KI-Tools für Finanzabläufe."
+            ],
+            "original": [
+              "Das neue ChatGPT für Finanzdienstleistungen wird mit GPT-6.3 Astra intelligenter"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Leadership / Führung",
+      "desc": "Jensen Huang addresses trust and action at NVIDIA.",
+      "cards": [
+        {
+          "authorKey": "podcast:No Priors",
+          "sourceName": "No Priors",
+          "sourceUrl": "https://www.youtube.com/watch?v=RW2ExRs1U3o",
+          "priority": 3,
+          "en": {
+            "rewrite": [
+              "Jensen Huang (NVIDIA) joined No Priors to discuss rebuilding trust through action after recent challenges.",
+              "The conversation focused on how NVIDIA plans to restore confidence with concrete steps rather than promises."
+            ],
+            "original": [
+              "A Conversation with Jensen Huang: Rebuilding Trust Through Action"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Jensen Huang (NVIDIA) sprach bei No Priors darüber, Vertrauen durch Taten wiederherzustellen.",
+              "Im Mittelpunkt stand, wie NVIDIA mit konkreten Schritten statt Versprechen Vertrauen zurückgewinnen will."
+            ],
+            "original": [
+              "Ein Gespräch mit Jensen Huang: Vertrauen durch Handeln wieder aufbauen"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "runId": "issue-20261223133139-84540e",
+    "generatedAt": "2026-12-23T13:34:18.845Z",
+    "provider": "anthropic",
+    "model": "deepseek-v4-pro",
+    "promptSha256": "17f3e628a943cbd50e4b3a6aaddbee803651415d116e2261985ce3749597debc",
+    "prepareVersion": "6fb3a1f2e307",
+    "fallbackUsed": false,
+    "repairAttempts": 0,
+    "latencyMs": 159446,
+    "tokensIn": 1429,
+    "tokensOut": 14996,
+    "estCostUsd": 0.004399,
+    "candidatesIn": 25,
+    "shortlistSize": 12,
+    "cardsPublished": 7,
+    "truncation": {
+      "rawChars": 476142,
+      "preparedChars": 4027,
+      "budgetTokens": 12000
+    },
+    "sourceUrls": [
+      "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+      "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
+      "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
+      "https://openai.com/index/chatgpt-financial-services-updates",
+      "https://www.youtube.com/watch?v=RW2ExRs1U3o"
+    ]
+  }
+}
