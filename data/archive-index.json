@@ -1,7 +1,14 @@
 {
-  "generatedAt": "2026-12-23T13:34:19.038Z",
-  "count": 83,
+  "generatedAt": "2026-12-25T13:32:08.023Z",
+  "count": 84,
   "issues": [
+    {
+      "date": "2026-12-25",
+      "title": "Fast jeder dritte Agenten-Task scheitert",
+      "desc": "Die Agenten-Ära zeigt Fortschritt und Lücken zugleich: Figure skaliert Tests, DeepMind misst Fehlerquoten.",
+      "href": "./issues/ai-builders-digest-2026-12-25.html",
+      "issue": "Nr. 84"
+    },
     {
       "date": "2026-12-23",
       "title": "Claude senkt Kosten, Agenten werden selbstständig",

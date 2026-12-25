@@ -1,0 +1,269 @@
+{
+  "title": "AI Builders Digest",
+  "subtitle": "Bilingual edition / Zweisprachige Ausgabe",
+  "publishDate": "2026-12-25",
+  "editionName": "DE+EN Ausgabe",
+  "intro": {
+    "kicker": "Einleitung / Editor's Note",
+    "text": "Google DeepMinds neuer Benchmark zeigt: Selbst Top-Agenten scheitern an fast einem Drittel alltäglicher Aufgaben. Figure nutzt 400 Roboter als physische A/B-Testmaschine und verkürzt Validierung von 43 Tagen auf 2 Stunden 40 Minuten. Sahil Lavingia baute mit Claude eine IRS-App und zeigt, wie schnell Builder heute liefern. Diese Signale zusammen zeigen: Agenten werden produktiv, aber Grundzuverlässigkeit bleibt die entscheidende Hürde."
+  },
+  "archive": {
+    "title": "Fast jeder dritte Agenten-Task scheitert",
+    "desc": "Die Agenten-Ära zeigt Fortschritt und Lücken zugleich: Figure skaliert Tests, DeepMind misst Fehlerquoten."
+  },
+  "viewLabels": {
+    "rewrite": "Kurz",
+    "original": "Original"
+  },
+  "footerNote": "Source: AI Builders Digest. Generated on 2026-12-25.",
+  "sections": [
+    {
+      "title": "Agenten-Lücken: Benchmarks zeigen weiterhin Schwächen / Agent Gaps: Benchmarks Still Expose Weaknesses",
+      "desc": "Zwei aktuelle Studien messen, wo KI-Agenten trotz Fortschritt an alltäglichen Aufgaben scheitern.",
+      "cards": [
+        {
+          "authorKey": "blog:The Decoder",
+          "sourceName": "The Decoder",
+          "sourceUrl": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+          "priority": 1,
+          "en": {
+            "rewrite": [
+              "Google DeepMind benchmark finds even top AI agents miss nearly a third of everyday tasks.",
+              "The gap suggests reliability, not raw capability, is the main blocker for real-world agent deployment."
+            ],
+            "original": [
+              "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds."
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Google DeepMinds Benchmark zeigt: Selbst Top-Agenten scheitern an fast einem Drittel alltäglicher Aufgaben.",
+              "Das deutet darauf hin, dass Zuverlässigkeit – nicht rohe Fähigkeit – der Hauptblocker für echte Agenten-Deployments ist."
+            ],
+            "original": [
+              "Selbst Top-KI-Agenten verfehlen laut neuem Google-DeepMind-Benchmark fast ein Drittel alltäglicher Aufgaben."
+            ]
+          }
+        },
+        {
+          "authorKey": "blog:The Decoder",
+          "sourceName": "The Decoder",
+          "sourceUrl": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "Alibaba researchers show AI agents still struggle to turn meeting videos into finished file edits.",
+              "The gap lies between multimodal context capture and precise, actionable file changes."
+            ],
+            "original": [
+              "AI agents still struggle to turn meeting videos into finished file edits, study shows."
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Alibaba-Forscher zeigen: KI-Agenten haben weiterhin Schwierigkeiten, Meeting-Videos in fertige Dateiänderungen umzusetzen.",
+              "Die Lücke liegt zwischen multimodaler Kontexterfassung und präzisen, umsetzbaren Dateiänderungen."
+            ],
+            "original": [
+              "KI-Agenten kämpfen noch damit, Meeting-Videos in fertige Dateiänderungen zu verwandeln, zeigt eine Studie."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Review & Oversight: Von Robotertests bis Code-Review / Review & Oversight: From Robot A/B Tests to Code Review",
+      "desc": "Zwei Latent-Space-Storys zeigen, wie physische und codebasierte KI-Prozesse menschliche Kontrolle verändern.",
+      "cards": [
+        {
+          "authorKey": "blog:Latent Space",
+          "sourceName": "Latent Space",
+          "sourceUrl": "https://latent.space/p/ainews-agent-oversight/",
+          "priority": 1,
+          "en": {
+            "rewrite": [
+              "Figure's 400-robot facility acts as a physical A/B-testing engine, cutting 98%→99% statistical validation from 43 days on 1 robot to 2h 40m across 400.",
+              "The setup treats robot fleets like web experiments, dramatically accelerating reliability testing."
+            ],
+            "original": [
+              "analysts framed Figure's 400-robot facility as a physical A/B-testing engine cutting a 98%→99% statistical validation from 43 days (1 robot) to 2 hours 40 minutes (@Rewkang)."
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Figures 400-Roboter-Anlage funktioniert als physische A/B-Testmaschine und verkürzt die statistische Validierung von 98%→99% von 43 Tagen (1 Roboter) auf 2h 40m (400 Roboter).",
+              "Roboterflotten werden wie Web-Experimente behandelt und machen Zuverlässigkeitstests massiv schneller."
+            ],
+            "original": [
+              "Analysten beschrieben Figures 400-Roboter-Anlage als physische A/B-Testmaschine, die 98%→99%-Validierung von 43 Tagen auf 2 Stunden 40 Minuten verkürzt."
+            ]
+          }
+        },
+        {
+          "authorKey": "blog:Latent Space",
+          "sourceName": "Latent Space",
+          "sourceUrl": "https://latent.space/p/greptile/",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "Greptile CEO Daksh Gupta argues human code review may be dying as AI agents handle merge requests.",
+              "The conversation interrogates what remains for developers when review shifts from human judgment to automated checks."
+            ],
+            "original": [
+              "The Death of Human Code Review? — Greptile CEO Daksh Gupta"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Greptile-CEO Daksh Gupta argumentiert, dass menschliches Code-Review sterben könnte, weil KI-Agenten Merge Requests übernehmen.",
+              "Im Gespräch geht es darum, was Entwicklern bleibt, wenn Review von menschlichem Urteil zu automatisierten Checks wechselt."
+            ],
+            "original": [
+              "Der Tod des menschlichen Code-Reviews? — Greptile-CEO Daksh Gupta"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Builder-Stories: Mit Claude & Tools schnell liefern / Builder Stories: Shipping Fast with Claude & Tools",
+      "desc": "Gründer zeigen, wie KI-Assistenten aus Alltagsproblemen Produkte machen – von Steuer-Apps bis Datenbank-Tools.",
+      "cards": [
+        {
+          "authorKey": "podcast:AI & I",
+          "sourceName": "AI & I by Every",
+          "sourceUrl": "https://www.youtube.com/watch?v=VjnX5qfQXdk",
+          "priority": 1,
+          "en": {
+            "rewrite": [
+              "Sahil Lavingia (Gumroad) built an IRS app with Claude, describing how AI-assisted coding let him ship a tax tool.",
+              "The episode reveals practical workflows for using Claude to build a real product, not just demos."
+            ],
+            "original": [
+              "How Sahil Lavingia Built an IRS App With Claude"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Sahil Lavingia (Gumroad) baute mit Claude eine IRS-App und beschreibt, wie KI-unterstütztes Coding ihm half, ein Steuer-Tool zu shippen.",
+              "Die Episode zeigt praktische Workflows, wie man mit Claude ein echtes Produkt baut – nicht nur Demos."
+            ],
+            "original": [
+              "Wie Sahil Lavingia mit Claude eine IRS-App baute"
+            ]
+          }
+        },
+        {
+          "authorKey": "blog:Simon Willison",
+          "sourceName": "Simon Willison",
+          "sourceUrl": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+          "priority": 3,
+          "en": {
+            "rewrite": [
+              "Simon Willison shipped Datasette Edit, a new interface for editing data directly inside Datasette.",
+              "The Advent Day 23 release continues his series of small, composable tools for SQLite publishing."
+            ],
+            "original": [
+              "Datasette Edit (Datasette Advent Day 23)"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Simon Willison veröffentlichte Datasette Edit, eine neue Oberfläche zum direkten Bearbeiten von Daten in Datasette.",
+              "Das Release ist Teil seiner Advent-Serie kleiner, komponierbarer Tools für SQLite-Publishing."
+            ],
+            "original": [
+              "Datasette Edit (Datasette Advent Day 23)"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Frontier-Debatten: Mathe und Jobs / Frontier Debates: Math and Jobs",
+      "desc": "Zwei Video-Stimmen diskutieren, wie weit KI an harten Benchmarks und wirtschaftlichen Versprechen reicht.",
+      "cards": [
+        {
+          "authorKey": "youtube:@DwarkeshPatel",
+          "sourceName": "Dwarkesh Patel",
+          "sourceUrl": "https://www.youtube.com/watch?v=qJrJnNvm7Ak",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "Dwarkesh Patel interviews Sergey Levine on why every new technology created jobs, so AI might too.",
+              "Levine argues historical job creation patterns don't automatically guarantee AI won't disrupt current roles."
+            ],
+            "original": [
+              "Every New Technology Created Jobs So Why Wouldn't AI? – Sergey Levine"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Dwarkesh Patel spricht mit Sergey Levine darüber, warum jede neue Technologie Jobs schuf und KI das vielleicht auch tut.",
+              "Levine argumentiert, historische Jobmuster garantierten nicht automatisch, dass KI heutige Rollen unangetastet lässt."
+            ],
+            "original": [
+              "Jede neue Technologie schuf Jobs – warum nicht auch KI? – Sergey Levine"
+            ]
+          }
+        },
+        {
+          "authorKey": "youtube:@TwoMinutePapers",
+          "sourceName": "Two Minute Papers",
+          "sourceUrl": "https://www.youtube.com/watch?v=DUvM458rSL4",
+          "priority": 3,
+          "en": {
+            "rewrite": [
+              "Two Minute Papers breaks down OpenAI's attempt at a million-dollar math problem.",
+              "The video highlights how frontier models are being tested against long-standing mathematical challenges."
+            ],
+            "original": [
+              "OpenAI Just Dropped A Million Dollar Math Bombshell"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Two Minute Papers analysiert OpenAIs Versuch an einem Mathematikproblem mit Millionen-Dollar-Preisgeld.",
+              "Das Video zeigt, wie Frontier-Modelle an jahrzehntealten mathematischen Herausforderungen getestet werden."
+            ],
+            "original": [
+              "OpenAI hat gerade eine Millionen-Dollar-Mathe-Bombe platzen lassen"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "runId": "issue-20261225132940-22141c",
+    "generatedAt": "2026-12-25T13:32:07.869Z",
+    "provider": "anthropic",
+    "model": "deepseek-v4-pro",
+    "promptSha256": "17f3e628a943cbd50e4b3a6aaddbee803651415d116e2261985ce3749597debc",
+    "prepareVersion": "6fb3a1f2e307",
+    "fallbackUsed": false,
+    "repairAttempts": 0,
+    "latencyMs": 146957,
+    "tokensIn": 1376,
+    "tokensOut": 11962,
+    "estCostUsd": 0.003542,
+    "candidatesIn": 24,
+    "shortlistSize": 12,
+    "cardsPublished": 8,
+    "truncation": {
+      "rawChars": 176540,
+      "preparedChars": 3966,
+      "budgetTokens": 12000
+    },
+    "sourceUrls": [
+      "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+      "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+      "https://latent.space/p/ainews-agent-oversight/",
+      "https://latent.space/p/greptile/",
+      "https://www.youtube.com/watch?v=VjnX5qfQXdk",
+      "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "https://www.youtube.com/watch?v=qJrJnNvm7Ak",
+      "https://www.youtube.com/watch?v=DUvM458rSL4"
+    ]
+  }
+}

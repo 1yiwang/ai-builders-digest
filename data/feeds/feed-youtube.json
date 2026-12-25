@@ -1,27 +1,54 @@
 {
-  "generatedAt": "2026-12-23T13:31:33.805Z",
+  "generatedAt": "2026-12-25T13:29:34.208Z",
   "lookbackHours": 72,
   "videos": [
     {
       "source": "youtube",
       "name": "Two Minute Papers",
       "handle": "@TwoMinutePapers",
-      "title": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
+      "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+      "url": "https://www.youtube.com/watch?v=0m_ksWy_J9c",
+      "publishedAt": "2026-12-24T19:59:42.000Z",
+      "description": ""
+    },
+    {
+      "source": "youtube",
+      "name": "Two Minute Papers",
+      "handle": "@TwoMinutePapers",
+      "title": "OpenAI's AI Took On A Million Dollar Math Problem",
+      "url": "https://www.youtube.com/watch?v=sv32lXG0BRQ",
+      "publishedAt": "2026-12-24T16:44:59.000Z",
+      "description": ""
+    },
+    {
+      "source": "youtube",
+      "name": "Two Minute Papers",
+      "handle": "@TwoMinutePapers",
+      "title": "OpenAI Just Dropped A Million Dollar Math Bombshell",
       "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
       "publishedAt": "2026-12-22T17:09:08.000Z",
       "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper iis available here:\nhttps://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf \n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi"
     },
     {
       "source": "youtube",
+      "name": "Dwarkesh Patel",
+      "handle": "@DwarkeshPatel",
+      "title": "Every New Technology Created Jobs So Why Wouldn't AI? – Sergey Levine",
+      "url": "https://www.youtube.com/watch?v=qJrJnNvm7Ak",
+      "publishedAt": "2026-12-24T18:17:10.000Z",
+      "description": "Full episode: https://www.youtube.com/watch?v=ZEheHVY89Iw\nMe on twitter: https://x.com/dwarkesh_sp"
+    },
+    {
+      "source": "youtube",
       "name": "Latent Space",
       "handle": "@LatentSpacePod",
-      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
-      "url": "https://www.youtube.com/watch?v=Jb9useQG_TE",
-      "publishedAt": "2026-12-21T16:00:18.000Z",
-      "description": "For the first time, we tell the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed YC itself and what that means for the next generation of founders.\n\nIn this episode\n• Why YC’s codebase blew past 4 million lines\n• How Bookface evolved into a suite of software for founders\n• Most YC partners are writing code again\n• YC becoming an early customer of its own startups\n• Building AI avatars of YC partners\n• GPU access for YC startups and data centers in space\n• How founders can go from zero to $2M ARR during a YC batch\n• Why founders can now pivot several times in one batch\n• Hard tech’s growing share of YC startups\n\nChapters\n0:00 Cold open\n0:48 Introducing Jared Friedman\n1:45 The viral YC codebase chart\n4:49 How YC built its internal software\n6:03 Inside Bookface\n12:43 Software tools for founders\n17:28 YC partners writing code\n20:57 YC as a customer\n24:38 AI avatars of YC partners\n36:37 GPU access\n43:19 StarCloud\n46:10 AI-native startup batches\n49:11 Faster pivots\n57:48 Agent Phone\n1:01:46 Hard tech’s rise\n\nFollow us: https://x.com/realbasilchatha , https://x.com/swyx , https://x.com/LatentSpace\n\nJared Friedman: https://x.com/snowmaker\nY Combinator: https://www.ycombinator.com/"
+      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "url": "https://www.youtube.com/watch?v=-qR0XiuQCDo",
+      "publishedAt": "2026-12-24T19:22:18.000Z",
+      "description": "Greptile’s customers trusted the bot to merge pull requests before Greptile did. So which changes would CEO Daksh Gupta let through today? His answer depends a lot on whether the diff touches billing.\n\nA developer in London built a code reviewer on top of Greptile’s API before the founders did. Customers also wired up the loop that became Grep Loop. A reviewer flags a bug, a coding agent pushes a fix, and the reviewer checks again.\n\nThere’s a catch. A human can ignore a nitpick. An agent might rewrite working code to satisfy it. How do you measure what a review actually improved?\n\nSince we recorded, Greptile shipped v6. The intro covers the new $1 Base review and the company’s Validation Bench results.\n\nThanks to our sponsor GiveDirectly. Learn how families decide what to do with a direct cash transfer at https://givedirectly.org/\n\nDaksh Gupta https://x.com/dakshgup\nGreptile https://x.com/greptile\nGreptile v6 https://www.greptile.com/blog/greptile-v6\nValidation Bench https://validationbench.com/\n$50M Series B https://www.greptile.com/blog/series-b\nHow to Build a Code Review Agent https://www.greptile.com/blog/how-to-build-a-code-review-agent\nHow to Kill the Code Review https://latent.space/p/reviews-dead/\n\nChapters\n00:00 Cold open\n00:44 Greptile v6 and Validation Bench\n02:25 GiveDirectly · sponsor\n03:57 Daksh Gupta on validating code\n05:23 Independent review\n08:11 Precision &amp; cost\n10:28 What counts as a bug?\n12:01 The first prototype\n14:36 The customer pivot\n18:14 Finding pull\n22:48 Benchmark’s bet\n27:57 Picking a winner\n32:29 The agent rewrite\n37:40 Codebase context\n40:44 A semantic cache\n44:08 Tools for agents\n46:20 Build vs. buy\n49:39 Measuring quality\n53:06 Competing with labs\n55:43 Buying inference\n58:51 Pricing &amp; auto-merge\n1:01:34 Author intent\n1:04:21 Series B\n1:06:41 Scaling engineering\n1:10:36 Teams of agents\n1:13:28 Grep Loop\n1:15:21 Software factories\n1:17:33 Security checks\n1:19:02 Making work fun\n1:21:46 Beyond coding\n\nSponsorship and business inquiries: business@latent.space"
     }
   ],
   "stats": {
-    "youtubeVideos": 2
+    "youtubeVideos": 5
   }
 }
