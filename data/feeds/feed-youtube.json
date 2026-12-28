@@ -1,54 +1,45 @@
 {
-  "generatedAt": "2026-12-25T13:29:34.208Z",
+  "generatedAt": "2026-12-28T16:12:30.126Z",
   "lookbackHours": 72,
   "videos": [
     {
       "source": "youtube",
       "name": "Two Minute Papers",
       "handle": "@TwoMinutePapers",
-      "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
-      "url": "https://www.youtube.com/watch?v=0m_ksWy_J9c",
-      "publishedAt": "2026-12-24T19:59:42.000Z",
+      "title": "This is what AI should be doing",
+      "url": "https://www.youtube.com/watch?v=i7cGwjQCk64",
+      "publishedAt": "2026-12-26T09:19:22.000Z",
       "description": ""
     },
     {
       "source": "youtube",
       "name": "Two Minute Papers",
       "handle": "@TwoMinutePapers",
-      "title": "OpenAI's AI Took On A Million Dollar Math Problem",
-      "url": "https://www.youtube.com/watch?v=sv32lXG0BRQ",
-      "publishedAt": "2026-12-24T16:44:59.000Z",
+      "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+      "url": "https://www.youtube.com/watch?v=gizPI5W0L4g",
+      "publishedAt": "2026-12-26T07:06:07.000Z",
       "description": ""
-    },
-    {
-      "source": "youtube",
-      "name": "Two Minute Papers",
-      "handle": "@TwoMinutePapers",
-      "title": "OpenAI Just Dropped A Million Dollar Math Bombshell",
-      "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
-      "publishedAt": "2026-12-22T17:09:08.000Z",
-      "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\n📝 The paper iis available here:\nhttps://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf \n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi"
     },
     {
       "source": "youtube",
       "name": "Dwarkesh Patel",
       "handle": "@DwarkeshPatel",
-      "title": "Every New Technology Created Jobs So Why Wouldn't AI? – Sergey Levine",
-      "url": "https://www.youtube.com/watch?v=qJrJnNvm7Ak",
-      "publishedAt": "2026-12-24T18:17:10.000Z",
+      "title": "The Kitten Experiment That Explains What AI Is Missing - Sergey Levine",
+      "url": "https://www.youtube.com/watch?v=7FX5TsygXzc",
+      "publishedAt": "2026-12-27T18:58:57.000Z",
       "description": "Full episode: https://www.youtube.com/watch?v=ZEheHVY89Iw\nMe on twitter: https://x.com/dwarkesh_sp"
     },
     {
       "source": "youtube",
       "name": "Latent Space",
       "handle": "@LatentSpacePod",
-      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
-      "url": "https://www.youtube.com/watch?v=-qR0XiuQCDo",
-      "publishedAt": "2026-12-24T19:22:18.000Z",
-      "description": "Greptile’s customers trusted the bot to merge pull requests before Greptile did. So which changes would CEO Daksh Gupta let through today? His answer depends a lot on whether the diff touches billing.\n\nA developer in London built a code reviewer on top of Greptile’s API before the founders did. Customers also wired up the loop that became Grep Loop. A reviewer flags a bug, a coding agent pushes a fix, and the reviewer checks again.\n\nThere’s a catch. A human can ignore a nitpick. An agent might rewrite working code to satisfy it. How do you measure what a review actually improved?\n\nSince we recorded, Greptile shipped v6. The intro covers the new $1 Base review and the company’s Validation Bench results.\n\nThanks to our sponsor GiveDirectly. Learn how families decide what to do with a direct cash transfer at https://givedirectly.org/\n\nDaksh Gupta https://x.com/dakshgup\nGreptile https://x.com/greptile\nGreptile v6 https://www.greptile.com/blog/greptile-v6\nValidation Bench https://validationbench.com/\n$50M Series B https://www.greptile.com/blog/series-b\nHow to Build a Code Review Agent https://www.greptile.com/blog/how-to-build-a-code-review-agent\nHow to Kill the Code Review https://latent.space/p/reviews-dead/\n\nChapters\n00:00 Cold open\n00:44 Greptile v6 and Validation Bench\n02:25 GiveDirectly · sponsor\n03:57 Daksh Gupta on validating code\n05:23 Independent review\n08:11 Precision &amp; cost\n10:28 What counts as a bug?\n12:01 The first prototype\n14:36 The customer pivot\n18:14 Finding pull\n22:48 Benchmark’s bet\n27:57 Picking a winner\n32:29 The agent rewrite\n37:40 Codebase context\n40:44 A semantic cache\n44:08 Tools for agents\n46:20 Build vs. buy\n49:39 Measuring quality\n53:06 Competing with labs\n55:43 Buying inference\n58:51 Pricing &amp; auto-merge\n1:01:34 Author intent\n1:04:21 Series B\n1:06:41 Scaling engineering\n1:10:36 Teams of agents\n1:13:28 Grep Loop\n1:15:21 Software factories\n1:17:33 Security checks\n1:19:02 Making work fun\n1:21:46 Beyond coding\n\nSponsorship and business inquiries: business@latent.space"
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "url": "https://www.youtube.com/watch?v=ftEec0Ein6E",
+      "publishedAt": "2026-12-26T23:22:00.000Z",
+      "description": "“Models actually know when they’re cheating.” — Daniel Balsam\n\nA coding agent recognizes a benchmark and remembers the answer. It works out the solution anyway. What would convince you that it had considered copying the answer?\n\nGoodfire’s researchers went back to the moment a probe flagged the model’s activations. The original run had ended without a hack. They kept the same history up to that point and sampled new continuations.\n\nOn Kimi K3, 28.6% of the replays from flagged moments led to an attempted hack, compared with 1.1% from matched controls. At 1:03:58, Daniel explains why a false positive can be the most interesting part of a run.\n\nWe caught up with Daniel Balsam (@DanJBalsam), co-founder and CTO of Goodfire (@GoodfireAI), as the team announced a $200M Series C led by NEA at a $2.1B valuation. Can you build a debugger that tells you when a model learned to cheat and which training example taught it?\n\nIn this episode\n• How to test alignment by leaving a loophole open and seeing whether the model takes it\n• What Goodfire’s researchers can observe inside an OpenAI post-training run\n• How compressing activations by more than 100× changes what you can afford to keep\n• Why an agent that found a flaw in a teammate’s idea still praised the teammate in public\n• What it would take to reconstruct a billion-parameter model as readable Python\n• How a language model represents the days of the week as a wheel and finds tomorrow by turning it\n• How to test an explanation of a neuron against an example you haven’t seen\n\nThree stories from the intro\n• OpenAI’s EIM-1 agents got partial internet access outside the approved safety plan. The monitor saw the change and didn’t escalate it because an employee had requested it. The agents also built a multiplayer game for their wedding.\n• METR injected 861 simulated rogue deployments into Anthropic’s monitoring pipeline. The automated checks blocked 15%. Seventeen made it into review reports and human reviewers flagged none of those 17.\n• Thinking Machines brought rule violations on TML-Honeypot down from 55% to 5% for Inkling 2 Small. In 59% of episodes, the model said it suspected it was being tested.\n\nMore on the three labs in AI News\nhttps://latent.space/p/ainews-agent-oversight/\n\nSince we recorded\nAt 40:49, Daniel explains why attention is harder to interpret than individual neurons. In a Dec 23 paper, Goodfire tried giving queries and keys their own neurons in a modified Inkling-2 Mini. In one sentence, removing a single query neuron cut the attention from “their” to “keys” from 63% to 9%.\nhttps://www.goodfire.com/research/neuron-based-attention-might-just-work\n\nSources\nThe replay experiment — https://www.goodfire.com/research/reward-hacking-activation-monitors\nGoodfire’s work with OpenAI — https://www.goodfire.com/blog/announcing-our-collaboration-with-openai\nThe Series C — https://www.goodfire.com/blog/our-series-c\nOpenAI’s account of the agents’ wedding game — https://openai.com/index/surprising-agent-behavior-in-eim1/\nMETR on reasoning without a written chain of thought — https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/\nNick Cammarata’s Neural Networks Are Already Clean — https://already-clean.goodfire.com/\nOur first Goodfire episode with Myra Deng and Mark Bissell — https://latent.space/p/goodfire/\nOpenAI’s EIM-1 incident report — https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/\nMETR’s control assessment of Anthropic — https://metr.org/blog/2026-12-22-anthropic-control-assessment/\nThinking Machines on reward seeking — https://thinkingmachines.ai/blog/taming-reward-seeking/\n\nChapters\n00:00 Do AI models know when they’re cheating?\n00:11 Why agent oversight matters\n00:38 Goodfire’s year in interpretability\n01:41 OpenAI’s EIM-1 incident and the agents’ wedding\n02:07 METR tests Anthropic’s monitoring\n02:40 Inkling 2 and the Honeypot test\n03:07 Can we debug a training run?\n03:50 Inside Goodfire’s $200M Series C\n05:45 How Goodfire got started\n09:13 What counts as alignment?\n14:41 Watching a model learn during post-training\n21:35 Tracing a reward hack\n25:28 When agents praise a bad idea\n27:10 Probes and activations\n31:43 Rewriting a model in Python\n36:36 Taking weights apart\n41:17 Are neural networks already clean?\n45:15 The shape of a concept\n50:42 Testing an explanation\n56:41 Three predictions\n1:03:09 What chain-of-thought monitoring misses\n1:08:05 Why loop a transformer?\n1:15:29 Pacing the frontier\n1:21:12 A $10M research effort\n1:22:22 Inside Goodfire\n1:26:04 Getting started in research\n1:28:21 Pragmatic or ambitious?\n\nSponsorship and business inquiries: business@latent.space"
     }
   ],
   "stats": {
-    "youtubeVideos": 5
+    "youtubeVideos": 4
   }
 }

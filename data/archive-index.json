@@ -1,7 +1,14 @@
 {
-  "generatedAt": "2026-12-25T13:32:08.023Z",
-  "count": 84,
+  "generatedAt": "2026-12-28T16:15:33.485Z",
+  "count": 85,
   "issues": [
+    {
+      "date": "2026-12-28",
+      "title": "Kontrolle, Kryptografie und Haftung",
+      "desc": "Der Tag zeigt, wie schwer kontrollierbare KI-Modelle neue Sicherheits- und Rechtsfragen aufwerfen.",
+      "href": "./issues/ai-builders-digest-2026-12-28.html",
+      "issue": "Nr. 85"
+    },
     {
       "date": "2026-12-25",
       "title": "Fast jeder dritte Agenten-Task scheitert",
