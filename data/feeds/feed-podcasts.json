@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-28T16:12:25.714Z",
+  "generatedAt": "2026-12-30T13:59:25.890Z",
   "lookbackHours": 72,
   "podcasts": [
     {
       "source": "podcast",
-      "name": "Machine Learning Street Talk",
-      "title": "Licensing Podcast Audio for Machine Learning Datasets",
-      "guid": "podcaststudio-c69757e1-81c7-4bc7-88f4-9a44111e96fc",
-      "url": "https://rss.com/podcasts/machine-learning-podcast/3469244",
-      "publishedAt": "2026-12-26T18:52:56.000Z",
-      "description": "Jaeden Schafer is launching PodcastStudio.com, a remote podcast recording platform that helps podcasters license their episodes as AI training data. He shares the story of his first licensing deal, what recent deals have paid podcasters, and why most back catalogs get turned down: missing raw files, low-quality video, and no guest consent. Then he explains how the platform handles those problems from the moment you hit record, why he only wants non-exclusive deals, and how auto-editing and publishing work. Get PodcastStudio.com for $5 a month, the founding price, through January 30: https://www.podcaststudio.com/founding Show Links Get the top 80+ AI Models for $8.99 at AI Box: https://aibox.ai How I Grow and Scale My Business with AI: https://www.skool.com/aihustle Get the AI Chat Daily Newsletter: https://www.aichatdaily.com/newsletter"
+      "name": "The Cognitive Revolution",
+      "title": "Don't Trust, Verify: The Tech Needed for a US-China Pacing Treaty w/ Lucid Computing's Kristian Rönn",
+      "guid": "e12cbbee-0369-11f2-8bd2-7f2a3b16eab8",
+      "url": "https://www.cognitiverevolution.ai/don-t-trust-verify-the-tech-needed-for-a-us-china-pacing-treaty-w-lucid-computing-s-kristian-ronn/",
+      "publishedAt": "2026-12-29T10:04:52.000Z",
+      "description": "Nathan talks with Kristian Rönn, co-founder and CEO of Lucid Computing and author of The Darwinian Trap, about what it would take to verify an international AI agreement, including a US-China pacing treaty that could cap compute for automated AI R&D or impose internal deployment lags. Rönn breaks the challenge into verifying chip identity and location, model identity, inference use, and the absence of hidden workloads, drawing on tools such as zero-knowledge proofs, trusted execution environments, and tamper-evident assurance nodes. They also explore dark compute, the risks of letting industry certify itself, and Lucid's plans for open research and red-teaming clusters that could support a joint verification experiment in 2027. The stakes reach beyond treaty compliance: Rönn argues that privacy-enhancing verification must be battle-tested before a crisis forces a choice between catastrophic AI risk and an AI-run panopticon. For full show notes, links, and references, read the episode page:https://www.cognitiverevolution.ai/don-t-trust-verify-the-tech-needed-for-a-us-china-pacing-treaty-w-lucid-computing-s-kristian-ronn/ Sponsors: Mercury Command: Mercury Command brings powerful conversational AI directly into your banking, providing real-time natural language access to your finances without exposing data to third-party tools. Learn more and apply online in minutes at https://mercury.com Claude: Claude is the AI collaborator built for problem solvers, extending your thinking across coding, modeling, and strategic workflows. Get started and discover Claude Pro at https://claude.ai/tcr Deepgram: Deepgram understands words in context across STT, TTS, and voice agents to deliver better conversations at production scale. Learn more at https://deepgram.com/contextiseverything SerpApi: SerpApi gives your AI agents fresh, structured search results from Google, Bing, Amazon, YouTube and more through a single API, with no scraping infrastructure to maintain. Start free with 250 searches a month and get 1,000 bonus search credits at https://serpapi.com/cognitiverevolution Granola: Granola is an AI-powered notepad that captures your meetings and turns them into clean, structured notes with clear action items and decisions. Try it totally free on your next call at https://granola.ai/tcr"
     },
     {
       "source": "podcast",

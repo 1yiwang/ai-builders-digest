@@ -1,0 +1,217 @@
+{
+  "title": "AI Builders Digest",
+  "subtitle": "Bilingual edition / Zweisprachige Ausgabe",
+  "publishDate": "2026-12-30",
+  "editionName": "DE+EN Ausgabe",
+  "intro": {
+    "kicker": "Einleitung / Editor's Note",
+    "text": "Anthropic steht im Zentrum: Die Community spricht von #DeClaude, während $ANT über 2 Billionen Dollar steigt. Gleichzeitig schränkt Anthropic Zero Data Retention für Claude Opus 5.6 ein. Alphabet nennt den Gemini-Code-Diebstahl 'wesentlich', während Kristian Rönn für US-China-Abkommen auf Verifikation setzt. Vertrauen – technisch wie wirtschaftlich – wird zum bestimmenden Thema."
+  },
+  "archive": {
+    "title": "Der #DeClaude-Tag: Anthropic im Gegenwind",
+    "desc": "Entwicklervertrauen in Anthropic sinkt, während Sicherheitsfragen von Code-Diebstahl bis US-China-Verifikation dominieren."
+  },
+  "viewLabels": {
+    "rewrite": "Kurz",
+    "original": "Original"
+  },
+  "footerNote": "Source: AI Builders Digest. Generated on 2026-12-30.",
+  "sections": [
+    {
+      "title": "Trust & Verification: From Pacing Treaties to Code Theft / Vertrauen & Verifikation: Von Pacing-Verträgen bis Code-Diebstahl",
+      "desc": "These stories center on whether AI commitments, from corporate data retention to international treaties, can be verified.",
+      "cards": [
+        {
+          "authorKey": "podcast:The Cognitive Revolution",
+          "sourceName": "The Cognitive Revolution",
+          "sourceUrl": "https://www.cognitiverevolution.ai/don-t-trust-verify-the-tech-needed-for-a-us-china-pacing-treaty-w-lucid-computing-s-kristian-ronn/",
+          "priority": 1,
+          "en": {
+            "rewrite": [
+              "Kristian Rönn (Lucid Computing) argues a US-China AI pacing treaty needs technical verification, not diplomatic trust alone.",
+              "The episode's 'don't trust, verify' framing targets enforceable technical checks that make treaty commitments auditable."
+            ],
+            "original": [
+              "Don't Trust, Verify: The Tech Needed for a US-China Pacing Treaty w/ Lucid Computing's Kristian Rönn"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Kristian Rönn (Lucid Computing) argumentiert, dass ein US-China-Pacing-Vertrag technische Verifikation braucht statt nur diplomatisches Vertrauen.",
+              "Der 'Nicht vertrauen, verifizieren'-Ansatz zielt auf überprüfbare technische Kontrollen, die Zusagen auditierbar machen."
+            ],
+            "original": [
+              "Don't Trust, Verify: Die Technik für einen US-China-Pacing-Vertrag mit Lucid Computings Kristian Rönn"
+            ]
+          }
+        },
+        {
+          "authorKey": "blog:The Decoder",
+          "sourceName": "The Decoder",
+          "sourceUrl": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+          "priority": 1,
+          "en": {
+            "rewrite": [
+              "Alphabet calls the Gemini code theft 'material' but declines to confirm whether model weights were also stolen.",
+              "Google's disclosure leaves open a key question: how much of Gemini's intellectual property an attacker exfiltrated."
+            ],
+            "original": [
+              "Alphabet calls the Gemini code theft 'material' but won't say whether model weights were stolen too."
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Alphabet nennt den Gemini-Code-Diebstahl 'wesentlich', will aber nicht bestätigen, ob auch Modellgewichte gestohlen wurden.",
+              "Die Google-Meldung lässt offen, wie viel geistiges Eigentum von Gemini abgeflossen ist."
+            ],
+            "original": [
+              "Alphabet nennt den Gemini-Code-Diebstahl 'material' und sagt nicht, ob auch Modellgewichte gestohlen wurden."
+            ]
+          }
+        },
+        {
+          "authorKey": "blog:The Decoder",
+          "sourceName": "The Decoder",
+          "sourceUrl": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "Anthropic restricts Zero Data Retention for business customers using Claude Opus 5.6, reducing privacy guarantees for enterprise deployments.",
+              "The Decoder reports the change applies to Opus 5.6 business users as Anthropic tightens data retention policies."
+            ],
+            "original": [
+              "Paraphrase: Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6."
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Anthropic schränkt Zero Data Retention für Geschäftskunden ein, die Claude Opus 5.6 nutzen; die Datenschutzgarantie sinkt.",
+              "Laut The Decoder betrifft die Änderung Unternehmen, die Opus 5.6 im Einsatz haben."
+            ],
+            "original": [
+              "Paraphrase: Anthropic schränkt Zero Data Retention für Unternehmen ein, die Claude Opus 5.6 verwenden."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Developer Sentiment & Market: Anthropic's Rough December / Entwicklerstimmung & Markt: Anthropics schwieriger Dezember",
+      "desc": "Two newsletters track developer defection from Anthropic and rising alternatives, anchored by specific benchmark data and product friction.",
+      "cards": [
+        {
+          "authorKey": "blog:Latent Space",
+          "sourceName": "Latent Space",
+          "sourceUrl": "https://latent.space/p/ainews-declaude/",
+          "priority": 1,
+          "en": {
+            "rewrite": [
+              "Developer sentiment toward Anthropic hits a new low as $ANT passes $2T, with the community dubbing the moment #DeClaude.",
+              "Cohere Transcribe 2 ranks #2 among open-weight STT models at 2.29% AA-WER and $1.50 per 1,000 minutes via OpenRouter.",
+              "456M-parameter Transcribe 2 Nano scores 2.80% WER at 376x real-time and $0.48 per 1,000 minutes."
+            ],
+            "original": [
+              "Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+              "Open-weight speech leaderboards: Cohere Transcribe 2: Independent Artificial Analysis testing ranked Apache-2.0 Transcribe 2 #2 among open-weight STT models (2.29% AA-WER, 0.12 pts behind ~12x larger SOV-Transcribe-1; 294x real-time, $1.50/1,000 min via OpenRouter)"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Die Entwicklerstimmung zu Anthropic erreicht einen neuen Tiefpunkt; der Token $ANT überschreitet 2 Billionen Dollar und die Community spricht von #DeClaude.",
+              "Cohere Transcribe 2 belegt Platz 2 unter Open-Weight-STT-Modellen mit 2,29 % AA-WER und 1,50 $ pro 1.000 Minuten via OpenRouter.",
+              "Das 456M-Parameter-Modell Transcribe 2 Nano erreicht 2,80 % WER bei 376x Echtzeit und 0,48 $ pro 1.000 Minuten."
+            ],
+            "original": [
+              "Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+              "Open-weight speech leaderboards: Cohere Transcribe 2: Independent Artificial Analysis testing ranked Apache-2.0 Transcribe 2 #2 among open-weight STT models (2,29 % AA-WER, 0,12 Punkte hinter ~12x größerem SOV-Transcribe-1; 294x Echtzeit, 1,50 $/1.000 min via OpenRouter)"
+            ]
+          }
+        },
+        {
+          "authorKey": "blog:TLDR AI",
+          "sourceName": "TLDR AI",
+          "sourceUrl": "https://tldr.tech/ai/2026-12-29",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "TLDR AI's Dec 29 roundup pairs DeepSeek developer reflections with Opus 5.6 troubles and a new model called Learner 1.",
+              "Opus 5.6 continues to generate developer friction; DeepSeek's team shares implementation lessons."
+            ],
+            "original": [
+              "DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Der TLDR-AI-Roundup vom 29.12. hebt DeepSeek-Entwicklerreflexionen, Opus-5.6-Probleme und ein neues Modell namens Learner 1 hervor.",
+              "Opus 5.6 sorgt weiter für Entwicklerfrust; DeepSeek teilt Reflexionen aus der Umsetzung."
+            ],
+            "original": [
+              "DeepSeek Dev Reflections 🐋, Opus 5.6 Troubles 🤔, Learner 1 🧠"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Why AI Got Good: Sergey Levine's Explanation / Warum KI gut wurde: Sergey Levines Erklärung",
+      "desc": "Dwarkesh Patel's interview isolates the learning dynamics behind AI's rapid improvement.",
+      "cards": [
+        {
+          "authorKey": "youtube:@DwarkeshPatel",
+          "sourceName": "Dwarkesh Patel",
+          "sourceUrl": "https://www.youtube.com/watch?v=DGKz9rUsQRs",
+          "priority": 2,
+          "en": {
+            "rewrite": [
+              "Dwarkesh Patel interviews Sergey Levine on the real reason AI got so good; the video title frames the question directly.",
+              "The interview examines what drove AI improvement, with Levine offering his technical account."
+            ],
+            "original": [
+              "The Real Reason AI Got So Good - Sergey Levine"
+            ]
+          },
+          "de": {
+            "rewrite": [
+              "Dwarkesh Patel spricht mit Sergey Levine über den eigentlichen Grund, warum KI so gut wurde.",
+              "Das Interview untersucht, was die KI-Verbesserungen vorangetrieben hat – Levine liefert seine technische Erklärung."
+            ],
+            "original": [
+              "The Real Reason AI Got So Good - Sergey Levine"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "runId": "issue-20261230135934-314483",
+    "generatedAt": "2026-12-30T14:03:23.377Z",
+    "provider": "anthropic",
+    "model": "deepseek-v4-pro",
+    "promptSha256": "17f3e628a943cbd50e4b3a6aaddbee803651415d116e2261985ce3749597debc",
+    "prepareVersion": "6fb3a1f2e307",
+    "fallbackUsed": false,
+    "repairAttempts": 0,
+    "latencyMs": 228882,
+    "tokensIn": 1368,
+    "tokensOut": 14642,
+    "estCostUsd": 0.004291,
+    "candidatesIn": 19,
+    "shortlistSize": 12,
+    "cardsPublished": 6,
+    "truncation": {
+      "rawChars": 241958,
+      "preparedChars": 3803,
+      "budgetTokens": 12000
+    },
+    "sourceUrls": [
+      "https://www.cognitiverevolution.ai/don-t-trust-verify-the-tech-needed-for-a-us-china-pacing-treaty-w-lucid-computing-s-kristian-ronn/",
+      "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+      "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+      "https://latent.space/p/ainews-declaude/",
+      "https://tldr.tech/ai/2026-12-29",
+      "https://www.youtube.com/watch?v=DGKz9rUsQRs"
+    ]
+  }
+}

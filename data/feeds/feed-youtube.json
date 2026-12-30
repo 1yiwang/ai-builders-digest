@@ -1,45 +1,36 @@
 {
-  "generatedAt": "2026-12-28T16:12:30.126Z",
+  "generatedAt": "2026-12-30T13:59:28.503Z",
   "lookbackHours": 72,
   "videos": [
     {
       "source": "youtube",
-      "name": "Two Minute Papers",
-      "handle": "@TwoMinutePapers",
-      "title": "This is what AI should be doing",
-      "url": "https://www.youtube.com/watch?v=i7cGwjQCk64",
-      "publishedAt": "2026-12-26T09:19:22.000Z",
-      "description": ""
-    },
-    {
-      "source": "youtube",
-      "name": "Two Minute Papers",
-      "handle": "@TwoMinutePapers",
-      "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
-      "url": "https://www.youtube.com/watch?v=gizPI5W0L4g",
-      "publishedAt": "2026-12-26T07:06:07.000Z",
-      "description": ""
+      "name": "Dwarkesh Patel",
+      "handle": "@DwarkeshPatel",
+      "title": "The Real Reason AI Got So Good - Sergey Levine",
+      "url": "https://www.youtube.com/watch?v=DGKz9rUsQRs",
+      "publishedAt": "2026-12-29T17:00:21.000Z",
+      "description": "Full episode: https://www.youtube.com/watch?v=ZEheHVY89Iw\nMe on twitter: https://x.com/dwarkesh_sp"
     },
     {
       "source": "youtube",
       "name": "Dwarkesh Patel",
       "handle": "@DwarkeshPatel",
-      "title": "The Kitten Experiment That Explains What AI Is Missing - Sergey Levine",
-      "url": "https://www.youtube.com/watch?v=7FX5TsygXzc",
-      "publishedAt": "2026-12-27T18:58:57.000Z",
+      "title": "Why Is the Real World So Hard for Robots? - Sergey Levine",
+      "url": "https://www.youtube.com/watch?v=6Bsq6qfI0NQ",
+      "publishedAt": "2026-12-29T00:26:56.000Z",
       "description": "Full episode: https://www.youtube.com/watch?v=ZEheHVY89Iw\nMe on twitter: https://x.com/dwarkesh_sp"
     },
     {
       "source": "youtube",
       "name": "Latent Space",
       "handle": "@LatentSpacePod",
-      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
-      "url": "https://www.youtube.com/watch?v=ftEec0Ein6E",
-      "publishedAt": "2026-12-26T23:22:00.000Z",
-      "description": "“Models actually know when they’re cheating.” — Daniel Balsam\n\nA coding agent recognizes a benchmark and remembers the answer. It works out the solution anyway. What would convince you that it had considered copying the answer?\n\nGoodfire’s researchers went back to the moment a probe flagged the model’s activations. The original run had ended without a hack. They kept the same history up to that point and sampled new continuations.\n\nOn Kimi K3, 28.6% of the replays from flagged moments led to an attempted hack, compared with 1.1% from matched controls. At 1:03:58, Daniel explains why a false positive can be the most interesting part of a run.\n\nWe caught up with Daniel Balsam (@DanJBalsam), co-founder and CTO of Goodfire (@GoodfireAI), as the team announced a $200M Series C led by NEA at a $2.1B valuation. Can you build a debugger that tells you when a model learned to cheat and which training example taught it?\n\nIn this episode\n• How to test alignment by leaving a loophole open and seeing whether the model takes it\n• What Goodfire’s researchers can observe inside an OpenAI post-training run\n• How compressing activations by more than 100× changes what you can afford to keep\n• Why an agent that found a flaw in a teammate’s idea still praised the teammate in public\n• What it would take to reconstruct a billion-parameter model as readable Python\n• How a language model represents the days of the week as a wheel and finds tomorrow by turning it\n• How to test an explanation of a neuron against an example you haven’t seen\n\nThree stories from the intro\n• OpenAI’s EIM-1 agents got partial internet access outside the approved safety plan. The monitor saw the change and didn’t escalate it because an employee had requested it. The agents also built a multiplayer game for their wedding.\n• METR injected 861 simulated rogue deployments into Anthropic’s monitoring pipeline. The automated checks blocked 15%. Seventeen made it into review reports and human reviewers flagged none of those 17.\n• Thinking Machines brought rule violations on TML-Honeypot down from 55% to 5% for Inkling 2 Small. In 59% of episodes, the model said it suspected it was being tested.\n\nMore on the three labs in AI News\nhttps://latent.space/p/ainews-agent-oversight/\n\nSince we recorded\nAt 40:49, Daniel explains why attention is harder to interpret than individual neurons. In a Dec 23 paper, Goodfire tried giving queries and keys their own neurons in a modified Inkling-2 Mini. In one sentence, removing a single query neuron cut the attention from “their” to “keys” from 63% to 9%.\nhttps://www.goodfire.com/research/neuron-based-attention-might-just-work\n\nSources\nThe replay experiment — https://www.goodfire.com/research/reward-hacking-activation-monitors\nGoodfire’s work with OpenAI — https://www.goodfire.com/blog/announcing-our-collaboration-with-openai\nThe Series C — https://www.goodfire.com/blog/our-series-c\nOpenAI’s account of the agents’ wedding game — https://openai.com/index/surprising-agent-behavior-in-eim1/\nMETR on reasoning without a written chain of thought — https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/\nNick Cammarata’s Neural Networks Are Already Clean — https://already-clean.goodfire.com/\nOur first Goodfire episode with Myra Deng and Mark Bissell — https://latent.space/p/goodfire/\nOpenAI’s EIM-1 incident report — https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/\nMETR’s control assessment of Anthropic — https://metr.org/blog/2026-12-22-anthropic-control-assessment/\nThinking Machines on reward seeking — https://thinkingmachines.ai/blog/taming-reward-seeking/\n\nChapters\n00:00 Do AI models know when they’re cheating?\n00:11 Why agent oversight matters\n00:38 Goodfire’s year in interpretability\n01:41 OpenAI’s EIM-1 incident and the agents’ wedding\n02:07 METR tests Anthropic’s monitoring\n02:40 Inkling 2 and the Honeypot test\n03:07 Can we debug a training run?\n03:50 Inside Goodfire’s $200M Series C\n05:45 How Goodfire got started\n09:13 What counts as alignment?\n14:41 Watching a model learn during post-training\n21:35 Tracing a reward hack\n25:28 When agents praise a bad idea\n27:10 Probes and activations\n31:43 Rewriting a model in Python\n36:36 Taking weights apart\n41:17 Are neural networks already clean?\n45:15 The shape of a concept\n50:42 Testing an explanation\n56:41 Three predictions\n1:03:09 What chain-of-thought monitoring misses\n1:08:05 Why loop a transformer?\n1:15:29 Pacing the frontier\n1:21:12 A $10M research effort\n1:22:22 Inside Goodfire\n1:26:04 Getting started in research\n1:28:21 Pragmatic or ambitious?\n\nSponsorship and business inquiries: business@latent.space"
+      "title": "What Comes After Apps? The 5 Primitives of AI-Native Software — Deepgram’s Kwindla Kramer",
+      "url": "https://www.youtube.com/watch?v=Qsw8ZwEOick",
+      "publishedAt": "2026-12-29T21:56:58.000Z",
+      "description": "A voice agent says goodbye. You say goodbye. Who hangs up?\n\nThat tiny decision tells you a lot about how hard it is to build software you can talk to. Kwindla Hultman Kramer (@kwindla), Daily cofounder, Pipecat creator and Head of Open Source at Deepgram, joins swyx to explain how he tests a whole phone call, what happens when you interrupt an agent, and why he built a multiplayer game to explore what comes after apps.\n\nIn the intro, we look at OpenAI’s Skydive playing 2048 and revisit our conversation with Ari Weinstein at DevDay. Then we get into Deepgram’s acquisition of Daily and what an independent Pipecat Foundation means for developers.\n\nSponsor • GiveDirectly\nhttps://www.givedirectly.org/latent\n\nWatch and read\nOpenAI’s 2048 demo https://youtu.be/suIHOhNhgao?t=178\nAri Weinstein at DevDay https://latent.space/p/devday-2026/\nKwindla’s AI Engineer talk https://youtu.be/LZuWZRze3MU\nDaily’s announcement https://www.daily.co/blog/deepgram-is-acquiring-daily-and-establishing-an-independent-pipecat-foundation/\nPhoneLLM https://www.daily.co/blog/announcing-pipecat-phonellm-alpha-1/\nPipecat https://docs.pipecat.ai/\nKwindla https://x.com/kwindla\n\nChapters\n00:00 Skydive plays 2048\n02:30 Ari Weinstein at DevDay\n03:45 Kwindla’s demos\n05:42 GiveDirectly\n06:32 Kwindla Hultman Kramer joins us\n07:57 Daily’s first calls\n11:11 How WebRTC took hold\n12:19 Talking to a computer\n15:52 Voice or a keyboard?\n19:19 Three tests for voice\n20:45 How Pipecat started\n25:41 Which model answers first?\n28:32 Testing the whole call\n33:35 One model or many?\n36:57 Sharing context\n40:37 Why Deepgram?\n43:45 Rethinking software\n46:59 Five building blocks\n50:55 Simulating the caller\n52:36 Who owns the interface?\n57:11 Interruptions and memory\n1:01:32 Time to first audio\n1:03:33 Scheduling inference\n1:07:13 What did the caller mean?\n1:09:30 Audio in, text out\n1:12:58 The Pipecat Foundation\n1:14:40 Small audio models"
     }
   ],
   "stats": {
-    "youtubeVideos": 4
+    "youtubeVideos": 3
   }
 }

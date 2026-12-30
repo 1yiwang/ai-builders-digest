@@ -1,7 +1,14 @@
 {
-  "generatedAt": "2026-12-28T16:15:33.485Z",
-  "count": 85,
+  "generatedAt": "2026-12-30T14:03:23.543Z",
+  "count": 86,
   "issues": [
+    {
+      "date": "2026-12-30",
+      "title": "Der #DeClaude-Tag: Anthropic im Gegenwind",
+      "desc": "Entwicklervertrauen in Anthropic sinkt, während Sicherheitsfragen von Code-Diebstahl bis US-China-Verifikation dominieren.",
+      "href": "./issues/ai-builders-digest-2026-12-30.html",
+      "issue": "Nr. 86"
+    },
     {
       "date": "2026-12-28",
       "title": "Kontrolle, Kryptografie und Haftung",
