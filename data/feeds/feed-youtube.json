@@ -1,24 +1,51 @@
 {
-  "generatedAt": "2026-12-30T13:59:28.503Z",
+  "generatedAt": "2027-01-01T14:49:14.992Z",
   "lookbackHours": 72,
   "videos": [
     {
       "source": "youtube",
+      "name": "Two Minute Papers",
+      "handle": "@TwoMinutePapers",
+      "title": "What Anthropic Just Slipped Onto Your Computer",
+      "url": "https://www.youtube.com/watch?v=wcggb08BiX4",
+      "publishedAt": "2026-12-31T10:15:08.000Z",
+      "description": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers\n\nSources:\nhttps://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\nhttps://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md\nhttps://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/field-reference.md\nhttps://thereallo.dev/blog/claude-code-prompt-steganography\nhttps://www.theregister.com/ai-and-ml/2026/07/01/anthropic-is-removing-its-covert-code-for-catching-chinese-competitors/5265366\nhttps://www.anthropic.com/company\n\n🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:\nAdam Bridges, B Shang, Carlos Galarza, Christian Ahlin, Eric Tyson, Juan Benet, Lukas Biewald, Michael Tedder, Owen Skarpness, Ryan Stankye, Shawn Becker, Steef, Taras Bobrovytsky, Tazaur Sagenclaw, Tybie Fitzhugh, Ueli Gallizzi"
+    },
+    {
+      "source": "youtube",
       "name": "Dwarkesh Patel",
       "handle": "@DwarkeshPatel",
-      "title": "The Real Reason AI Got So Good - Sergey Levine",
-      "url": "https://www.youtube.com/watch?v=DGKz9rUsQRs",
-      "publishedAt": "2026-12-29T17:00:21.000Z",
+      "title": "AI Can Do Your Tasks So Why Can't It Do Your Job? - Sergey Levine",
+      "url": "https://www.youtube.com/watch?v=lFY_aKyiLVY",
+      "publishedAt": "2026-12-31T16:15:25.000Z",
       "description": "Full episode: https://www.youtube.com/watch?v=ZEheHVY89Iw\nMe on twitter: https://x.com/dwarkesh_sp"
     },
     {
       "source": "youtube",
       "name": "Dwarkesh Patel",
       "handle": "@DwarkeshPatel",
-      "title": "Why Is the Real World So Hard for Robots? - Sergey Levine",
-      "url": "https://www.youtube.com/watch?v=6Bsq6qfI0NQ",
-      "publishedAt": "2026-12-29T00:26:56.000Z",
+      "title": "What Google Learned From a Room Full of Robots - Sergey Levine",
+      "url": "https://www.youtube.com/watch?v=9ZAMjNfECd0",
+      "publishedAt": "2026-12-30T16:00:28.000Z",
       "description": "Full episode: https://www.youtube.com/watch?v=ZEheHVY89Iw\nMe on twitter: https://x.com/dwarkesh_sp"
+    },
+    {
+      "source": "youtube",
+      "name": "Latent Space",
+      "handle": "@LatentSpacePod",
+      "title": "Creating Luck and Latent Space ft @pragmaticengineer  and 2026 Greatest Hits (Year in Review)",
+      "url": "https://www.youtube.com/watch?v=yqnEXp6Zsi0",
+      "publishedAt": "2026-12-31T23:48:56.000Z",
+      "description": "The last pod of 2026 comes in two parts!\n\n1. Gergely Orosz (@GergelyOrosz) turned the tables on me for The Pragmatic Engineer pod. We get into the four kinds of luck, why I spent $40K on ai.engineer and what the first AI Engineer Summit borrowed from game developers.\n2. At 18:53 we’re back in the studio to recap Latent Space’s 2026 greatest hits. 134 episodes. 153 hours. Which ones did better on audio? Why did we hire YouTube consultants and ignore their advice? And how did I teach an AI editor what a finger snap means?\n\nWhich episode changed something you built this year? Tell us in the YouTube comments and share this video with a friend. If you listen on Apple Podcasts, leave us a review too.\nhttps://podcasts.apple.com/us/podcast/latent-space-the-ai-engineer-podcast/id1674008350\n\nThanks to GiveDirectly for sponsoring this episode. Send cash directly to families living in extreme poverty at https://www.givedirectly.org/latent\nRead Juliano’s story in his own words https://www.givedirectly.org/legacy-giving/\n\nChapters\n00:00 The last episode of 2026\n01:47 GiveDirectly and Juliano’s story\n02:51 Can you engineer your luck?\n03:05 Two books and a rubber duck\n03:33 Learn in Public\n04:15 How to Create Luck\n05:03 Four kinds of luck\n06:44 How a React write-up reached Dan Abramov\n07:54 Betting $40,000 on AI Engineer\n09:27 The hackathon that started it\n10:45 A job without a name\n13:24 How a new discipline takes shape\n15:11 Can you make a field happen?\n16:06 What AI Engineer borrowed from game developers\n17:31 Where to look for your next idea\n18:53 2026 in 134 episodes and 153 hours\n19:22 Covering AI without exhausting the audience\n20:50 YouTube, audio and the newsletter\n21:38 How many brain cells does this podcast take?\n22:23 Cerebras, Jev and the most watched interviews\n23:47 Richard Socher, Periodic Labs and cooking with Mark Chen\n24:19 Simile, synthetic surveys and a scaling law\n25:25 How we pick guests and disclose investments\n26:31 The YouTube advice we ignored\n28:16 Which episodes did better on audio?\n30:02 The articles you read most this year\n32:23 Alessio, Decibel and the first studio\n33:56 Allen and the work behind In-Context Cooking\n35:40 Vibhu, Brandon and RJ\n36:08 Three of Jeff Huber’s top ten podcasts\n37:48 From scaling code to experiments in science\n40:26 Basil and the rise of forward deployed engineering\n41:23 Why the hosts still build things\n43:17 Alejandro, Adlin and funding the studio\n44:38 Why I’ll never sell Latent Space\n45:11 How AI edits this podcast, down to the finger snaps\n46:38 Teaching an agent to find the right footage\n48:23 A different strategy for 2027\n50:29 Your Apple Podcasts reviews, including the criticism\n52:10 Bringing the San Francisco conversations to you\n53:35 Between Twitter and Anthropic Slack\n\nWatch and read along\nMy full conversation with Gergely on The Pragmatic Engineer https://youtu.be/iz4N7v1awbY\nThe React Suspense walkthrough https://sw-yx.js.org/2018/03/01/that-react-suspense-demo\nHow to Create Luck https://swyx.io/luck\nLearn in Public https://learninpublic.org/chapters/principles-learn-in-public.html\nThe Rise of the AI Engineer https://latent.space/p/ai-engineer/\nThe original call for demos https://latent.space/p/demo-day-2023/\nThe first AI Engineer Summit https://ai.engineer/summit/2023\nHeather Kulik https://youtu.be/KSCCKCz2x04\nMax Welling https://youtu.be/V7_Ec2WFAWs\nPriscilla Chan and Mark Zuckerberg https://youtu.be/e1gFkvLGpBM\nInside Ode https://youtu.be/KpqDOP3YoTo\nOur video editing skill https://github.com/swyxio/skills/tree/main/annotated-video-production\nScaling without Slop https://latent.space/p/2026/\nAndrej Karpathy’s post https://x.com/karpathy/status/2135423469009678683\nMy reply https://x.com/swyx/status/2135626762247885180\n\nHappy New Year!\nswyx — https://x.com/swyx\nLatent Space — https://latent.space/"
+    },
+    {
+      "source": "youtube",
+      "name": "Latent Space",
+      "handle": "@LatentSpacePod",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "url": "https://www.youtube.com/watch?v=RlczppXDDs8",
+      "publishedAt": "2026-12-30T18:47:58.000Z",
+      "description": "AI agents now write and send 70% of Commure’s insurance appeals. The problem is, when they call the insurance company to follow up, there’s a good chance there’s another AI agent on the other end of the line.\n\nI sat down with Dhruv Parthasarathy (Co-founder &amp; CTO of Commure) to talk about what it’s actually like to deploy AI agents in American healthcare.\n\nAlmost ten years ago, Dhruv co-founded Athelas, where they built an FDA-cleared device that lets patients check their blood counts at home. When they started helping doctors bill insurance companies for using the device, they realized just how hard it was for doctors to get paid in the first place.\n\nAthelas merged with Commure in October 2023, and today they’re building a single platform that uses AI to handle everything from the moment a patient calls to book an appointment to the moment the doctor gets paid.\n\nA few things that surprised me. An insurance company can agree to pay you $20 for a procedure, pay you $15 instead, and it’s on you to figure out that you’ve been underpaid. Even at well-run practices, 15 to 20% of claims get rejected on the first try. And some insurance companies explicitly prohibit bots from calling them in their contracts, so if they figure out you’re using an AI agent, they can cut you off.\n\nWe also got into why automating phone calls isn’t where the money is in healthcare, why Dhruv thinks it’s too late to start an AI scribe company, why General Catalyst (which incubated Commure) went out and bought a hospital system, and why anyone building on top of Epic will eventually have to compete with Epic.\n\nWe ended with a conversation about how AI has actually made bad engineering decisions more expensive and why Dhruv thinks forward deployed engineering is here to stay.\n\nFollow us on X (formerly Twitter): https://www.x.com/realbasilchatha , https://www.x.com/swyx , https://www.x.com/latentspacepod\n\nSponsorship and business inquiries: business@latent.space\n\nTimestamps\n0:00 Intro\n0:57 Meet Dhruv Parthasarathy, CTO of Commure\n2:39 Building an FDA-cleared blood test for the home\n4:20 How a blood testing company ended up in billing\n7:45 Why Athelas and Commure merged\n9:24 Why it's so hard for doctors to get paid\n12:09 Why independent practices are disappearing\n31:32 How to bring down the cost of US healthcare\n37:27 What Commure is building\n46:35 Is there any room left for AI scribe startups?\n56:00 How insurers underpay doctors\n58:57 Agent vs. agent: the war with insurance companies\n1:01:34 Why automating phone calls isn't where the money is\n1:02:17 What AI is doing to billing teams\n1:04:33 Lessons from merging two companies\n1:09:48 What hospitals are buying in AI right now\n1:12:34 Why General Catalyst bought a hospital system\n1:17:41 The next big AI buying cycles in healthcare\n1:19:07 Why startups built on Epic will have to fight it\n1:19:53 How AI changed Commure's engineering team\n1:22:06 Why forward deployed engineering isn't a fad"
     },
     {
       "source": "youtube",
@@ -31,6 +58,6 @@
     }
   ],
   "stats": {
-    "youtubeVideos": 3
+    "youtubeVideos": 6
   }
 }
